@@ -10,6 +10,9 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | Português (Brasil) | [Falha de Segmentação Não É Falha de Caráter - Guia de C em 24 meses](Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf) | 228 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf) |
+| English | [A Segmentation Fault Is Not a Character Flaw](A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf) | 228 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf) |
+| Español | [Un fallo de segmentación no es un fallo de carácter](Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf) | 229 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf) |
+| Français | [Une faute de segmentation n’est pas une faute de caractère](Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf) | 228 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
