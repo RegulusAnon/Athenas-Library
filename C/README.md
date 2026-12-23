@@ -16,6 +16,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Italiano | [Un errore di segmentazione non è un difetto di carattere](Un%20errore%20di%20segmentazione%20non%20%C3%A8%20un%20difetto%20di%20carattere%20%28it%29.pdf) | 228 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/Un%20errore%20di%20segmentazione%20non%20%C3%A8%20un%20difetto%20di%20carattere%20%28it%29.pdf) |
 | Català | [Un error de segmentació no és un defecte de caràcter](Un%20error%20de%20segmentaci%C3%B3%20no%20%C3%A9s%20un%20defecte%20de%20car%C3%A0cter%20%28ca%29.pdf) | 229 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/Un%20error%20de%20segmentaci%C3%B3%20no%20%C3%A9s%20un%20defecte%20de%20car%C3%A0cter%20%28ca%29.pdf) |
 | Latina | [Error segmentationis non est vitium morum](Error%20segmentationis%20non%20est%20vitium%20morum%20%28la%29.pdf) | 228 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/Error%20segmentationis%20non%20est%20vitium%20morum%20%28la%29.pdf) |
+| Pälzisch (Rhine Franconian) | [En Speicherzugriffsfehler is kään Charakterfehler](En%20Speicherzugriffsfehler%20is%20k%C3%A4%C3%A4n%20Charakterfehler%20%28pfl%29.pdf) | 228 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/En%20Speicherzugriffsfehler%20is%20k%C3%A4%C3%A4n%20Charakterfehler%20%28pfl%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
