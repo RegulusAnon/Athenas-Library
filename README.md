@@ -21,7 +21,7 @@ Guia de JavaScript em dois anos, do zero absoluto ao nível profissional.
 
 Guia de C em 24 meses.
 
-[Português (Brasil)](C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf) · [English](C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf) · [Español](C/Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf) · [Français](C/Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf)
+[Português (Brasil)](C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf) · [English](C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf) · [Español](C/Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf) · [Français](C/Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf) · [Italiano](C/Un%20errore%20di%20segmentazione%20non%20%C3%A8%20un%20difetto%20di%20carattere%20%28it%29.pdf)
 
 ## [Sem Vazar Memória Nem Lágrimas](C%2B%2B/README.md)
 
