@@ -27,7 +27,7 @@ Guia de C em 24 meses.
 
 O guia completo de C++ em 24 meses, do primeiro ponto e vírgula ao nível profissional.
 
-[Português (Brasil)](C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
+[Português (Brasil)](C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf) · [English](C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf) · [Español](C%2B%2B/Sin%20fugas%20de%20memoria%20ni%20l%C3%A1grimas%20%28es%29.pdf) · [Français](C%2B%2B/Ni%20fuites%20de%20m%C3%A9moire%20ni%20larmes%20%28fr%29.pdf) · [Italiano](C%2B%2B/N%C3%A9%20perdite%20di%20memoria%20n%C3%A9%20lacrime%20%28it%29.pdf) · [Català](C%2B%2B/Sense%20fuites%20de%20mem%C3%B2ria%20ni%20ll%C3%A0grimes%20%28ca%29.pdf)
 
 ## [Python do Zero Absoluto](Python%20do%20Zero%20Absoluto/README.md)
 
