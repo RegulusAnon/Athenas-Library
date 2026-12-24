@@ -70,7 +70,7 @@ E ele melhora com o uso. Se você encontrar um erro ou uma tradução que soe es
 
 Abra a lista de um livro e clique num idioma para ler o PDF aqui mesmo, no GitHub. A pasta do livro tem também os links de download.
 
-- 💻 **Programação:** ☕ [Java](Java/README.md) · 🧱 [HTML](HTML/README.md) · 🟨 [JavaScript](JavaScript/README.md) · ⚙️ [C](C/README.md) · 🚀 [C++](C%2B%2B/README.md) · 🗄️ [SQL](SQL/README.md) · 🐍 [Python](Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Lógica, LLMs e agentes (Guia do Claudão)](O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Programação:** ☕ [Java](Java/README.md) · 🧱 [HTML](HTML/README.md) · 🟨 [JavaScript](JavaScript/README.md) · ⚙️ [C](C/README.md) · 🚀 [C++](C%2B%2B/README.md) · 🗄️ [SQL](SQL/README.md) · 🔌 [Arduino](Arduino/README.md) · 🐍 [Python](Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Lógica, LLMs e agentes (Guia do Claudão)](O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Aprender idiomas:** 🥐 [Francês <img src="readmes/bandeiras/fr.svg" width="20" alt="">](French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Português para estrangeiros <img src="readmes/bandeiras/br.svg" width="20" alt="">](Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Espanhol para estrangeiros <img src="readmes/bandeiras/es.svg" width="20" alt="">](Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russo para estrangeiros <img src="readmes/bandeiras/ru.svg" width="20" alt="">](Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Grego para estrangeiros <img src="readmes/bandeiras/gr.svg" width="20" alt="">](Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latim <img src="readmes/bandeiras/va.svg" width="20" alt="">](Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Africâner para estrangeiros <img src="readmes/bandeiras/af-vryheidsvlag.png" width="20" alt="">](Afrikaans%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -247,6 +247,17 @@ Guia de SQL em dois anos, do primeiro `SELECT` ao trabalho profissional com Post
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Nederlands <img src="readmes/bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
+
+</details>
+
+### [Está Vivo! E o GND, Você Ligou?](Arduino/README.md)
+
+Guia de Arduino em dois anos, do primeiro LED aos projetos profissionais.
+
+<details>
+<summary>📖 Edições por idioma (1)</summary>
+
+- [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 
