@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 <div dir="rtl">
 
 # ‏Athena's Library

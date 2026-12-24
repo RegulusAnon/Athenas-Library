@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Athena's Library
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
