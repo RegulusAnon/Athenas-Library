@@ -202,7 +202,7 @@ Dux ad linguam JavaScript duobus annis discendam, a nihilo absoluto usque ad gra
 Dux linguae C per XXIV menses.
 
 <details>
-<summary>📖 Editiones secundum linguas (23)</summary>
+<summary>📖 Editiones secundum linguas (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
@@ -225,6 +225,7 @@ Dux linguae C per XXIV menses.
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: خطای قطعه‌بندی نقص شخصیت نیست⁩](../C/%D8%AE%D8%B7%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%86%D9%82%D8%B5%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 段错误不是性格缺陷](../C/%E6%AE%B5%E9%94%99%E8%AF%AF%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 區段錯誤不是性格缺陷](../C/%E5%8D%80%E6%AE%B5%E9%8C%AF%E8%AA%A4%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Segmentation Fault 唔係你性格有問題](../C/Segmentation%20Fault%20%E5%94%94%E4%BF%82%E4%BD%A0%E6%80%A7%E6%A0%BC%E6%9C%89%E5%95%8F%E9%A1%8C%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: セグメンテーションフォールトは性格の欠陥ではない](../C/%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AF%E6%80%A7%E6%A0%BC%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 세그멘테이션 오류는 성격의 결함이 아니다](../C/%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%98%A4%EB%A5%98%EB%8A%94%20%EC%84%B1%EA%B2%A9%EC%9D%98%20%EA%B2%B0%ED%95%A8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf)
 
