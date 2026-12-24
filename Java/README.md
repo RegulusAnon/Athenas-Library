@@ -21,6 +21,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Русский | [Возьми пальто и try-catch](%D0%92%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE%20%D0%B8%20try-catch%20%28ru%29.pdf) | 256 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%D0%92%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE%20%D0%B8%20try-catch%20%28ru%29.pdf) |
 | Türkçe | [Montunu al, bir de try-catch](Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf) | 249 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf) |
 | 日本語 | [コートを忘れずに、そして try-catch](%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf) | 262 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf) |
+| 한국어 | [외투를 챙기세요, 그리고 try-catch](%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf) | 254 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
