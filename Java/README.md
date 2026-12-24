@@ -10,6 +10,9 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | Português (Brasil) | [Leve o Casaco e o try-catch - Guia de Java em 2 anos](Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf) | 254 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf) |
+| English | [Take Your Coat and Your try-catch](Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf) | 255 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf) |
+| Español | [Lleva el abrigo y el try-catch](Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf) | 259 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf) |
+| Català | [Agafa l’abric i el try-catch](Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) | 255 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
