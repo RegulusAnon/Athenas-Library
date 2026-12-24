@@ -15,7 +15,7 @@ Guia completo de Java em dois anos, do primeiro “Olá, mundo!” à vida profi
 
 Guia de JavaScript em dois anos, do zero absoluto ao nível profissional.
 
-[Português (Brasil)](JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf) · [English](JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf) · [Español](JavaScript/undefined%20no%20es%20respuesta%20%28es%29.pdf)
+[Português (Brasil)](JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf) · [English](JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf) · [Español](JavaScript/undefined%20no%20es%20respuesta%20%28es%29.pdf) · [Français](JavaScript/undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf)
 
 ## [Falha de Segmentação Não É Falha de Caráter](C/README.md)
 

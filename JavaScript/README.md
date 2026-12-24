@@ -12,6 +12,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Português (Brasil) | [undefined Não É Resposta - Guia de JavaScript em 2 anos](undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf) | 355 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf) |
 | English | [undefined Is Not an Answer](undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf) | 351 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf) |
 | Español | [undefined no es respuesta](undefined%20no%20es%20respuesta%20%28es%29.pdf) | 356 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20no%20es%20respuesta%20%28es%29.pdf) |
+| Français | [undefined n’est pas une réponse](undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf) | 360 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
