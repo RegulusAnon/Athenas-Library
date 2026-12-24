@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # O Guia do Claudão para jovens programadores
 
 Da lógica de programação a LLMs e agentes em 24 meses.
