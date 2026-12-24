@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Sem Vazar Memória Nem Lágrimas
 
 O guia completo de C++ em 24 meses, do primeiro ponto e vírgula ao nível profissional.
