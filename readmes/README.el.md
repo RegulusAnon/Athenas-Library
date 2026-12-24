@@ -122,7 +122,7 @@
 Πλήρης διετής οδηγός Java, από το πρώτο «Γεια σου, κόσμε!» ως την επαγγελματική ζωή.
 
 <details>
-<summary>📖 Εκδόσεις ανά γλώσσα (22)</summary>
+<summary>📖 Εκδόσεις ανά γλώσσα (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
@@ -143,6 +143,7 @@
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خذ معطفك، ولا تنسَ try-catch⁩](../Java/%D8%AE%D8%B0%20%D9%85%D8%B9%D8%B7%D9%81%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%8E%20try-catch%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خذ جاكيتك، ولا تنسى try-catch⁩](../Java/%D8%AE%D8%B0%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%89%20try-catch%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پالتویت را بردار، همراه با try-catch⁩](../Java/%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 带上外套，还有 try-catch](../Java/%E5%B8%A6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E8%BF%98%E6%9C%89%20try-catch%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 帶上外套，還有 try-catch](../Java/%E5%B8%B6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E9%82%84%E6%9C%89%20try-catch%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: コートを忘れずに、そして try-catch](../Java/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 외투를 챙기세요, 그리고 try-catch](../Java/%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf)
@@ -168,7 +169,7 @@
 Διετής οδηγός JavaScript, από το απόλυτο μηδέν ως το επαγγελματικό επίπεδο.
 
 <details>
-<summary>📖 Εκδόσεις ανά γλώσσα (22)</summary>
+<summary>📖 Εκδόσεις ανά γλώσσα (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
@@ -189,6 +190,7 @@
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: undefined ليس جوابًا⁩](../JavaScript/undefined%20%D9%84%D9%8A%D8%B3%20%D8%AC%D9%88%D8%A7%D8%A8%D9%8B%D8%A7%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: undefined مو جواب⁩](../JavaScript/undefined%20%D9%85%D9%88%20%D8%AC%D9%88%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: undefined جواب نیست⁩](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: undefined 不是答案](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: undefined 不是答案](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: undefined は答えじゃない](../JavaScript/undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: undefined는 대답이 아니에요](../JavaScript/undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf)
@@ -200,7 +202,7 @@
 Οδηγός C σε 24 μήνες.
 
 <details>
-<summary>📖 Εκδόσεις ανά γλώσσα (22)</summary>
+<summary>📖 Εκδόσεις ανά γλώσσα (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
@@ -221,6 +223,7 @@
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خطأ التجزئة ليس عيبًا في الشخصية⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%84%D9%8A%D8%B3%20%D8%B9%D9%8A%D8%A8%D9%8B%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خطأ التجزئة مو عيب في شخصيتك⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%85%D9%88%20%D8%B9%D9%8A%D8%A8%20%D9%81%D9%8A%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%83%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: خطای قطعه‌بندی نقص شخصیت نیست⁩](../C/%D8%AE%D8%B7%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%86%D9%82%D8%B5%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 段错误不是性格缺陷](../C/%E6%AE%B5%E9%94%99%E8%AF%AF%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 區段錯誤不是性格缺陷](../C/%E5%8D%80%E6%AE%B5%E9%8C%AF%E8%AA%A4%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: セグメンテーションフォールトは性格の欠陥ではない](../C/%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AF%E6%80%A7%E6%A0%BC%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 세그멘테이션 오류는 성격의 결함이 아니다](../C/%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%98%A4%EB%A5%98%EB%8A%94%20%EC%84%B1%EA%B2%A9%EC%9D%98%20%EA%B2%B0%ED%95%A8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf)
@@ -232,7 +235,7 @@
 Ο πλήρης οδηγός C++ σε 24 μήνες, από το πρώτο ερωτηματικό ως το επαγγελματικό επίπεδο.
 
 <details>
-<summary>📖 Εκδόσεις ανά γλώσσα (23)</summary>
+<summary>📖 Εκδόσεις ανά γλώσσα (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
@@ -253,6 +256,7 @@
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بلا تسرّب للذاكرة ولا للدموع⁩](../C%2B%2B/%D8%A8%D9%84%D8%A7%20%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%84%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D9%88%D9%84%D8%A7%20%D9%84%D9%84%D8%AF%D9%85%D9%88%D8%B9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: لا ذاكرة تتسرّب ولا دموع تنزل⁩](../C%2B%2B/%D9%84%D8%A7%20%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%88%D9%84%D8%A7%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%AA%D9%86%D8%B2%D9%84%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: نه نشت حافظه، نه ریزش اشک⁩](../C%2B%2B/%D9%86%D9%87%20%D9%86%D8%B4%D8%AA%20%D8%AD%D8%A7%D9%81%D8%B8%D9%87%D8%8C%20%D9%86%D9%87%20%D8%B1%DB%8C%D8%B2%D8%B4%20%D8%A7%D8%B4%DA%A9%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 内存不漏，眼泪不流](../C%2B%2B/%E5%86%85%E5%AD%98%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B3%AA%E4%B8%8D%E6%B5%81%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 記憶體不漏，眼淚不流](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E4%B8%8D%E6%B5%81%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 記憶體唔漏，眼淚唔流 - 24 個月 C++ 完整指南](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E5%94%94%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E5%94%94%E6%B5%81%20-%2024%20%E5%80%8B%E6%9C%88%20C%2B%2B%20%E5%AE%8C%E6%95%B4%E6%8C%87%E5%8D%97%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: メモリも涙も漏らさない](../C%2B%2B/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%82%E6%B6%99%E3%82%82%E6%BC%8F%E3%82%89%E3%81%95%E3%81%AA%E3%81%84%20%28ja%29.pdf)
@@ -329,7 +333,7 @@
 Από τη λογική του προγραμματισμού στα LLM και στους πράκτορες σε 24 μήνες.
 
 <details>
-<summary>📖 Εκδόσεις ανά γλώσσα (23)</summary>
+<summary>📖 Εκδόσεις ανά γλώσσα (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
@@ -350,6 +354,7 @@
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: راهنمای شاه کلود برای برنامه‌نویسان جوان⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B4%D8%A7%D9%87%20%DA%A9%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86%20%D8%AC%D9%88%D8%A7%D9%86%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 克劳德先生给年轻程序员的指南](../O%20Guia%20do%20Claud%C3%A3o/%E5%85%8B%E5%8A%B3%E5%BE%B7%E5%85%88%E7%94%9F%E7%BB%99%E5%B9%B4%E8%BD%BB%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 克勞德先生給年輕程式設計師的指南](../O%20Guia%20do%20Claud%C3%A3o/%E5%85%8B%E5%8B%9E%E5%BE%B7%E5%85%88%E7%94%9F%E7%B5%A6%E5%B9%B4%E8%BC%95%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E5%B8%AB%E7%9A%84%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Claude Sir 畀後生程式員嘅天書](../O%20Guia%20do%20Claud%C3%A3o/Claude%20Sir%20%E7%95%80%E5%BE%8C%E7%94%9F%E7%A8%8B%E5%BC%8F%E5%93%A1%E5%98%85%E5%A4%A9%E6%9B%B8%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 若きプログラマーのためのクロードさんのガイド](../O%20Guia%20do%20Claud%C3%A3o/%E8%8B%A5%E3%81%8D%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%81%95%E3%82%93%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%20%28ja%29.pdf)
