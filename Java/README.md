@@ -17,6 +17,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Català | [Agafa l’abric i el try-catch](Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) | 253 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) |
 | Latina | [Cape paenulam et try-catch](Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) | 248 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) |
 | Pälzisch (Rhine Franconian) | [Nemm dei Jack mit un dei try-catch](Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) | 256 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) |
+| Ελληνικά | [Πάρε το παλτό σου και το try-catch](%CE%A0%CE%AC%CF%81%CE%B5%20%CF%84%CE%BF%20%CF%80%CE%B1%CE%BB%CF%84%CF%8C%20%CF%83%CE%BF%CF%85%20%CE%BA%CE%B1%CE%B9%20%CF%84%CE%BF%20try-catch%20%28el%29.pdf) | 256 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%CE%A0%CE%AC%CF%81%CE%B5%20%CF%84%CE%BF%20%CF%80%CE%B1%CE%BB%CF%84%CF%8C%20%CF%83%CE%BF%CF%85%20%CE%BA%CE%B1%CE%B9%20%CF%84%CE%BF%20try-catch%20%28el%29.pdf) |
 | Türkçe | [Montunu al, bir de try-catch](Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf) | 249 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
