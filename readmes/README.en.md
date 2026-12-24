@@ -118,12 +118,13 @@ Open a book's list and click a language to read the PDF right here on GitHub. Th
 A complete two-year guide to Java, from your first “Hello, world!” to professional life.
 
 <details>
-<summary>📖 Editions by language (18)</summary>
+<summary>📖 Editions by language (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Lleva el abrigo y el try-catch](../Java/Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Prends ton manteau et ton try-catch](../Java/Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Nimm dir eine Jacke mit und ein try-catch](../Java/Nimm%20dir%20eine%20Jacke%20mit%20und%20ein%20try-catch%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Neem je jas mee, en je try-catch](../Java/Neem%20je%20jas%20mee%2C%20en%20je%20try-catch%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Prendi il cappotto e il try-catch](../Java/Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Agafa l’abric i el try-catch](../Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf)
@@ -188,12 +189,13 @@ A two-year guide to JavaScript, from absolute zero to professional level.
 A 24-month guide to C.
 
 <details>
-<summary>📖 Editions by language (18)</summary>
+<summary>📖 Editions by language (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Un fallo de segmentación no es un fallo de carácter](../C/Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Une faute de segmentation n’est pas une faute de caractère](../C/Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Ein Speicherzugriffsfehler ist kein Charakterfehler](../C/Ein%20Speicherzugriffsfehler%20ist%20kein%20Charakterfehler%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een segmentation fault is geen karakterfout](../C/Een%20segmentation%20fault%20is%20geen%20karakterfout%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Un errore di segmentazione non è un difetto di carattere](../C/Un%20errore%20di%20segmentazione%20non%20%C3%A8%20un%20difetto%20di%20carattere%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Un error de segmentació no és un defecte de caràcter](../C/Un%20error%20de%20segmentaci%C3%B3%20no%20%C3%A9s%20un%20defecte%20de%20car%C3%A0cter%20%28ca%29.pdf)
@@ -216,12 +218,13 @@ A 24-month guide to C.
 The complete 24-month guide to C++, from your first semicolon to professional level.
 
 <details>
-<summary>📖 Editions by language (18)</summary>
+<summary>📖 Editions by language (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Sin fugas de memoria ni lágrimas](../C%2B%2B/Sin%20fugas%20de%20memoria%20ni%20l%C3%A1grimas%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Ni fuites de mémoire ni larmes](../C%2B%2B/Ni%20fuites%20de%20m%C3%A9moire%20ni%20larmes%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Kein Speicher leckt, keine Träne rinnt](../C%2B%2B/Kein%20Speicher%20leckt%2C%20keine%20Tr%C3%A4ne%20rinnt%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Geen geheugen gelekt, geen traan gelaten](../C%2B%2B/Geen%20geheugen%20gelekt%2C%20geen%20traan%20gelaten%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Né perdite di memoria né lacrime](../C%2B%2B/N%C3%A9%20perdite%20di%20memoria%20n%C3%A9%20lacrime%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Sense fuites de memòria ni llàgrimes](../C%2B%2B/Sense%20fuites%20de%20mem%C3%B2ria%20ni%20ll%C3%A0grimes%20%28ca%29.pdf)
@@ -267,12 +270,13 @@ A two-year guide to Arduino, from absolute zero to professional level.
 The giant, funny, straight-to-the-point guide for people who have never seen code in their lives.
 
 <details>
-<summary>📖 Editions by language (18)</summary>
+<summary>📖 Editions by language (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Python desde Cero Absoluto - La guía gigante](../Python%20do%20Zero%20Absoluto/Python%20desde%20Cero%20Absoluto%20-%20La%20gu%C3%ADa%20gigante%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Python à partir de zéro - Le guide géant](../Python%20do%20Zero%20Absoluto/Python%20%C3%A0%20partir%20de%20z%C3%A9ro%20-%20Le%20guide%20g%C3%A9ant%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Python vom absoluten Nullpunkt](../Python%20do%20Zero%20Absoluto/Python%20vom%20absoluten%20Nullpunkt%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Python vanaf het absolute nulpunt](../Python%20do%20Zero%20Absoluto/Python%20vanaf%20het%20absolute%20nulpunt%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Python da zero assoluto](../Python%20do%20Zero%20Absoluto/Python%20da%20zero%20assoluto%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Python des del zero absolut](../Python%20do%20Zero%20Absoluto/Python%20des%20del%20zero%20absolut%20%28ca%29.pdf)
@@ -326,11 +330,12 @@ From programming logic to LLMs and agents in 24 months.
 French from the first *bonjour* to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Editions by language (17)</summary>
+<summary>📖 Editions by language (18)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: ¡Qué parientes tan falsos!](../French%20language%20Guides%20by%20Athena/Que-parientes-tan-falsos.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Sprechen wie Gott in Frankreich](../French%20language%20Guides%20by%20Athena/Sprechen%20wie%20Gott%20in%20Frankreich%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Niet met de Franse slag](../French%20language%20Guides%20by%20Athena/Niet%20met%20de%20Franse%20slag%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Scusate il francesismo](../French%20language%20Guides%20by%20Athena/Scusate%20il%20francesismo%20%28it%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Τρία φωνήεντα για ένα «ο»](../French%20language%20Guides%20by%20Athena/%CE%A4%CF%81%CE%AF%CE%B1%20%CF%86%CF%89%CE%BD%CE%AE%CE%B5%CE%BD%CF%84%CE%B1%20%CE%B3%CE%B9%CE%B1%20%CE%AD%CE%BD%CE%B1%20%C2%AB%CE%BF%C2%BB%20%28el%29.pdf)
@@ -353,11 +358,12 @@ French from the first *bonjour* to C2, with its own edition for speakers of each
 Portuguese from the first *oi* to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Editions by language (8)</summary>
+<summary>📖 Editions by language (9)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Mas oui, mais non](../Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Die Nase voll Portugiesisch](../Portuguese%20language%20Guides%20by%20Athena/Die%20Nase%20voll%20Portugiesisch%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een neus voor Portugees](../Portuguese%20language%20Guides%20by%20Athena/Een%20neus%20voor%20Portugees%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Il burro non si spalma](../Portuguese%20language%20Guides%20by%20Athena/Il%20burro%20non%20si%20spalma%20%28it%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
@@ -371,11 +377,12 @@ Portuguese from the first *oi* to C2, with its own edition for speakers of each 
 Spanish from zero to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Editions by language (7)</summary>
+<summary>📖 Editions by language (8)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Constipado, pas constipé](../Spanish%20language%20Guides%20by%20Athena/Constipado-pas-constipe.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das kommt mir nicht mehr spanisch vor](../Spanish%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20nicht%20mehr%20spanisch%20vor%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Nooit meer Spaans benauwd](../Spanish%20language%20Guides%20by%20Athena/Nooit%20meer%20Spaans%20benauwd%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Gambas, nessun ferito](../Spanish%20language%20Guides%20by%20Athena/Gambas%2C%20nessun%20ferito%20%28it%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
