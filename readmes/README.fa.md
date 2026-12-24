@@ -61,7 +61,7 @@
 
 فهرست یک کتاب را باز کنید و روی یک زبان کلیک کنید تا PDF را همین‌جا در GitHub بخوانید. پیوندهای دانلود هم در پوشهٔ کتاب هستند.
 
-- ‏💻 **برنامه‌نویسی:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [منطق، مدل‌های زبانی بزرگ (LLM) و عامل‌ها (راهنمای شاه کلود برای برنامه‌نویسان جوان)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- ‏💻 **برنامه‌نویسی:** ☕ [⁦Java⁩](../Java/README.md) · 🟨 [⁦JavaScript⁩](../JavaScript/README.md) · ⚙️ [⁦C⁩](../C/README.md) · 🚀 [⁦C++⁩](../C%2B%2B/README.md) · 🐍 [⁦Python⁩](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [منطق، مدل‌های زبانی بزرگ (LLM) و عامل‌ها (راهنمای شاه کلود برای برنامه‌نویسان جوان)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - ‏🗣️ **یادگیری زبان:** 🥐 [فرانسوی](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [پرتغالی برای خارجی‌ها](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [اسپانیایی برای خارجی‌ها](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [روسی برای خارجی‌ها](../Russian%20language%20Guides%20by%20Athena/README.md)
 
 <details>

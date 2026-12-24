@@ -61,7 +61,7 @@
 
 افتح قائمة أي كتاب وانقر لغةً لتقرأ ملف PDF هنا مباشرة على GitHub. وفي مجلد الكتاب روابط التنزيل أيضًا.
 
-- ‏💻 **البرمجة:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [المنطق والنماذج اللغوية الكبيرة (LLM) والوكلاء (دليل الشيخ كلود للمبرمجين الشباب)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- ‏💻 **البرمجة:** ☕ [⁦Java⁩](../Java/README.md) · 🟨 [⁦JavaScript⁩](../JavaScript/README.md) · ⚙️ [⁦C⁩](../C/README.md) · 🚀 [⁦C++⁩](../C%2B%2B/README.md) · 🐍 [⁦Python⁩](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [المنطق والنماذج اللغوية الكبيرة (LLM) والوكلاء (دليل الشيخ كلود للمبرمجين الشباب)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - ‏🗣️ **تعلّم اللغات:** 🥐 [الفرنسية](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [البرتغالية للأجانب](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [الإسبانية للأجانب](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [الروسية للأجانب](../Russian%20language%20Guides%20by%20Athena/README.md)
 
 <details>
