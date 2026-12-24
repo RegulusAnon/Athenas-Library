@@ -170,7 +170,7 @@ Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik HTML dərsliyi.
 Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik JavaScript dərsliyi.
 
 <details>
-<summary>📖 Dillər üzrə nəşrlər (23)</summary>
+<summary>📖 Dillər üzrə nəşrlər (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
@@ -193,6 +193,7 @@ Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik JavaScript dərsli
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: undefined جواب نیست⁩](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: undefined 不是答案](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: undefined 不是答案](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: undefined 唔係答案](../JavaScript/undefined%20%E5%94%94%E4%BF%82%E7%AD%94%E6%A1%88%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: undefined は答えじゃない](../JavaScript/undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: undefined는 대답이 아니에요](../JavaScript/undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf)
 
