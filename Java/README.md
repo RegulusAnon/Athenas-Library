@@ -16,6 +16,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Italiano | [Prendi il cappotto e il try-catch](Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf) | 257 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf) |
 | Català | [Agafa l’abric i el try-catch](Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) | 255 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) |
 | Latina | [Cape paenulam et try-catch](Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) | 252 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) |
+| Pälzisch (Rhine Franconian) | [Nemm dei Jack mit un dei try-catch](Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) | 258 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
