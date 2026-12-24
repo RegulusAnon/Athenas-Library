@@ -8,6 +8,7 @@
 - [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">](README.it.md)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
@@ -78,6 +79,7 @@ Und es wird durch Gebrauch besser. Wenn du einen Fehler findest oder eine Übers
 - [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">](README.it.md)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
@@ -114,12 +116,13 @@ Und es wird durch Gebrauch besser. Wenn du einen Fehler findest oder eine Übers
 Ein vollständiger Java-Leitfaden für zwei Jahre, vom ersten „Hallo, Welt!“ bis ins Berufsleben.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (17)</summary>
+<summary>📖 Ausgaben nach Sprache (18)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Lleva el abrigo y el try-catch](../Java/Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Prends ton manteau et ton try-catch](../Java/Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Neem je jas mee, en je try-catch](../Java/Neem%20je%20jas%20mee%2C%20en%20je%20try-catch%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Prendi il cappotto e il try-catch](../Java/Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Agafa l’abric i el try-catch](../Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Cape paenulam et try-catch](../Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf)
@@ -152,13 +155,14 @@ Ein HTML-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionel
 Ein JavaScript-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionellen Niveau.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (18)</summary>
+<summary>📖 Ausgaben nach Sprache (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: undefined no es respuesta](../JavaScript/undefined%20no%20es%20respuesta%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: undefined n’est pas une réponse](../JavaScript/undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: undefined ist keine Antwort](../JavaScript/undefined%20ist%20keine%20Antwort%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: undefined is geen antwoord](../JavaScript/undefined%20is%20geen%20antwoord%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: undefined non è una risposta](../JavaScript/undefined%20non%20%C3%A8%20una%20risposta%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: undefined no és cap resposta](../JavaScript/undefined%20no%20%C3%A9s%20cap%20resposta%20%28ca%29.pdf)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: undefined non est responsum](../JavaScript/undefined%20non%20est%20responsum%20%28la%29.pdf)
@@ -180,12 +184,13 @@ Ein JavaScript-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum profes
 Ein C-Leitfaden für 24 Monate.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (17)</summary>
+<summary>📖 Ausgaben nach Sprache (18)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Un fallo de segmentación no es un fallo de carácter](../C/Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Une faute de segmentation n’est pas une faute de caractère](../C/Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een segmentation fault is geen karakterfout](../C/Een%20segmentation%20fault%20is%20geen%20karakterfout%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Un errore di segmentazione non è un difetto di carattere](../C/Un%20errore%20di%20segmentazione%20non%20%C3%A8%20un%20difetto%20di%20carattere%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Un error de segmentació no és un defecte de caràcter](../C/Un%20error%20de%20segmentaci%C3%B3%20no%20%C3%A9s%20un%20defecte%20de%20car%C3%A0cter%20%28ca%29.pdf)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Error segmentationis non est vitium morum](../C/Error%20segmentationis%20non%20est%20vitium%20morum%20%28la%29.pdf)
@@ -207,12 +212,13 @@ Ein C-Leitfaden für 24 Monate.
 Der vollständige C++-Leitfaden für 24 Monate, vom ersten Semikolon bis zum professionellen Niveau.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (17)</summary>
+<summary>📖 Ausgaben nach Sprache (18)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Sin fugas de memoria ni lágrimas](../C%2B%2B/Sin%20fugas%20de%20memoria%20ni%20l%C3%A1grimas%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Ni fuites de mémoire ni larmes](../C%2B%2B/Ni%20fuites%20de%20m%C3%A9moire%20ni%20larmes%20%28fr%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Geen geheugen gelekt, geen traan gelaten](../C%2B%2B/Geen%20geheugen%20gelekt%2C%20geen%20traan%20gelaten%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Né perdite di memoria né lacrime](../C%2B%2B/N%C3%A9%20perdite%20di%20memoria%20n%C3%A9%20lacrime%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Sense fuites de memòria ni llàgrimes](../C%2B%2B/Sense%20fuites%20de%20mem%C3%B2ria%20ni%20ll%C3%A0grimes%20%28ca%29.pdf)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Sine memoriae iactura, sine lacrimis](../C%2B%2B/Sine%20memoriae%20iactura%2C%20sine%20lacrimis%20%28la%29.pdf)
@@ -245,12 +251,13 @@ Ein SQL-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionell
 Der riesige, lustige und direkte Leitfaden für alle, die noch nie im Leben Code gesehen haben.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (17)</summary>
+<summary>📖 Ausgaben nach Sprache (18)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Python desde Cero Absoluto - La guía gigante](../Python%20do%20Zero%20Absoluto/Python%20desde%20Cero%20Absoluto%20-%20La%20gu%C3%ADa%20gigante%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Python à partir de zéro - Le guide géant](../Python%20do%20Zero%20Absoluto/Python%20%C3%A0%20partir%20de%20z%C3%A9ro%20-%20Le%20guide%20g%C3%A9ant%20%28fr%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Python vanaf het absolute nulpunt](../Python%20do%20Zero%20Absoluto/Python%20vanaf%20het%20absolute%20nulpunt%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Python da zero assoluto](../Python%20do%20Zero%20Absoluto/Python%20da%20zero%20assoluto%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Python des del zero absolut](../Python%20do%20Zero%20Absoluto/Python%20des%20del%20zero%20absolut%20%28ca%29.pdf)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Python a nihilo absoluto](../Python%20do%20Zero%20Absoluto/Python%20a%20nihilo%20absoluto%20%28la%29.pdf)
@@ -272,13 +279,14 @@ Der riesige, lustige und direkte Leitfaden für alle, die noch nie im Leben Code
 Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (18)</summary>
+<summary>📖 Ausgaben nach Sprache (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: La guía de Claudión para jóvenes programadores](../O%20Guia%20do%20Claud%C3%A3o/La%20gu%C3%ADa%20de%20Claudi%C3%B3n%20para%20j%C3%B3venes%20programadores%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Le guide de Monsieur Claude pour les jeunes programmeurs](../O%20Guia%20do%20Claud%C3%A3o/Le%20guide%20de%20Monsieur%20Claude%20pour%20les%20jeunes%20programmeurs%20%28fr%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Herrn Claudes Leitfaden für junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/Herrn%20Claudes%20Leitfaden%20f%C3%BCr%20junge%20Programmierer%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: De gids van meester Claude voor jonge programmeurs](../O%20Guia%20do%20Claud%C3%A3o/De%20gids%20van%20meester%20Claude%20voor%20jonge%20programmeurs%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: La guida del signor Claude per giovani programmatori](../O%20Guia%20do%20Claud%C3%A3o/La%20guida%20del%20signor%20Claude%20per%20giovani%20programmatori%20%28it%29.pdf)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: La guia del senyor Claude per a joves programadors](../O%20Guia%20do%20Claud%C3%A3o/La%20guia%20del%20senyor%20Claude%20per%20a%20joves%20programadors%20%28ca%29.pdf)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Magistri Claudii Dux iuvenum programmatorum](../O%20Guia%20do%20Claud%C3%A3o/Magistri%20Claudii%20Dux%20iuvenum%20programmatorum%20%28la%29.pdf)
@@ -302,11 +310,12 @@ Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 Französisch vom ersten *bonjour* bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (15)</summary>
+<summary>📖 Ausgaben nach Sprache (16)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: ¡Qué parientes tan falsos!](../French%20language%20Guides%20by%20Athena/Que-parientes-tan-falsos.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Niet met de Franse slag](../French%20language%20Guides%20by%20Athena/Niet%20met%20de%20Franse%20slag%20%28nl%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Τρία φωνήεντα για ένα «ο»](../French%20language%20Guides%20by%20Athena/%CE%A4%CF%81%CE%AF%CE%B1%20%CF%86%CF%89%CE%BD%CE%AE%CE%B5%CE%BD%CF%84%CE%B1%20%CE%B3%CE%B9%CE%B1%20%CE%AD%CE%BD%CE%B1%20%C2%AB%CE%BF%C2%BB%20%28el%29.pdf)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ազնավուրից այն կողմ](../French%20language%20Guides%20by%20Athena/%D4%B1%D5%A6%D5%B6%D5%A1%D5%BE%D5%B8%D6%82%D6%80%D5%AB%D6%81%20%D5%A1%D5%B5%D5%B6%20%D5%AF%D5%B8%D5%B2%D5%B4%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ოთხმოცდაცხრამეტი: ფრანგებიც ასე ითვლიან](../French%20language%20Guides%20by%20Athena/%E1%83%9D%E1%83%97%E1%83%AE%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%93%E1%83%90%E1%83%AA%E1%83%AE%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%98%2C%20%E1%83%A4%E1%83%A0%E1%83%90%E1%83%9C%E1%83%92%E1%83%94%E1%83%91%E1%83%98%E1%83%AA%20%E1%83%90%E1%83%A1%E1%83%94%20%E1%83%98%E1%83%97%E1%83%95%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%20%28ka%29.pdf)
@@ -327,11 +336,12 @@ Französisch vom ersten *bonjour* bis C2, mit einer eigenen Ausgabe für die Spr
 Portugiesisch vom ersten *oi* bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (6)</summary>
+<summary>📖 Ausgaben nach Sprache (7)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Mas oui, mais non](../Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een neus voor Portugees](../Portuguese%20language%20Guides%20by%20Athena/Een%20neus%20voor%20Portugees%20%28nl%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
@@ -343,11 +353,12 @@ Portugiesisch vom ersten *oi* bis C2, mit einer eigenen Ausgabe für die Spreche
 Spanisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (5)</summary>
+<summary>📖 Ausgaben nach Sprache (6)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Constipado, pas constipé](../Spanish%20language%20Guides%20by%20Athena/Constipado-pas-constipe.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Nooit meer Spaans benauwd](../Spanish%20language%20Guides%20by%20Athena/Nooit%20meer%20Spaans%20benauwd%20%28nl%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
 
@@ -358,13 +369,14 @@ Spanisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Spra
 Russisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (10)</summary>
+<summary>📖 Ausgaben nach Sprache (11)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Ni ser ni estar](../Russian%20language%20Guides%20by%20Athena/Ni-ser-ni-estar.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Six cas de conscience](../Russian%20language%20Guides%20by%20Athena/Six-cas-de-conscience.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Vier Fälle waren nur zum Aufwärmen](../Russian%20language%20Guides%20by%20Athena/Vier-Faelle-waren-nur-zum-Aufwaermen.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Met naamvallen en opstaan](../Russian%20language%20Guides%20by%20Athena/Met%20naamvallen%20en%20opstaan%20%28nl%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ünlü Uyumu Yok, Hâlimiz Çok](../Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: ثلاث حالات لا تكفي⁩](../Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
@@ -378,13 +390,14 @@ Russisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Spra
 Griechisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (18)</summary>
+<summary>📖 Ausgaben nach Sprache (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: No me suena a chino, me suena a griego](../Greek%20language%20Guides%20by%20Athena/No%20me%20suena%20a%20chino%2C%20me%20suena%20a%20griego%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: J'ai perdu mon latin, j'ai trouvé mon grec](../Greek%20language%20Guides%20by%20Athena/J%27ai%20perdu%20mon%20latin%2C%20j%27ai%20trouv%C3%A9%20mon%20grec%20%28fr%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das kommt mir spanisch vor. Ist aber Griechisch.](../Greek%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20spanisch%20vor.%20Ist%20aber%20Griechisch.%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Ik snapte er geen jota van](../Greek%20language%20Guides%20by%20Athena/Ik%20snapte%20er%20geen%20jota%20van%20%28nl%29.pdf)
 - [Polski <img src="bandeiras/pl.svg" width="20" alt="">: Nie udawaj Greka. Zostań nim](../Greek%20language%20Guides%20by%20Athena/Nie%20udawaj%20Greka.%20Zosta%C5%84%20nim%20%28pl%29.pdf)
 - [Shqip <img src="bandeiras/al.svg" width="20" alt="">: «Ne» do të thotë «po»](../Greek%20language%20Guides%20by%20Athena/Ne%20do%20t%C3%AB%20thot%C3%AB%20po%20%28sq%29.pdf)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Սուրճը մերն է, օմեգան՝ նրանց](../Greek%20language%20Guides%20by%20Athena/%D5%8D%D5%B8%D6%82%D6%80%D5%B3%D5%A8%20%D5%B4%D5%A5%D6%80%D5%B6%20%D5%A7%2C%20%D6%85%D5%B4%D5%A5%D5%A3%D5%A1%D5%B6%D5%9D%20%D5%B6%D6%80%D5%A1%D5%B6%D6%81%20%28hy%29.pdf)
