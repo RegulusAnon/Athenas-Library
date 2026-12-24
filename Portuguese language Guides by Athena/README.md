@@ -9,12 +9,12 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
-| English | [Puxe Means Pull](Puxe-Means-Pull.pdf) | 183 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf) |
-| Español | [Esquisito no es exquisito](Esquisito-no-es-exquisito.pdf) | 188 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf) |
-| Français | [Mas oui, mais non](Mas-oui-mais-non.pdf) | 208 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf) |
-| Русский | [Падежей нет. Зато есть всё остальное](Padezhey-net.pdf) | 218 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf) |
-| العربية الفصحى | [من اليسار إلى اليمين، إن شاء الله](Min-al-yasar-ila-al-yamin.pdf) | 271 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf) |
-| 日本語 | [「パン」だけは知っている](Pan-dake-wa-shitte-iru.pdf) | 243 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf) |
+| English <img src="../readmes/bandeiras/gb.svg" width="20" alt=""> | [Puxe Means Pull](Puxe-Means-Pull.pdf) | 183 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf) |
+| Español <img src="../readmes/bandeiras/es.svg" width="20" alt=""> | [Esquisito no es exquisito](Esquisito-no-es-exquisito.pdf) | 188 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf) |
+| Français <img src="../readmes/bandeiras/fr.svg" width="20" alt=""> | [Mas oui, mais non](Mas-oui-mais-non.pdf) | 208 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf) |
+| Русский <img src="../readmes/bandeiras/ru.svg" width="20" alt=""> | [Падежей нет. Зато есть всё остальное](Padezhey-net.pdf) | 218 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf) |
+| العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [من اليسار إلى اليمين، إن شاء الله](Min-al-yasar-ila-al-yamin.pdf) | 271 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf) |
+| 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [「パン」だけは知っている](Pan-dake-wa-shitte-iru.pdf) | 243 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
