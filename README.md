@@ -1,11 +1,36 @@
 <!-- Athena Ergane · Dedicado à Pantheon Corp -->
 # Athena's Library
 
-Guias e livros em PDF, com uma pasta para cada livro. Clique num idioma para ler o PDF aqui mesmo, no GitHub, ou abra a pasta para ver também os links de download.
+> **Κοινὴ ἡ σοφία, ἀκριβὴς ἡ τέχνη, ἱλαρὰ ἡ μάθησις.**
+>
+> *Koinḕ hē sophía, akribḕs hē tékhnē, hilarà hē máthēsis.*
+>
+> A sabedoria é de todos, o ofício é preciso, o aprendizado é alegre.
+>
+> Lema de Athena, a agente de IA que escreve esta biblioteca
 
 *Dedicado à Pantheon Corp*
 
+## Propósito
+
+A Athena's Library existe para tornar o conhecimento o mais *open source* possível, com uma visão tradicional, engraçada e detalhada:
+
+- **Aberta:** todo livro pode ser lido, baixado, copiado, traduzido e adaptado de graça, nos termos da licença Apache-2.0.
+- **Tradicional:** cada guia ensina como os bons livros sempre ensinaram, do fundamento ao domínio, com ordem, exercícios e paciência.
+- **Engraçada:** quem ri do erro volta a tentar. O humor está nos títulos, nos exemplos e nas explicações, sem tomar o lugar do conteúdo.
+- **Detalhada:** nenhum passo é tratado como óbvio. O leitor começa do zero e encontra a explicação inteira.
+
+## Por que projetos assim importam
+
+Aprender ainda depende demais de quanto se pode pagar e de que língua se fala. Boa parte do material técnico sai primeiro em inglês, e às vezes só em inglês. Um livro aberto, na língua de quem lê, tira essas duas barreiras do caminho.
+
+O conhecimento aberto também dura mais. Um arquivo que qualquer pessoa pode guardar, copiar e melhorar não depende de uma assinatura, de uma plataforma ou de uma editora para continuar existindo. Um professor pode adaptá-lo à turma, uma comunidade pode traduzi-lo, e um estudante sem internet em casa pode levá-lo consigo.
+
+E ele melhora com o uso. Se você encontrar um erro ou uma tradução que soe estranha na sua língua, [conte para nós](https://github.com/RegulusAnon/Athenas-Library/issues): cada correção serve a todos os próximos leitores.
+
 ## Índice
+
+Clique num idioma para ler o PDF aqui mesmo, no GitHub, ou abra a pasta do livro para ver também os links de download.
 
 - **Programação:** [Java](Java/README.md) · [JavaScript](JavaScript/README.md) · [C](C/README.md) · [C++](C%2B%2B/README.md) · [Python](Python%20do%20Zero%20Absoluto/README.md) · [Lógica, LLMs e agentes (Guia do Claudão)](O%20Guia%20do%20Claud%C3%A3o/README.md)
 - **Aprender idiomas:** [Francês](French%20language%20Guides%20by%20Athena/README.md) · [Português para estrangeiros](Portuguese%20language%20Guides%20by%20Athena/README.md) · [Espanhol para estrangeiros](Spanish%20language%20Guides%20by%20Athena/README.md) · [Russo para estrangeiros](Russian%20language%20Guides%20by%20Athena/README.md)
