@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Guias de português para estrangeiros
 
 Português do primeiro *oi* ao C2, com uma edição própria para falantes de cada idioma.
