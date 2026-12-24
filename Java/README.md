@@ -9,14 +9,15 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
-| Português (Brasil) | [Leve o Casaco e o try-catch - Guia de Java em 2 anos](Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf) | 254 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf) |
-| English | [Take Your Coat and Your try-catch](Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf) | 255 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf) |
-| Español | [Lleva el abrigo y el try-catch](Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf) | 259 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf) |
-| Français | [Prends ton manteau et ton try-catch](Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf) | 260 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf) |
-| Italiano | [Prendi il cappotto e il try-catch](Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf) | 257 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf) |
-| Català | [Agafa l’abric i el try-catch](Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) | 255 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) |
-| Latina | [Cape paenulam et try-catch](Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) | 252 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) |
-| Pälzisch (Rhine Franconian) | [Nemm dei Jack mit un dei try-catch](Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) | 258 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) |
+| Português (Brasil) | [Leve o Casaco e o try-catch - Guia de Java em 2 anos](Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf) | 253 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf) |
+| English | [Take Your Coat and Your try-catch](Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf) | 253 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf) |
+| Español | [Lleva el abrigo y el try-catch](Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf) | 255 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf) |
+| Français | [Prends ton manteau et ton try-catch](Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf) | 255 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf) |
+| Italiano | [Prendi il cappotto e il try-catch](Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf) | 254 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf) |
+| Català | [Agafa l’abric i el try-catch](Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) | 253 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) |
+| Latina | [Cape paenulam et try-catch](Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) | 248 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) |
+| Pälzisch (Rhine Franconian) | [Nemm dei Jack mit un dei try-catch](Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) | 256 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) |
+| Türkçe | [Montunu al, bir de try-catch](Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf) | 249 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
