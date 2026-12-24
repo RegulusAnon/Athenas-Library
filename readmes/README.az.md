@@ -13,10 +13,14 @@
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">](README.pfl.md)
+- [Polski <img src="bandeiras/pl.svg" width="20" alt="">](README.pl.md)
+- [Shqip <img src="bandeiras/al.svg" width="20" alt="">](README.sq.md)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">](README.el.md)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">](README.hy.md)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">](README.ka.md)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">](README.ru.md)
+- [Українська <img src="bandeiras/ua.svg" width="20" alt="">](README.uk.md)
+- [Български <img src="bandeiras/bg.svg" width="20" alt="">](README.bg.md)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
@@ -60,7 +64,7 @@ Açıq bilik həm də daha uzunömürlüdür. Hər kəsin saxlaya, köçürə v�
 PDF-i elə burada, GitHub-da oxumaq üçün kitabın siyahısını açın və dilin üzərinə klikləyin. Kitabın qovluğunda yükləmə keçidləri də var.
 
 - 💻 **Proqramlaşdırma:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Məntiq, LLM-lər və agentlər (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- 🗣️ **Dil öyrənmək:** 🥐 [Fransız dili <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portuqal dili (əcnəbilər üçün) <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [İspan dili (əcnəbilər üçün) <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Rus dili (əcnəbilər üçün) <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 🗣️ **Dil öyrənmək:** 🥐 [Fransız dili <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portuqal dili (əcnəbilər üçün) <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [İspan dili (əcnəbilər üçün) <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Rus dili (əcnəbilər üçün) <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Yunan dili (əcnəbilər üçün) <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md)
 
 <details>
 <summary>🌐 Read this page in other languages · Bu səhifəni başqa dillərdə oxuyun</summary>
@@ -74,10 +78,14 @@ PDF-i elə burada, GitHub-da oxumaq üçün kitabın siyahısını açın və di
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">](README.pfl.md)
+- [Polski <img src="bandeiras/pl.svg" width="20" alt="">](README.pl.md)
+- [Shqip <img src="bandeiras/al.svg" width="20" alt="">](README.sq.md)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">](README.el.md)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">](README.hy.md)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">](README.ka.md)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">](README.ru.md)
+- [Українська <img src="bandeiras/ua.svg" width="20" alt="">](README.uk.md)
+- [Български <img src="bandeiras/bg.svg" width="20" alt="">](README.bg.md)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
@@ -330,6 +338,34 @@ Rus dili: sıfırdan C2-yə qədər, hər dildə danışanlar üçün ayrıca n�
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 四聲換六格](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: てにをは、ロシアへ行く](../Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
+
+</details>
+
+### [Əcnəbilər üçün yunan dili dərslikləri](../Greek%20language%20Guides%20by%20Athena/README.md)
+
+Yunan dili: sıfırdan C2-yə qədər, hər dildə danışanlar üçün ayrıca nəşrlə.
+
+<details>
+<summary>📖 Dillər üzrə nəşrlər (18)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: No me suena a chino, me suena a griego](../Greek%20language%20Guides%20by%20Athena/No%20me%20suena%20a%20chino%2C%20me%20suena%20a%20griego%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: J'ai perdu mon latin, j'ai trouvé mon grec](../Greek%20language%20Guides%20by%20Athena/J%27ai%20perdu%20mon%20latin%2C%20j%27ai%20trouv%C3%A9%20mon%20grec%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das kommt mir spanisch vor. Ist aber Griechisch.](../Greek%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20spanisch%20vor.%20Ist%20aber%20Griechisch.%20%28de%29.pdf)
+- [Polski <img src="bandeiras/pl.svg" width="20" alt="">: Nie udawaj Greka. Zostań nim](../Greek%20language%20Guides%20by%20Athena/Nie%20udawaj%20Greka.%20Zosta%C5%84%20nim%20%28pl%29.pdf)
+- [Shqip <img src="bandeiras/al.svg" width="20" alt="">: «Ne» do të thotë «po»](../Greek%20language%20Guides%20by%20Athena/Ne%20do%20t%C3%AB%20thot%C3%AB%20po%20%28sq%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Սուրճը մերն է, օմեգան՝ նրանց](../Greek%20language%20Guides%20by%20Athena/%D5%8D%D5%B8%D6%82%D6%80%D5%B3%D5%A8%20%D5%B4%D5%A5%D6%80%D5%B6%20%D5%A7%2C%20%D6%85%D5%B4%D5%A5%D5%A3%D5%A1%D5%B6%D5%9D%20%D5%B6%D6%80%D5%A1%D5%B6%D6%81%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: საწმისი წაიღეთ, ახლა გრამატიკა მოგვეცით](../Greek%20language%20Guides%20by%20Athena/%E1%83%A1%E1%83%90%E1%83%AC%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%20%E1%83%AC%E1%83%90%E1%83%98%E1%83%A6%E1%83%94%E1%83%97%2C%20%E1%83%90%E1%83%AE%E1%83%9A%E1%83%90%20%E1%83%92%E1%83%A0%E1%83%90%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%E1%83%99%E1%83%90%20%E1%83%9B%E1%83%9D%E1%83%92%E1%83%95%E1%83%94%E1%83%AA%E1%83%98%E1%83%97%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: «Нэ» значит «да»](../Greek%20language%20Guides%20by%20Athena/%D0%9D%D1%8D%20%D0%B7%D0%BD%D0%B0%D1%87%D0%B8%D1%82%20%D0%B4%D0%B0%20%28ru%29.pdf)
+- [Українська <img src="bandeiras/ua.svg" width="20" alt="">: «Не» означає «так»](../Greek%20language%20Guides%20by%20Athena/%D0%9D%D0%B5%20%D0%BE%D0%B7%D0%BD%D0%B0%D1%87%D0%B0%D1%94%20%D1%82%D0%B0%D0%BA%20%28uk%29.pdf)
+- [Български <img src="bandeiras/bg.svg" width="20" alt="">: Кажи „не“ и кимни](../Greek%20language%20Guides%20by%20Athena/%D0%9A%D0%B0%D0%B6%D0%B8%20%D0%BD%D0%B5%20%D0%B8%20%D0%BA%D0%B8%D0%BC%D0%BD%D0%B8%20%28bg%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: “Ne” Demek? “Evet” Demek](../Greek%20language%20Guides%20by%20Athena/Ne%20Demek%20Evet%20Demek%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: “Nə” deyirlər, “hə” çıxır](../Greek%20language%20Guides%20by%20Athena/N%C9%99%20deyirl%C9%99r%2C%20h%C9%99%20%C3%A7%C4%B1x%C4%B1r%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بين «ألف» و«ألفا» فنجان قهوة⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D9%8A%D9%86%20%D8%A3%D9%84%D9%81%20%D9%88%D8%A3%D9%84%D9%81%D8%A7%20%D9%81%D9%86%D8%AC%D8%A7%D9%86%20%D9%82%D9%87%D9%88%D8%A9%20%28ar%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بعد از ماراتن، بفرمایید قهوه⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 這不是天書，是希臘文](../Greek%20language%20Guides%20by%20Athena/%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ギリギリセーフ、ギリシャ語](../Greek%20language%20Guides%20by%20Athena/%E3%82%AE%E3%83%AA%E3%82%AE%E3%83%AA%E3%82%BB%E3%83%BC%E3%83%95%E3%80%81%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3%E8%AA%9E%20%28ja%29.pdf)
 
 </details>
 
