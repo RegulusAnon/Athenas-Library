@@ -89,7 +89,7 @@ Open a book's list and click a language to read the PDF right here on GitHub. Th
 
 </details>
 
-## Programming
+## 💻 Programming
 
 ### [Take Your Coat and Your try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ From programming logic to LLMs and agents in 24 months.
 
 </details>
 
-## Learning languages
+## 🗣️ Learning languages
 
 ### [French guides](../French%20language%20Guides%20by%20Athena/README.md)
 

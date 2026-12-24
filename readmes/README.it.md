@@ -89,7 +89,7 @@ Apri l’elenco di un libro e fai clic su una lingua per leggere il PDF qui, su 
 
 </details>
 
-## Programmazione
+## 💻 Programmazione
 
 ### [Prendi il cappotto e il try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Dalla logica di programmazione agli LLM e agli agenti in 24 mesi.
 
 </details>
 
-## Imparare le lingue
+## 🗣️ Imparare le lingue
 
 ### [Guide di francese](../French%20language%20Guides%20by%20Athena/README.md)
 

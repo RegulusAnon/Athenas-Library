@@ -91,7 +91,7 @@
 
 </details>
 
-## ‏البرمجة
+## ‏💻 البرمجة
 
 ### ‏[خذ معطفك، ولا تنسَ try-catch](../Java/README.md)
 
@@ -257,7 +257,7 @@
 
 </details>
 
-## ‏تعلّم اللغات
+## ‏🗣️ تعلّم اللغات
 
 ### ‏[أدلة الفرنسية](../French%20language%20Guides%20by%20Athena/README.md)
 

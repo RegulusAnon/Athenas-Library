@@ -89,7 +89,7 @@ Abra a lista de um livro e clique num idioma para ler o PDF aqui mesmo, no GitHu
 
 </details>
 
-## Programação
+## 💻 Programação
 
 ### [Leve o Casaco e o try-catch](Java/README.md)
 
@@ -255,7 +255,7 @@ Da lógica de programação a LLMs e agentes em 24 meses.
 
 </details>
 
-## Aprender idiomas
+## 🗣️ Aprender idiomas
 
 ### [Guias de francês](French%20language%20Guides%20by%20Athena/README.md)
 

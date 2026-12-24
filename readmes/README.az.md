@@ -89,7 +89,7 @@ PDF-i elə burada, GitHub-da oxumaq üçün kitabın siyahısını açın və di
 
 </details>
 
-## Proqramlaşdırma
+## 💻 Proqramlaşdırma
 
 ### [Take Your Coat and Your try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik JavaScript dərsli
 
 </details>
 
-## Dil öyrənmək
+## 🗣️ Dil öyrənmək
 
 ### [Fransız dili dərslikləri](../French%20language%20Guides%20by%20Athena/README.md)
 

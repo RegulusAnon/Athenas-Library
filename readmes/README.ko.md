@@ -89,7 +89,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 
 </details>
 
-## 프로그래밍
+## 💻 프로그래밍
 
 ### [외투를 챙기세요, 그리고 try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 
 </details>
 
-## 언어 배우기
+## 🗣️ 언어 배우기
 
 ### [프랑스어 안내서](../French%20language%20Guides%20by%20Athena/README.md)
 

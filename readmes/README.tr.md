@@ -89,7 +89,7 @@ PDF’yi burada, GitHub’da okumak için bir kitabın listesini açıp bir dile
 
 </details>
 
-## Programlama
+## 💻 Programlama
 
 ### [Montunu al, bir de try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Programlama mantığından LLM’lere ve ajanlara, 24 ayda.
 
 </details>
 
-## Dil öğrenme
+## 🗣️ Dil öğrenme
 
 ### [Fransızca kılavuzları](../French%20language%20Guides%20by%20Athena/README.md)
 

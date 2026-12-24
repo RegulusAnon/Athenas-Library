@@ -89,7 +89,7 @@ Athena's Library არსებობს იმისთვის, რომ �
 
 </details>
 
-## პროგრამირება
+## 💻 პროგრამირება
 
 ### [Take Your Coat and Your try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 
 </details>
 
-## ენების შესწავლა
+## 🗣️ ენების შესწავლა
 
 ### [ფრანგულის სახელმძღვანელოები](../French%20language%20Guides%20by%20Athena/README.md)
 

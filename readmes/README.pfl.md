@@ -89,7 +89,7 @@ Mach die Lischt vun eme Buch uf un klick uf e Sproch, dann kannscht des PDF glei
 
 </details>
 
-## Programmiere
+## 💻 Programmiere
 
 ### [Nemm dei Jack mit un dei try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Vun de Programmierlogik bis zu LLMs un Agente in 24 Monat.
 
 </details>
 
-## Sproche lerne
+## 🗣️ Sproche lerne
 
 ### [Franzeesisch-Leitfäde](../French%20language%20Guides%20by%20Athena/README.md)
 

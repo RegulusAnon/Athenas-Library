@@ -89,7 +89,7 @@ Athena's Library 的存在，是要以傳統、有趣又詳盡的方式，讓知
 
 </details>
 
-## 程式設計
+## 💻 程式設計
 
 ### [帶上外套，還有 try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Athena's Library 的存在，是要以傳統、有趣又詳盡的方式，讓知
 
 </details>
 
-## 學習語言
+## 🗣️ 學習語言
 
 ### [法語指南](../French%20language%20Guides%20by%20Athena/README.md)
 

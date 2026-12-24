@@ -89,7 +89,7 @@ Indicem libri aperi et linguam preme, ut librum hic ipse in GitHub legas. In pli
 
 </details>
 
-## Ars programmandi
+## 💻 Ars programmandi
 
 ### [Cape paenulam et try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ A logica programmandi ad LLM et agentia intra XXIV menses.
 
 </details>
 
-## Linguas discere
+## 🗣️ Linguas discere
 
 ### [Libri linguae Francogallicae](../French%20language%20Guides%20by%20Athena/README.md)
 

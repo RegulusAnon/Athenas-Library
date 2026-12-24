@@ -89,7 +89,7 @@ Obre la llista d’un llibre i fes clic en un idioma per llegir el PDF aquí mat
 
 </details>
 
-## Programació
+## 💻 Programació
 
 ### [Agafa l’abric i el try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ De la lògica de programació als LLM i als agents en 24 mesos.
 
 </details>
 
-## Aprendre idiomes
+## 🗣️ Aprendre idiomes
 
 ### [Guies de francès](../French%20language%20Guides%20by%20Athena/README.md)
 

@@ -89,7 +89,7 @@ Und es wird durch Gebrauch besser. Wenn du einen Fehler findest oder eine Übers
 
 </details>
 
-## Programmieren
+## 💻 Programmieren
 
 ### [Nemm dei Jack mit un dei try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 
 </details>
 
-## Sprachen lernen
+## 🗣️ Sprachen lernen
 
 ### [Französisch-Leitfäden](../French%20language%20Guides%20by%20Athena/README.md)
 

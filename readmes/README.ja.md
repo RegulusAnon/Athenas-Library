@@ -89,7 +89,7 @@ Athena's Library は、伝統的で、笑えて、詳しい語り口で、知識
 
 </details>
 
-## プログラミング
+## 💻 プログラミング
 
 ### [コートを忘れずに、そして try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ Athena's Library は、伝統的で、笑えて、詳しい語り口で、知識
 
 </details>
 
-## 語学
+## 🗣️ 語学
 
 ### [フランス語ガイド](../French%20language%20Guides%20by%20Athena/README.md)
 

@@ -89,7 +89,7 @@ Athena's Library-ն ստեղծվել է, որպեսզի գիտելիքը դար�
 
 </details>
 
-## Ծրագրավորում
+## 💻 Ծրագրավորում
 
 ### [Take Your Coat and Your try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ C++-ի ամբողջական 24-ամսյա ձեռնարկ՝ առաջին կետ-�
 
 </details>
 
-## Լեզուների ուսուցում
+## 🗣️ Լեզուների ուսուցում
 
 ### [Ֆրանսերենի ձեռնարկներ](../French%20language%20Guides%20by%20Athena/README.md)
 

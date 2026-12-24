@@ -89,7 +89,7 @@ Abre la lista de un libro y haz clic en un idioma para leer el PDF aquí mismo, 
 
 </details>
 
-## Programación
+## 💻 Programación
 
 ### [Lleva el abrigo y el try-catch](../Java/README.md)
 
@@ -255,7 +255,7 @@ De la lógica de programación a los LLM y los agentes en 24 meses.
 
 </details>
 
-## Aprender idiomas
+## 🗣️ Aprender idiomas
 
 ### [Guías de francés](../French%20language%20Guides%20by%20Athena/README.md)
 
