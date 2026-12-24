@@ -424,7 +424,7 @@ Portuqal dili: ilk *oi* sözündən C2-yə qədər, hər dildə danışanlar ü�
 İspan dili: sıfırdan C2-yə qədər, hər dildə danışanlar üçün ayrıca nəşrlə.
 
 <details>
-<summary>📖 Dillər üzrə nəşrlər (11)</summary>
+<summary>📖 Dillər üzrə nəşrlər (12)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -436,6 +436,7 @@ Portuqal dili: ilk *oi* sözündən C2-yə qədər, hər dildə danışanlar ü�
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Mamá მამა არ არის](../Spanish%20language%20Guides%20by%20Athena/Mam%C3%A1%20%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Ana mənim bacımdır](../Spanish%20language%20Guides%20by%20Athena/Ana%20m%C9%99nim%20bac%C4%B1md%C4%B1r%20%28az%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 大舌头不是病](../Spanish%20language%20Guides%20by%20Athena/%E5%A4%A7%E8%88%8C%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%97%85%20%28zh-Hans%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
 
 </details>
