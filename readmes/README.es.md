@@ -70,7 +70,7 @@ Y mejora con el uso. Si encuentras un error o una traducción que suena rara en 
 
 Abre la lista de un libro y haz clic en un idioma para leer el PDF aquí mismo, en GitHub. La carpeta del libro tiene también los enlaces de descarga.
 
-- 💻 **Programación:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Lógica, LLM y agentes (La guía de Claudión para jóvenes programadores)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Programación:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Lógica, LLM y agentes (La guía de Claudión para jóvenes programadores)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Aprender idiomas:** 🥐 [Francés <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portugués para extranjeros <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Español para extranjeros <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Ruso para extranjeros <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Griego para extranjeros <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latín <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Afrikáans para extranjeros <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -247,6 +247,17 @@ Guía de SQL en dos años, desde cero absoluto hasta el nivel profesional.
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](../SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
+
+</details>
+
+### [Arduino](../Arduino/README.md)
+
+Guía de Arduino en dos años, desde cero absoluto hasta el nivel profesional.
+
+<details>
+<summary>📖 Ediciones por idioma (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 

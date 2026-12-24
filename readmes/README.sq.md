@@ -70,7 +70,7 @@ Dhe bëhet më e mirë me përdorimin. Nëse gjeni një gabim ose një përkthim
 
 Hapni listën e një libri dhe klikoni mbi një gjuhë për ta lexuar PDF-në pikërisht këtu, në GitHub. Dosja e librit ka edhe lidhjet për shkarkim.
 
-- 💻 **Programim:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logjikë, LLM dhe agjentë (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Programim:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logjikë, LLM dhe agjentë (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Mësimi i gjuhëve:** 🥐 [Frëngjisht <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portugalisht për të huaj <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spanjisht për të huaj <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Rusisht për të huaj <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Greqisht për të huaj <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latinisht <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Afrikanisht për të huaj <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -247,6 +247,17 @@ Udhëzues dyvjeçar për SQL, nga zeroja absolute deri në nivel profesional.
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](../SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
+
+</details>
+
+### [Arduino](../Arduino/README.md)
+
+Udhëzues dyvjeçar për Arduino, nga zeroja absolute deri në nivel profesional.
+
+<details>
+<summary>📖 Botimet sipas gjuhës (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 

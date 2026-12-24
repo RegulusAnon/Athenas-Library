@@ -70,7 +70,7 @@ Un 's werd besser, je meh mer's benutzt. Wann du en Fehler findscht oder e Iwwer
 
 Mach die Lischt vun eme Buch uf un klick uf e Sproch, dann kannscht des PDF glei do uf GitHub lese. Im Ordner vum Buch sin aach die Links zum Runnerlade.
 
-- 💻 **Programmiere:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logik, LLMs un Agente (Em Herr Claude sei Leitfade fer junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Programmiere:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logik, LLMs un Agente (Em Herr Claude sei Leitfade fer junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Sproche lerne:** 🥐 [Franzeesisch <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portugiesisch fer Ausländer <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spanisch fer Ausländer <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russisch fer Ausländer <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Griechisch fer Ausländer <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latein <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Afrikaans fer Ausländer <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -247,6 +247,17 @@ En Leitfade fer SQL in zwä Johr, vum absolute Nullpunkt bis zum professionelle 
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](../SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
+
+</details>
+
+### [Arduino](../Arduino/README.md)
+
+En Leitfade fer Arduino in zwä Johr, vum absolute Nullpunkt bis zum professionelle Niveau.
+
+<details>
+<summary>📖 Ausgabe noch Sproch (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 
