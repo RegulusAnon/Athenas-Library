@@ -63,7 +63,7 @@ Un 's werd besser, je meh mer's benutzt. Wann du en Fehler findscht oder e Iwwer
 
 Mach die Lischt vun eme Buch uf un klick uf e Sproch, dann kannscht des PDF glei do uf GitHub lese. Im Ordner vum Buch sin aach die Links zum Runnerlade.
 
-- 💻 **Programmiere:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logik, LLMs un Agente (Em Herr Claude sei Leitfade fer junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Programmiere:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logik, LLMs un Agente (Em Herr Claude sei Leitfade fer junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Sproche lerne:** 🥐 [Franzeesisch <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portugiesisch fer Ausländer <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spanisch fer Ausländer <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russisch fer Ausländer <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Griechisch fer Ausländer <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -123,6 +123,17 @@ E vollstännicher Wechweiser dorch Java in zwä Johr, vum erschte „Hallo, Welt
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 帶上外套，還有 try-catch](../Java/%E5%B8%B6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E9%82%84%E6%9C%89%20try-catch%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: コートを忘れずに、そして try-catch](../Java/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 외투를 챙기세요, 그리고 try-catch](../Java/%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf)
+
+</details>
+
+### [HTML](../HTML/README.md)
+
+En Leitfade fer HTML in zwä Johr, vum absolute Nullpunkt bis zum professionelle Niveau.
+
+<details>
+<summary>📖 Ausgabe noch Sproch (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Nem Tudo na Vida É `<div>`](../HTML/Nem%20Tudo%20na%20Vida%20%C3%89%20uma%20div%20-%20Guia%20de%20HTML%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 
