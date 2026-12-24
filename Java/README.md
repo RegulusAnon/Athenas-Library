@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Leve o Casaco e o try-catch
 
 Guia completo de Java em dois anos, do primeiro “Olá, mundo!” à vida profissional.
