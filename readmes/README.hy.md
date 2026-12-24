@@ -55,12 +55,39 @@ Athena's Library-ն ստեղծվել է, որպեսզի գիտելիքը դար�
 
 Եվ այն լավանում է գործածվելով։ Եթե սխալ գտնեք կամ ձեր լեզվով տարօրինակ հնչող թարգմանություն, [տեղեկացրեք մեզ](https://github.com/RegulusAnon/Athenas-Library/issues)․ ամեն ուղղում օգնում է բոլոր հաջորդ ընթերցողներին։
 
-## Բովանդակություն
+## 🧭 Բովանդակություն
 
 Բացեք գրքի ցանկը և սեղմեք լեզվի վրա՝ PDF-ը հենց այստեղ՝ GitHub-ում կարդալու համար։ Գրքի պանակում կան նաև ներբեռնման հղումները։
 
-- **Ծրագրավորում:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Տրամաբանություն, LLM-ներ և գործակալներ (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Լեզուների ուսուցում:** [Ֆրանսերեն](../French%20language%20Guides%20by%20Athena/README.md) · [Պորտուգալերեն օտարերկրացիների համար](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Իսպաներեն օտարերկրացիների համար](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Ռուսերեն օտարերկրացիների համար](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Ծրագրավորում:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Տրամաբանություն, LLM-ներ և գործակալներ (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Լեզուների ուսուցում:** 🥐 [Ֆրանսերեն](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Պորտուգալերեն օտարերկրացիների համար](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Իսպաներեն օտարերկրացիների համար](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Ռուսերեն օտարերկրացիների համար](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Կարդացեք այս էջը այլ լեզուներով</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Ծրագրավորում
 

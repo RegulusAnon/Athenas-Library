@@ -55,12 +55,39 @@ Offenes Wisse halt aa länger. E Datei, wu jeder ufhewe, kopiere un besser mache
 
 Un 's werd besser, je meh mer's benutzt. Wann du en Fehler findscht oder e Iwwersetzung in deinere Sproch komisch klingt, [saach uns Bscheid](https://github.com/RegulusAnon/Athenas-Library/issues): Jedi Korrektur helft alle, wu nooch dir lese.
 
-## Inhalt
+## 🧭 Inhalt
 
 Mach die Lischt vun eme Buch uf un klick uf e Sproch, dann kannscht des PDF glei do uf GitHub lese. Im Ordner vum Buch sin aach die Links zum Runnerlade.
 
-- **Programmiere:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Logik, LLMs un Agente (Em Herr Claude sei Leitfade fer junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Sproche lerne:** [Franzeesisch](../French%20language%20Guides%20by%20Athena/README.md) · [Portugiesisch fer Ausländer](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Spanisch fer Ausländer](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Russisch fer Ausländer](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Programmiere:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logik, LLMs un Agente (Em Herr Claude sei Leitfade fer junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Sproche lerne:** 🥐 [Franzeesisch](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portugiesisch fer Ausländer](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spanisch fer Ausländer](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russisch fer Ausländer](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Die Seit do in annere Sproche lese</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Programmiere
 

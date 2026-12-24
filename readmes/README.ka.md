@@ -55,12 +55,39 @@ Athena's Library არსებობს იმისთვის, რომ �
 
 თანაც გამოყენებით უმჯობესდება. თუ შეცდომას იპოვით ან თქვენს ენაზე უცნაურად ჟღერად თარგმანს, [შეგვატყობინეთ](https://github.com/RegulusAnon/Athenas-Library/issues): ყოველი შესწორება ყველა მომდევნო მკითხველს ეხმარება.
 
-## სარჩევი
+## 🧭 სარჩევი
 
 გახსენით წიგნის სია და დააწკაპუნეთ ენაზე, რომ PDF აქვე, GitHub-ზე წაიკითხოთ. წიგნის საქაღალდეში ჩამოსატვირთი ბმულებიც არის.
 
-- **პროგრამირება:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [ლოგიკა, LLM-ები და აგენტები (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **ენების შესწავლა:** [ფრანგული](../French%20language%20Guides%20by%20Athena/README.md) · [პორტუგალიური უცხოელებისთვის](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [ესპანური უცხოელებისთვის](../Spanish%20language%20Guides%20by%20Athena/README.md) · [რუსული უცხოელებისთვის](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **პროგრამირება:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [ლოგიკა, LLM-ები და აგენტები (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **ენების შესწავლა:** 🥐 [ფრანგული](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [პორტუგალიური უცხოელებისთვის](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [ესპანური უცხოელებისთვის](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [რუსული უცხოელებისთვის](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · წაიკითხეთ ეს გვერდი სხვა ენებზე</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## პროგრამირება
 

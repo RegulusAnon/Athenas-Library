@@ -55,12 +55,39 @@ Scientia aperta etiam diutius manet. Documentum, quod quivis servare, describere
 
 Usu quoque melior fit. Si errorem inveneris, aut si qua versio in lingua tua inepte sonabit, [certiores nos fac](https://github.com/RegulusAnon/Athenas-Library/issues): unaquaeque emendatio omnibus lectoribus posteris prodest.
 
-## Index
+## 🧭 Index
 
 Indicem libri aperi et linguam preme, ut librum hic ipse in GitHub legas. In plica libri sunt etiam nexus ad librum deponendum.
 
-- **Ars programmandi:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Logica, LLM et agentia (Magistri Claudii Dux iuvenum programmatorum)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Linguas discere:** [Lingua Francogallica](../French%20language%20Guides%20by%20Athena/README.md) · [Lingua Lusitana peregrinis](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Lingua Hispanica peregrinis](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Lingua Russica peregrinis](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Ars programmandi:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logica, LLM et agentia (Magistri Claudii Dux iuvenum programmatorum)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Linguas discere:** 🥐 [Lingua Francogallica](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Lingua Lusitana peregrinis](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Lingua Hispanica peregrinis](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Lingua Russica peregrinis](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Hanc paginam aliis linguis lege</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Ars programmandi
 

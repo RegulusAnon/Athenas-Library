@@ -55,12 +55,39 @@
 
 Και γίνεται καλύτερη με τη χρήση. Αν βρείτε κάποιο λάθος ή μια μετάφραση που ακούγεται παράξενη στη γλώσσα σας, [πείτε μας το](https://github.com/RegulusAnon/Athenas-Library/issues): κάθε διόρθωση ωφελεί όλους τους επόμενους αναγνώστες.
 
-## Περιεχόμενα
+## 🧭 Περιεχόμενα
 
 Ανοίξτε τη λίστα ενός βιβλίου και κάντε κλικ σε μια γλώσσα για να διαβάσετε το PDF εδώ, στο GitHub. Ο φάκελος του βιβλίου έχει και τους συνδέσμους λήψης.
 
-- **Προγραμματισμός:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Λογική, LLM και πράκτορες (Ο οδηγός του κυρίου Κλοντ για νέους προγραμματιστές)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Εκμάθηση γλωσσών:** [Γαλλικά](../French%20language%20Guides%20by%20Athena/README.md) · [Πορτογαλικά για ξένους](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Ισπανικά για ξένους](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Ρωσικά για ξένους](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Προγραμματισμός:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Λογική, LLM και πράκτορες (Ο οδηγός του κυρίου Κλοντ για νέους προγραμματιστές)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Εκμάθηση γλωσσών:** 🥐 [Γαλλικά](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Πορτογαλικά για ξένους](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Ισπανικά για ξένους](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Ρωσικά για ξένους](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Διαβάστε αυτή τη σελίδα σε άλλες γλώσσες</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Προγραμματισμός
 

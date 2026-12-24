@@ -55,12 +55,39 @@ Le savoir ouvert dure aussi plus longtemps. Un fichier que chacun peut garder, c
 
 Et il s’améliore à l’usage. Si vous trouvez une erreur, ou une traduction qui sonne faux dans votre langue, [dites-le-nous](https://github.com/RegulusAnon/Athenas-Library/issues) : chaque correction profite à tous les lecteurs suivants.
 
-## Sommaire
+## 🧭 Sommaire
 
 Ouvrez la liste d’un livre et cliquez sur une langue pour lire le PDF ici même, sur GitHub. Le dossier du livre contient aussi les liens de téléchargement.
 
-- **Programmation:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Logique, LLM et agents (Le guide de Monsieur Claude pour les jeunes programmeurs)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Apprendre des langues:** [Français](../French%20language%20Guides%20by%20Athena/README.md) · [Portugais pour étrangers](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Espagnol pour étrangers](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Russe pour étrangers](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Programmation:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logique, LLM et agents (Le guide de Monsieur Claude pour les jeunes programmeurs)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Apprendre des langues:** 🥐 [Français](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portugais pour étrangers](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Espagnol pour étrangers](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russe pour étrangers](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Lire cette page dans d’autres langues</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Programmation
 

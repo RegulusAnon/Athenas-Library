@@ -55,12 +55,39 @@ Athena's Library существует, чтобы сделать знания н
 
 И они становятся лучше, когда ими пользуются. Если вы нашли ошибку или перевод, который странно звучит на вашем языке, [сообщите нам](https://github.com/RegulusAnon/Athenas-Library/issues): каждое исправление поможет всем следующим читателям.
 
-## Содержание
+## 🧭 Содержание
 
 Откройте список книги и нажмите на язык, чтобы читать PDF прямо здесь, на GitHub. В папке книги есть и ссылки для скачивания.
 
-- **Программирование:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Логика, LLM и агенты (Гид господина Клода для юных программистов)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Изучение языков:** [Французский](../French%20language%20Guides%20by%20Athena/README.md) · [Португальский для иностранцев](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Испанский для иностранцев](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Русский для иностранцев](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Программирование:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Логика, LLM и агенты (Гид господина Клода для юных программистов)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Изучение языков:** 🥐 [Французский](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Португальский для иностранцев](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Испанский для иностранцев](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Русский для иностранцев](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Читать эту страницу на других языках</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Программирование
 

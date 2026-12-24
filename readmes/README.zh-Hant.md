@@ -55,12 +55,39 @@ Athena's Library 的存在，是要以傳統、有趣又詳盡的方式，讓知
 
 而且越用越好。如果你發現錯誤，或是某段翻譯在你的語言裡讀起來不自然，[請告訴我們](https://github.com/RegulusAnon/Athenas-Library/issues)：每一次更正，都會幫到之後的所有讀者。
 
-## 目錄
+## 🧭 目錄
 
 展開書籍的清單，點一下語言，就能直接在 GitHub 上閱讀 PDF。該書的資料夾裡也有下載連結。
 
-- **程式設計:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [邏輯、LLM 與代理 (克勞德先生給年輕程式設計師的指南)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **學習語言:** [法語](../French%20language%20Guides%20by%20Athena/README.md) · [葡萄牙語（外國人適用）](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [西班牙語（外國人適用）](../Spanish%20language%20Guides%20by%20Athena/README.md) · [俄語（外國人適用）](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **程式設計:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [邏輯、LLM 與代理 (克勞德先生給年輕程式設計師的指南)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **學習語言:** 🥐 [法語](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [葡萄牙語（外國人適用）](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [西班牙語（外國人適用）](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [俄語（外國人適用）](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · 以其他語言閱讀本頁</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## 程式設計
 

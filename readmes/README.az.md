@@ -55,12 +55,39 @@ Açıq bilik həm də daha uzunömürlüdür. Hər kəsin saxlaya, köçürə v�
 
 Üstəlik, istifadə olunduqca yaxşılaşır. Səhv və ya öz dilinizdə qəribə səslənən tərcümə tapsanız, [bizə bildirin](https://github.com/RegulusAnon/Athenas-Library/issues): hər düzəliş sizdən sonrakı bütün oxuculara kömək edir.
 
-## Mündəricat
+## 🧭 Mündəricat
 
 PDF-i elə burada, GitHub-da oxumaq üçün kitabın siyahısını açın və dilin üzərinə klikləyin. Kitabın qovluğunda yükləmə keçidləri də var.
 
-- **Proqramlaşdırma:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Məntiq, LLM-lər və agentlər (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Dil öyrənmək:** [Fransız dili](../French%20language%20Guides%20by%20Athena/README.md) · [Portuqal dili (əcnəbilər üçün)](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [İspan dili (əcnəbilər üçün)](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Rus dili (əcnəbilər üçün)](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Proqramlaşdırma:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Məntiq, LLM-lər və agentlər (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Dil öyrənmək:** 🥐 [Fransız dili](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portuqal dili (əcnəbilər üçün)](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [İspan dili (əcnəbilər üçün)](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Rus dili (əcnəbilər üçün)](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Bu səhifəni başqa dillərdə oxuyun</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Proqramlaşdırma
 

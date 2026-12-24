@@ -55,12 +55,39 @@ Açık bilgi daha uzun ömürlüdür de. Herkesin saklayabildiği, kopyalayabild
 
 Üstelik kullanıldıkça iyileşir. Bir hata ya da kendi dilinizde tuhaf duran bir çeviri bulursanız [bize bildirin](https://github.com/RegulusAnon/Athenas-Library/issues): her düzeltme sizden sonraki bütün okurların işine yarar.
 
-## İçindekiler
+## 🧭 İçindekiler
 
 PDF’yi burada, GitHub’da okumak için bir kitabın listesini açıp bir dile tıklayın. Kitabın klasöründe indirme bağlantıları da vardır.
 
-- **Programlama:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Mantık, LLM’ler ve ajanlar (Claude Bey’in Genç Programcılar İçin Rehberi)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Dil öğrenme:** [Fransızca](../French%20language%20Guides%20by%20Athena/README.md) · [Yabancılar için Portekizce](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Yabancılar için İspanyolca](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Yabancılar için Rusça](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Programlama:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Mantık, LLM’ler ve ajanlar (Claude Bey’in Genç Programcılar İçin Rehberi)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Dil öğrenme:** 🥐 [Fransızca](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Yabancılar için Portekizce](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Yabancılar için İspanyolca](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Yabancılar için Rusça](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · Bu sayfayı başka dillerde okuyun</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+
+</details>
 
 ## Programlama
 

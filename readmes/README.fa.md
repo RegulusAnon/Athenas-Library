@@ -57,12 +57,39 @@
 
 و با استفاده بهتر می‌شود. اگر اشتباهی دیدید یا ترجمه‌ای در زبان شما عجیب به گوش می‌رسد، [به ما خبر بدهید](https://github.com/RegulusAnon/Athenas-Library/issues): هر اصلاح به کار همهٔ خوانندگان بعدی می‌آید.
 
-## ‏فهرست
+## ‏🧭 فهرست
 
 فهرست یک کتاب را باز کنید و روی یک زبان کلیک کنید تا PDF را همین‌جا در GitHub بخوانید. پیوندهای دانلود هم در پوشهٔ کتاب هستند.
 
-- ‏**برنامه‌نویسی:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [منطق، مدل‌های زبانی بزرگ (LLM) و عامل‌ها (راهنمای شاه کلود برای برنامه‌نویسان جوان)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- ‏**یادگیری زبان:** [فرانسوی](../French%20language%20Guides%20by%20Athena/README.md) · [پرتغالی برای خارجی‌ها](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [اسپانیایی برای خارجی‌ها](../Spanish%20language%20Guides%20by%20Athena/README.md) · [روسی برای خارجی‌ها](../Russian%20language%20Guides%20by%20Athena/README.md)
+- ‏💻 **برنامه‌نویسی:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [منطق، مدل‌های زبانی بزرگ (LLM) و عامل‌ها (راهنمای شاه کلود برای برنامه‌نویسان جوان)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- ‏🗣️ **یادگیری زبان:** 🥐 [فرانسوی](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [پرتغالی برای خارجی‌ها](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [اسپانیایی برای خارجی‌ها](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [روسی برای خارجی‌ها](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · این صفحه را به زبان‌های دیگر بخوانید</summary>
+
+- ‏[Português (Brasil)](../README.md)
+- ‏[English](README.en.md)
+- ‏[Español](README.es.md)
+- ‏[Français](README.fr.md)
+- ‏[Deutsch](README.de.md)
+- ‏[Italiano](README.it.md)
+- ‏[Català](README.ca.md)
+- ‏[Latina](README.la.md)
+- ‏[Pälzisch (Rhine Franconian)](README.pfl.md)
+- ‏[Ελληνικά](README.el.md)
+- ‏[Հայերեն](README.hy.md)
+- ‏[ქართული](README.ka.md)
+- ‏[Русский](README.ru.md)
+- ‏[Türkçe](README.tr.md)
+- ‏[Azərbaycan dili](README.az.md)
+- ‏[العربية الفصحى](README.ar.md)
+- ‏[العربية الشامية](README.apc.md)
+- ‏[العربية الخليجية](README.afb.md)
+- ‏[繁體中文](README.zh-Hant.md)
+- ‏[日本語](README.ja.md)
+- ‏[한국어](README.ko.md)
+
+</details>
 
 ## ‏برنامه‌نویسی
 

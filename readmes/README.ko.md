@@ -55,12 +55,39 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 
 그리고 쓰일수록 좋아집니다. 오류나 여러분의 언어로 어색하게 들리는 번역을 발견하면 [알려 주세요](https://github.com/RegulusAnon/Athenas-Library/issues). 수정 하나하나가 앞으로 읽을 모든 독자에게 도움이 됩니다.
 
-## 차례
+## 🧭 차례
 
 책의 목록을 펼치고 언어를 누르면 GitHub에서 바로 PDF를 읽을 수 있습니다. 책 폴더에는 다운로드 링크도 있습니다.
 
-- **프로그래밍:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [논리, LLM, 에이전트 (젊은 프로그래머를 위한 클로드 선생님의 가이드)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **언어 배우기:** [프랑스어](../French%20language%20Guides%20by%20Athena/README.md) · [외국인을 위한 포르투갈어](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [외국인을 위한 스페인어](../Spanish%20language%20Guides%20by%20Athena/README.md) · [외국인을 위한 러시아어](../Russian%20language%20Guides%20by%20Athena/README.md)
+- 💻 **프로그래밍:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [논리, LLM, 에이전트 (젊은 프로그래머를 위한 클로드 선생님의 가이드)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **언어 배우기:** 🥐 [프랑스어](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [외국인을 위한 포르투갈어](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [외국인을 위한 스페인어](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [외국인을 위한 러시아어](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · 이 페이지를 다른 언어로 읽기</summary>
+
+- [Português (Brasil)](../README.md)
+- [English](README.en.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Deutsch](README.de.md)
+- [Italiano](README.it.md)
+- [Català](README.ca.md)
+- [Latina](README.la.md)
+- [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Ελληνικά](README.el.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
+- [Русский](README.ru.md)
+- [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
+- [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
+- [العربية الخليجية](README.afb.md)
+- [فارسی](README.fa.md)
+- [繁體中文](README.zh-Hant.md)
+- [日本語](README.ja.md)
+
+</details>
 
 ## 프로그래밍
 

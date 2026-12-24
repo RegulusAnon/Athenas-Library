@@ -57,12 +57,39 @@
 
 وكل ما استخدمناها صارت أحسن. إذا لقيت غلط، أو ترجمة شكلها غريب بلهجتك، [خبّرنا](https://github.com/RegulusAnon/Athenas-Library/issues): كل تصحيح يفيد كل اللي بيقرون بعدك.
 
-## ‏الفهرس
+## ‏🧭 الفهرس
 
 افتح قائمة الكتاب واضغط على اللغة عشان تقرا ملف PDF هني على GitHub. وفي مجلد الكتاب بعد روابط التنزيل.
 
-- ‏**البرمجة:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [المنطق والنماذج اللغوية الكبيرة (LLM) والوكلاء (دليل الشيخ كلود للمبرمجين الشباب)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- ‏**تعلّم اللغات:** [الفرنسي](../French%20language%20Guides%20by%20Athena/README.md) · [البرتغالي حق الأجانب](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [الإسباني حق الأجانب](../Spanish%20language%20Guides%20by%20Athena/README.md) · [الروسي حق الأجانب](../Russian%20language%20Guides%20by%20Athena/README.md)
+- ‏💻 **البرمجة:** ☕ [Java](../Java/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [المنطق والنماذج اللغوية الكبيرة (LLM) والوكلاء (دليل الشيخ كلود للمبرمجين الشباب)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- ‏🗣️ **تعلّم اللغات:** 🥐 [الفرنسي](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [البرتغالي حق الأجانب](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [الإسباني حق الأجانب](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [الروسي حق الأجانب](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · اقرا هالصفحة بلغات ثانية</summary>
+
+- ‏[Português (Brasil)](../README.md)
+- ‏[English](README.en.md)
+- ‏[Español](README.es.md)
+- ‏[Français](README.fr.md)
+- ‏[Deutsch](README.de.md)
+- ‏[Italiano](README.it.md)
+- ‏[Català](README.ca.md)
+- ‏[Latina](README.la.md)
+- ‏[Pälzisch (Rhine Franconian)](README.pfl.md)
+- ‏[Ελληνικά](README.el.md)
+- ‏[Հայերեն](README.hy.md)
+- ‏[ქართული](README.ka.md)
+- ‏[Русский](README.ru.md)
+- ‏[Türkçe](README.tr.md)
+- ‏[Azərbaycan dili](README.az.md)
+- ‏[العربية الفصحى](README.ar.md)
+- ‏[العربية الشامية](README.apc.md)
+- ‏[فارسی](README.fa.md)
+- ‏[繁體中文](README.zh-Hant.md)
+- ‏[日本語](README.ja.md)
+- ‏[한국어](README.ko.md)
+
+</details>
 
 ## ‏البرمجة
 
