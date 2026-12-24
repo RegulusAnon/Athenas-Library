@@ -19,7 +19,7 @@
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
 - [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
-- [فارسی <img src="bandeiras/ir.svg" width="20" alt="">](README.fa.md)
+- [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
