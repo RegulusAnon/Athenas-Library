@@ -401,7 +401,7 @@ Português do primeiro *oi* ao C2, com uma edição própria para falantes de ca
 Espanhol do zero ao C2, com uma edição própria para falantes de cada idioma.
 
 <details>
-<summary>📖 Edições por idioma (8)</summary>
+<summary>📖 Edições por idioma (11)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -409,7 +409,10 @@ Espanhol do zero ao C2, com uma edição própria para falantes de cada idioma.
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">: Das kommt mir nicht mehr spanisch vor](Spanish%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20nicht%20mehr%20spanisch%20vor%20%28de%29.pdf)
 - [Nederlands <img src="readmes/bandeiras/nl.svg" width="20" alt="">: Nooit meer Spaans benauwd](Spanish%20language%20Guides%20by%20Athena/Nooit%20meer%20Spaans%20benauwd%20%28nl%29.pdf)
 - [Italiano <img src="readmes/bandeiras/it.svg" width="20" alt="">: Gambas, nessun ferito](Spanish%20language%20Guides%20by%20Athena/Gambas%2C%20nessun%20ferito%20%28it%29.pdf)
+- [Հայերեն <img src="readmes/bandeiras/am.svg" width="20" alt="">: Hay-ը հայ չէ](Spanish%20language%20Guides%20by%20Athena/Hay-%D5%A8%20%D5%B0%D5%A1%D5%B5%20%D5%B9%D5%A7%20%28hy%29.pdf)
+- [ქართული <img src="readmes/bandeiras/ge.svg" width="20" alt="">: Mamá მამა არ არის](Spanish%20language%20Guides%20by%20Athena/Mam%C3%A1%20%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%28ka%29.pdf)
 - [Русский <img src="readmes/bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
+- [Azərbaycan dili <img src="readmes/bandeiras/az.svg" width="20" alt="">: Ana mənim bacımdır](Spanish%20language%20Guides%20by%20Athena/Ana%20m%C9%99nim%20bac%C4%B1md%C4%B1r%20%28az%29.pdf)
 - [日本語 <img src="readmes/bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
 
 </details>
