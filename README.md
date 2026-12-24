@@ -8,7 +8,7 @@ Guias e livros em PDF, com uma pasta para cada livro. Clique num idioma para ler
 ## Índice
 
 - **Programação:** [Java](Java/README.md) · [JavaScript](JavaScript/README.md) · [C](C/README.md) · [C++](C%2B%2B/README.md) · [Python](Python%20do%20Zero%20Absoluto/README.md) · [Lógica, LLMs e agentes (Guia do Claudão)](O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Aprender idiomas:** [Francês](French%20language%20Guides%20by%20Athena/README.md) · [Português para estrangeiros](Portuguese%20language%20Guides%20by%20Athena/README.md)
+- **Aprender idiomas:** [Francês](French%20language%20Guides%20by%20Athena/README.md) · [Português para estrangeiros](Portuguese%20language%20Guides%20by%20Athena/README.md) · [Russo para estrangeiros](Russian%20language%20Guides%20by%20Athena/README.md)
 
 ## Programação
 
@@ -61,6 +61,12 @@ Francês do primeiro *bonjour* ao C2, com uma edição própria para falantes de
 Português do primeiro *oi* ao C2, com uma edição própria para falantes de cada idioma.
 
 [English](Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf) · [Español](Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf) · [Français](Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf) · [Русский](Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf) · [العربية الفصحى](Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf) · [日本語](Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
+
+### [Guias de russo para estrangeiros](Russian%20language%20Guides%20by%20Athena/README.md)
+
+Russo do zero ao C2, com uma edição própria para falantes de cada idioma.
+
+[Português (Brasil)](Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf) · [English](Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf) · [Español](Russian%20language%20Guides%20by%20Athena/Ni-ser-ni-estar.pdf) · [Français](Russian%20language%20Guides%20by%20Athena/Six-cas-de-conscience.pdf) · [Deutsch](Russian%20language%20Guides%20by%20Athena/Vier-Faelle-waren-nur-zum-Aufwaermen.pdf) · [Türkçe](Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf) · [العربية الفصحى](Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf) · [فارسی](Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf) · [繁體中文](Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf) · [日本語](Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
 
 ## Licença
 
