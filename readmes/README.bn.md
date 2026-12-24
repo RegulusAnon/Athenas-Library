@@ -410,7 +410,7 @@
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](../Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](../Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
-- [Español <img src="bandeiras/es.svg" width="20" alt="">: Todos los caminos llevan a Roma; este, además, declina](../Latin%20language%20Guides%20by%20Athena/Todos%20los%20caminos%20llevan%20a%20Roma%3B%20este%2C%20adem%C3%A1s%2C%20declina%20%28es%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Todos los caminos llevan a Roma; este, además, declina](../Latin%20language%20Guides%20by%20Athena/Todos%20los%20caminos%20llevan%20a%20Roma%2C%20este%2C%20adem%C3%A1s%2C%20declina%20%28es%29.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Tous les chemins mènent à Rome, le mien passe par l'ablatif](../Latin%20language%20Guides%20by%20Athena/Tous%20les%20chemins%20m%C3%A8nent%20%C3%A0%20Rome%2C%20le%20mien%20passe%20par%20l%27ablatif%20%28fr%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Rom wurde auch nicht an einem Tag dekliniert](../Latin%20language%20Guides%20by%20Athena/Rom%20wurde%20auch%20nicht%20an%20einem%20Tag%20dekliniert%20%28de%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Roma caput mundi, ablativo compreso](../Latin%20language%20Guides%20by%20Athena/Roma%20caput%20mundi%2C%20ablativo%20compreso%20%28it%29.pdf)
