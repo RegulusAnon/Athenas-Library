@@ -278,12 +278,15 @@ Athena's Library は、伝統的で、笑えて、詳しい語り口で、知識
 完全なゼロからプロのレベルまで、2年間の Arduino ガイド。
 
 <details>
-<summary>📖 言語別の版 (4)</summary>
+<summary>📖 言語別の版 (7)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Es lebt! Und hast du GND angeschlossen? - Arduino-Leitfaden für 2 Jahre](../Arduino/Es%20lebt%21%20Und%20hast%20du%20GND%20angeschlossen%20-%20Arduino-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Het leeft! En heb je de GND aangesloten? - Gids voor Arduino in 2 jaar](../Arduino/Het%20leeft%21%20En%20heb%20je%20de%20GND%20aangesloten%20-%20Gids%20voor%20Arduino%20in%202%20jaar%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: È vivo! E il GND, l’hai collegato? - Guida ad Arduino in 2 anni](../Arduino/%C3%88%20vivo%21%20E%20il%20GND%2C%20l%27hai%20collegato%20-%20Guida%20ad%20Arduino%20in%202%20anni%20%28it%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Լույսը եկա՜վ։ Իսկ GND-ն միացրե՞լ եք - Arduino-ի ուղեցույց 2 տարվա համար](../Arduino/%D4%BC%D5%B8%D6%82%D5%B5%D5%BD%D5%A8%20%D5%A5%D5%AF%D5%A1%D5%9C%D5%BE%D6%89%20%D4%BB%D5%BD%D5%AF%20GND-%D5%B6%20%D5%B4%D5%AB%D5%A1%D6%81%D6%80%D5%A5%D5%9E%D5%AC%20%D5%A5%D6%84%20-%20Arduino-%D5%AB%20%D5%B8%D6%82%D5%B2%D5%A5%D6%81%D5%B8%D6%82%D5%B5%D6%81%202%20%D5%BF%D5%A1%D6%80%D5%BE%D5%A1%20%D5%B0%D5%A1%D5%B4%D5%A1%D6%80%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: შუქი მოვიდა! GND შეაერთეთ? - Arduino-ს გზამკვლევი 2 წლისთვის](../Arduino/%E1%83%A8%E1%83%A3%E1%83%A5%E1%83%98%20%E1%83%9B%E1%83%9D%E1%83%95%E1%83%98%E1%83%93%E1%83%90%21%20GND%20%E1%83%A8%E1%83%94%E1%83%90%E1%83%94%E1%83%A0%E1%83%97%E1%83%94%E1%83%97%20-%20Arduino-%E1%83%A1%20%E1%83%92%E1%83%96%E1%83%90%E1%83%9B%E1%83%99%E1%83%95%E1%83%9A%E1%83%94%E1%83%95%E1%83%98%202%20%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1%20%28ka%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: İşıq gəldi! Bəs GND-ni qoşmusunuz? - 2 illik Arduino bələdçisi](../Arduino/%C4%B0%C5%9F%C4%B1q%20g%C9%99ldi%21%20B%C9%99s%20GND-ni%20qo%C5%9Fmusunuz%20-%202%20illik%20Arduino%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
 
 </details>
 
