@@ -232,7 +232,7 @@ C լեզվի 24-ամսյա ձեռնարկ։
 C++-ի ամբողջական 24-ամսյա ձեռնարկ՝ առաջին կետ-ստորակետից մինչև մասնագիտական մակարդակ։
 
 <details>
-<summary>📖 Հրատարակություններն ըստ լեզվի (22)</summary>
+<summary>📖 Հրատարակություններն ըստ լեզվի (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
@@ -254,6 +254,7 @@ C++-ի ամբողջական 24-ամսյա ձեռնարկ՝ առաջին կետ-�
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: لا ذاكرة تتسرّب ولا دموع تنزل⁩](../C%2B%2B/%D9%84%D8%A7%20%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%88%D9%84%D8%A7%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%AA%D9%86%D8%B2%D9%84%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: نه نشت حافظه، نه ریزش اشک⁩](../C%2B%2B/%D9%86%D9%87%20%D9%86%D8%B4%D8%AA%20%D8%AD%D8%A7%D9%81%D8%B8%D9%87%D8%8C%20%D9%86%D9%87%20%D8%B1%DB%8C%D8%B2%D8%B4%20%D8%A7%D8%B4%DA%A9%20%28fa%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 記憶體不漏，眼淚不流](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E4%B8%8D%E6%B5%81%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 記憶體唔漏，眼淚唔流 - 24 個月 C++ 完整指南](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E5%94%94%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E5%94%94%E6%B5%81%20-%2024%20%E5%80%8B%E6%9C%88%20C%2B%2B%20%E5%AE%8C%E6%95%B4%E6%8C%87%E5%8D%97%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: メモリも涙も漏らさない](../C%2B%2B/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%82%E6%B6%99%E3%82%82%E6%BC%8F%E3%82%89%E3%81%95%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 메모리도 눈물도 새지 않게](../C%2B%2B/%EB%A9%94%EB%AA%A8%EB%A6%AC%EB%8F%84%20%EB%88%88%EB%AC%BC%EB%8F%84%20%EC%83%88%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%28ko%29.pdf)
 
