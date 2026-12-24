@@ -63,7 +63,7 @@ Athena's Library არსებობს იმისთვის, რომ �
 
 გახსენით წიგნის სია და დააწკაპუნეთ ენაზე, რომ PDF აქვე, GitHub-ზე წაიკითხოთ. წიგნის საქაღალდეში ჩამოსატვირთი ბმულებიც არის.
 
-- 💻 **პროგრამირება:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [ლოგიკა, LLM-ები და აგენტები (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **პროგრამირება:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [ლოგიკა, LLM-ები და აგენტები (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **ენების შესწავლა:** 🥐 [ფრანგული <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [პორტუგალიური უცხოელებისთვის <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [ესპანური უცხოელებისთვის <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [რუსული უცხოელებისთვის <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [ბერძნული უცხოელებისთვის <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -216,6 +216,17 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 記憶體不漏，眼淚不流](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E4%B8%8D%E6%B5%81%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: メモリも涙も漏らさない](../C%2B%2B/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%82%E6%B6%99%E3%82%82%E6%BC%8F%E3%82%89%E3%81%95%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 메모리도 눈물도 새지 않게](../C%2B%2B/%EB%A9%94%EB%AA%A8%EB%A6%AC%EB%8F%84%20%EB%88%88%EB%AC%BC%EB%8F%84%20%EC%83%88%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%28ko%29.pdf)
+
+</details>
+
+### [SQL](../SQL/README.md)
+
+SQL-ის ორწლიანი სახელმძღვანელო, აბსოლუტური ნულიდან პროფესიულ დონემდე.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 
