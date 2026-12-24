@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Python do Zero Absoluto
 
 O guia gigante, engraçado e direto para quem nunca viu um código na vida.
