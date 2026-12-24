@@ -122,7 +122,7 @@ Hapni listën e një libri dhe klikoni mbi një gjuhë për ta lexuar PDF-në pi
 Udhëzues i plotë dyvjeçar për Java, nga «Përshëndetje, botë!» e parë deri te jeta profesionale.
 
 <details>
-<summary>📖 Botimet sipas gjuhës (23)</summary>
+<summary>📖 Botimet sipas gjuhës (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
@@ -145,6 +145,7 @@ Udhëzues i plotë dyvjeçar për Java, nga «Përshëndetje, botë!» e parë d
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پالتویت را بردار، همراه با try-catch⁩](../Java/%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 带上外套，还有 try-catch](../Java/%E5%B8%A6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E8%BF%98%E6%9C%89%20try-catch%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 帶上外套，還有 try-catch](../Java/%E5%B8%B6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E9%82%84%E6%9C%89%20try-catch%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 着返件褸，包返個 try-catch](../Java/%E7%9D%80%E8%BF%94%E4%BB%B6%E8%A4%B8%EF%BC%8C%E5%8C%85%E8%BF%94%E5%80%8B%20try-catch%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: コートを忘れずに、そして try-catch](../Java/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 외투를 챙기세요, 그리고 try-catch](../Java/%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf)
 
