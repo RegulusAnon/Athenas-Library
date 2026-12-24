@@ -60,8 +60,8 @@ Klicke auf einen Titel, um das PDF direkt hier auf GitHub zu lesen.
 - **[Nemm dei Jack mit un dei try-catch](../Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf)** · *Pälzisch (Rhine Franconian)*  
   Ein vollständiger Java-Leitfaden für zwei Jahre, vom ersten „Hallo, Welt!“ bis ins Berufsleben.  
   [Alle Sprachen](../Java/README.md)
-- **JavaScript**  
-  Noch keine Ausgabe in dieser Sprache  
+- **[undefined is kä Antwort](../JavaScript/undefined%20is%20k%C3%A4%20Antwort%20%28pfl%29.pdf)** · *Pälzisch (Rhine Franconian)*  
+  Ein JavaScript-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionellen Niveau.  
   [Alle Sprachen](../JavaScript/README.md)
 - **[En Speicherzugriffsfehler is kään Charakterfehler](../C/En%20Speicherzugriffsfehler%20is%20k%C3%A4%C3%A4n%20Charakterfehler%20%28pfl%29.pdf)** · *Pälzisch (Rhine Franconian)*  
   Ein C-Leitfaden für 24 Monate.  

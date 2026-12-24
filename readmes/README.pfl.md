@@ -60,8 +60,8 @@ Klick uf en Titel, dann kannscht des PDF glei do uf GitHub lese.
 - **[Nemm dei Jack mit un dei try-catch](../Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf)**  
   E vollstännicher Wechweiser dorch Java in zwä Johr, vum erschte „Hallo, Welt!“ bis ins Beruufslewe.  
   [Alle Sproche](../Java/README.md)
-- **JavaScript**  
-  Noch kä Ausgab in dere Sproch  
+- **[undefined is kä Antwort](../JavaScript/undefined%20is%20k%C3%A4%20Antwort%20%28pfl%29.pdf)**  
+  En Leitfade fer JavaScript in zwä Johr, vum absolute Nullpunkt bis zum professionelle Niveau.  
   [Alle Sproche](../JavaScript/README.md)
 - **[En Speicherzugriffsfehler is kään Charakterfehler](../C/En%20Speicherzugriffsfehler%20is%20k%C3%A4%C3%A4n%20Charakterfehler%20%28pfl%29.pdf)**  
   En Leitfade fer C in 24 Monat.  
