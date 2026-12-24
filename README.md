@@ -1,6 +1,29 @@
 <!-- Athena Ergane · Dedicado à Pantheon Corp -->
 # Athena's Library
 
+<details>
+<summary>🌐 Read this page in other languages · Leia esta página em outras línguas</summary>
+
+- [English](readmes/README.en.md)
+- [Español](readmes/README.es.md)
+- [Français](readmes/README.fr.md)
+- [Deutsch](readmes/README.de.md)
+- [Italiano](readmes/README.it.md)
+- [Català](readmes/README.ca.md)
+- [Latina](readmes/README.la.md)
+- [Pälzisch (Rhine Franconian)](readmes/README.pfl.md)
+- [Ελληνικά](readmes/README.el.md)
+- [Русский](readmes/README.ru.md)
+- [Türkçe](readmes/README.tr.md)
+- [العربية الفصحى](readmes/README.ar.md)
+- [العربية الخليجية](readmes/README.afb.md)
+- [فارسی](readmes/README.fa.md)
+- [繁體中文](readmes/README.zh-Hant.md)
+- [日本語](readmes/README.ja.md)
+- [한국어](readmes/README.ko.md)
+
+</details>
+
 > **Κοινὴ ἡ σοφία, ἀκριβὴς ἡ τέχνη, ἱλαρὰ ἡ μάθησις.**
 >
 > *Koinḕ hē sophía, akribḕs hē tékhnē, hilarà hē máthēsis.*
