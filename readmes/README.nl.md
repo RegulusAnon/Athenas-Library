@@ -141,14 +141,15 @@ Een complete Java-gids voor twee jaar, van je eerste “Hallo, wereld!” tot he
 
 </details>
 
-### [HTML](../HTML/README.md)
+### [Niet alles in het leven is een `<div>` - Gids voor HTML in 2 jaar](../HTML/README.md)
 
 Een HTML-gids voor twee jaar, van het absolute nulpunt tot professioneel niveau.
 
 <details>
-<summary>📖 Edities per taal (1)</summary>
+<summary>📖 Edities per taal (2)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Nem Tudo na Vida É `<div>`](../HTML/Nem%20Tudo%20na%20Vida%20%C3%89%20uma%20div%20-%20Guia%20de%20HTML%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Niet alles in het leven is een `<div>` - Gids voor HTML in 2 jaar](../HTML/Niet%20alles%20in%20het%20leven%20is%20een%20div%20-%20Gids%20voor%20HTML%20in%202%20jaar%20%28nl%29.pdf)
 
 </details>
 
