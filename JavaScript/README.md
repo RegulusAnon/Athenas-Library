@@ -21,6 +21,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | Türkçe | [undefined Bir Yanıt Değildir](undefined%20Bir%20Yan%C4%B1t%20De%C4%9Fildir%20%28tr%29.pdf) | 350 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20Bir%20Yan%C4%B1t%20De%C4%9Fildir%20%28tr%29.pdf) |
 | 繁體中文 | [undefined 不是答案](undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf) | 339 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf) |
 | 日本語 | [undefined は答えじゃない](undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf) | 356 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf) |
+| 한국어 | [undefined는 대답이 아니에요](undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf) | 344 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
