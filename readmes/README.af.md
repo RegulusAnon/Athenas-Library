@@ -313,12 +313,13 @@ Van programmeringslogika tot LLM's en agente in 24 maande.
 Frans van die eerste *bonjour* tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 
 <details>
-<summary>📖 Uitgawes volgens taal (16)</summary>
+<summary>📖 Uitgawes volgens taal (17)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: ¡Qué parientes tan falsos!](../French%20language%20Guides%20by%20Athena/Que-parientes-tan-falsos.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Niet met de Franse slag](../French%20language%20Guides%20by%20Athena/Niet%20met%20de%20Franse%20slag%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Scusate il francesismo](../French%20language%20Guides%20by%20Athena/Scusate%20il%20francesismo%20%28it%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Τρία φωνήεντα για ένα «ο»](../French%20language%20Guides%20by%20Athena/%CE%A4%CF%81%CE%AF%CE%B1%20%CF%86%CF%89%CE%BD%CE%AE%CE%B5%CE%BD%CF%84%CE%B1%20%CE%B3%CE%B9%CE%B1%20%CE%AD%CE%BD%CE%B1%20%C2%AB%CE%BF%C2%BB%20%28el%29.pdf)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ազնավուրից այն կողմ](../French%20language%20Guides%20by%20Athena/%D4%B1%D5%A6%D5%B6%D5%A1%D5%BE%D5%B8%D6%82%D6%80%D5%AB%D6%81%20%D5%A1%D5%B5%D5%B6%20%D5%AF%D5%B8%D5%B2%D5%B4%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ოთხმოცდაცხრამეტი: ფრანგებიც ასე ითვლიან](../French%20language%20Guides%20by%20Athena/%E1%83%9D%E1%83%97%E1%83%AE%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%93%E1%83%90%E1%83%AA%E1%83%AE%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%98%2C%20%E1%83%A4%E1%83%A0%E1%83%90%E1%83%9C%E1%83%92%E1%83%94%E1%83%91%E1%83%98%E1%83%AA%20%E1%83%90%E1%83%A1%E1%83%94%20%E1%83%98%E1%83%97%E1%83%95%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%20%28ka%29.pdf)
@@ -339,12 +340,13 @@ Frans van die eerste *bonjour* tot C2, met 'n eie uitgawe vir sprekers van elke 
 Portugees van die eerste *oi* tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 
 <details>
-<summary>📖 Uitgawes volgens taal (7)</summary>
+<summary>📖 Uitgawes volgens taal (8)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Mas oui, mais non](../Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een neus voor Portugees](../Portuguese%20language%20Guides%20by%20Athena/Een%20neus%20voor%20Portugees%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Il burro non si spalma](../Portuguese%20language%20Guides%20by%20Athena/Il%20burro%20non%20si%20spalma%20%28it%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
@@ -356,12 +358,13 @@ Portugees van die eerste *oi* tot C2, met 'n eie uitgawe vir sprekers van elke t
 Spaans van nul tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 
 <details>
-<summary>📖 Uitgawes volgens taal (6)</summary>
+<summary>📖 Uitgawes volgens taal (7)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Constipado, pas constipé](../Spanish%20language%20Guides%20by%20Athena/Constipado-pas-constipe.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Nooit meer Spaans benauwd](../Spanish%20language%20Guides%20by%20Athena/Nooit%20meer%20Spaans%20benauwd%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Gambas, nessun ferito](../Spanish%20language%20Guides%20by%20Athena/Gambas%2C%20nessun%20ferito%20%28it%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
 
@@ -372,7 +375,7 @@ Spaans van nul tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 Russies van nul tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 
 <details>
-<summary>📖 Uitgawes volgens taal (11)</summary>
+<summary>📖 Uitgawes volgens taal (12)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -380,6 +383,7 @@ Russies van nul tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: Six cas de conscience](../Russian%20language%20Guides%20by%20Athena/Six-cas-de-conscience.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Vier Fälle waren nur zum Aufwärmen](../Russian%20language%20Guides%20by%20Athena/Vier-Faelle-waren-nur-zum-Aufwaermen.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Met naamvallen en opstaan](../Russian%20language%20Guides%20by%20Athena/Met%20naamvallen%20en%20opstaan%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Guarda caso, sono sei](../Russian%20language%20Guides%20by%20Athena/Guarda%20caso%2C%20sono%20sei%20%28it%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ünlü Uyumu Yok, Hâlimiz Çok](../Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: ثلاث حالات لا تكفي⁩](../Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
@@ -393,7 +397,7 @@ Russies van nul tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 Grieks van nul tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 
 <details>
-<summary>📖 Uitgawes volgens taal (19)</summary>
+<summary>📖 Uitgawes volgens taal (20)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
@@ -401,6 +405,7 @@ Grieks van nul tot C2, met 'n eie uitgawe vir sprekers van elke taal.
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">: J'ai perdu mon latin, j'ai trouvé mon grec](../Greek%20language%20Guides%20by%20Athena/J%27ai%20perdu%20mon%20latin%2C%20j%27ai%20trouv%C3%A9%20mon%20grec%20%28fr%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das kommt mir spanisch vor. Ist aber Griechisch.](../Greek%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20spanisch%20vor.%20Ist%20aber%20Griechisch.%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Ik snapte er geen jota van](../Greek%20language%20Guides%20by%20Athena/Ik%20snapte%20er%20geen%20jota%20van%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Stessa faccia, altro alfabeto](../Greek%20language%20Guides%20by%20Athena/Stessa%20faccia%2C%20altro%20alfabeto%20%28it%29.pdf)
 - [Polski <img src="bandeiras/pl.svg" width="20" alt="">: Nie udawaj Greka. Zostań nim](../Greek%20language%20Guides%20by%20Athena/Nie%20udawaj%20Greka.%20Zosta%C5%84%20nim%20%28pl%29.pdf)
 - [Shqip <img src="bandeiras/al.svg" width="20" alt="">: «Ne» do të thotë «po»](../Greek%20language%20Guides%20by%20Athena/Ne%20do%20t%C3%AB%20thot%C3%AB%20po%20%28sq%29.pdf)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Սուրճը մերն է, օմեգան՝ նրանց](../Greek%20language%20Guides%20by%20Athena/%D5%8D%D5%B8%D6%82%D6%80%D5%B3%D5%A8%20%D5%B4%D5%A5%D6%80%D5%B6%20%D5%A7%2C%20%D6%85%D5%B4%D5%A5%D5%A3%D5%A1%D5%B6%D5%9D%20%D5%B6%D6%80%D5%A1%D5%B6%D6%81%20%28hy%29.pdf)
