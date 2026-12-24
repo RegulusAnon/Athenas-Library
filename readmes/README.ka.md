@@ -302,7 +302,7 @@ Arduino-ს ორწლიანი სახელმძღვანელო,
 უზარმაზარი, სახალისო და პირდაპირი სახელმძღვანელო მათთვის, ვისაც ცხოვრებაში კოდი არ უნახავს.
 
 <details>
-<summary>📖 გამოცემები ენების მიხედვით (23)</summary>
+<summary>📖 გამოცემები ენების მიხედვით (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
@@ -323,6 +323,7 @@ Arduino-ს ორწლიანი სახელმძღვანელო,
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بايثون من الصفر المطلق - الدليل العملاق⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%82%20-%20%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: بايثون من الصفر الصجي⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AC%D9%8A%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پایتون از صفرِ مطلق⁩](../Python%20do%20Zero%20Absoluto/%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86%20%D8%A7%D8%B2%20%D8%B5%D9%81%D8%B1%D9%90%20%D9%85%D8%B7%D9%84%D9%82%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: Python 绝对零基础](../Python%20do%20Zero%20Absoluto/Python%20%E7%BB%9D%E5%AF%B9%E9%9B%B6%E5%9F%BA%E7%A1%80%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: Python 絕對零基礎 - 超大指南](../Python%20do%20Zero%20Absoluto/Python%20%E7%B5%95%E5%B0%8D%E9%9B%B6%E5%9F%BA%E7%A4%8E%20-%20%E8%B6%85%E5%A4%A7%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Python 由零到搞掂](../Python%20do%20Zero%20Absoluto/Python%20%E7%94%B1%E9%9B%B6%E5%88%B0%E6%90%9E%E6%8E%82%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 本当のゼロから始めるPython](../Python%20do%20Zero%20Absoluto/%E6%9C%AC%E5%BD%93%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8BPython%20%28ja%29.pdf)
@@ -400,7 +401,7 @@ Arduino-ს ორწლიანი სახელმძღვანელო,
 პორტუგალიური პირველი *oi*-დან C2-მდე, ცალკე გამოცემით თითოეულ ენაზე მოლაპარაკეთათვის.
 
 <details>
-<summary>📖 გამოცემები ენების მიხედვით (12)</summary>
+<summary>📖 გამოცემები ენების მიხედვით (13)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -413,6 +414,7 @@ Arduino-ს ორწლიანი სახელმძღვანელო,
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Quem kimdir?](../Portuguese%20language%20Guides%20by%20Athena/Quem%20kimdir%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 这串葡萄不酸](../Portuguese%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
 
 </details>
