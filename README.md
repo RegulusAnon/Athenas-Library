@@ -8,7 +8,7 @@ Guias e livros em PDF, com uma pasta para cada livro. Clique num idioma para ler
 ## Índice
 
 - **Programação:** [Java](Java/README.md) · [JavaScript](JavaScript/README.md) · [C](C/README.md) · [C++](C%2B%2B/README.md) · [Python](Python%20do%20Zero%20Absoluto/README.md) · [Lógica, LLMs e agentes (Guia do Claudão)](O%20Guia%20do%20Claud%C3%A3o/README.md)
-- **Aprender idiomas:** [Francês](French%20language%20Guides%20by%20Athena/README.md) · [Português para estrangeiros](Portuguese%20language%20Guides%20by%20Athena/README.md) · [Russo para estrangeiros](Russian%20language%20Guides%20by%20Athena/README.md)
+- **Aprender idiomas:** [Francês](French%20language%20Guides%20by%20Athena/README.md) · [Português para estrangeiros](Portuguese%20language%20Guides%20by%20Athena/README.md) · [Espanhol para estrangeiros](Spanish%20language%20Guides%20by%20Athena/README.md) · [Russo para estrangeiros](Russian%20language%20Guides%20by%20Athena/README.md)
 
 ## Programação
 
@@ -61,6 +61,12 @@ Francês do primeiro *bonjour* ao C2, com uma edição própria para falantes de
 Português do primeiro *oi* ao C2, com uma edição própria para falantes de cada idioma.
 
 [English](Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf) · [Español](Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf) · [Français](Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf) · [Русский](Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf) · [العربية الفصحى](Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf) · [日本語](Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
+
+### [Guias de espanhol para estrangeiros](Spanish%20language%20Guides%20by%20Athena/README.md)
+
+Espanhol do zero ao C2, com uma edição própria para falantes de cada idioma.
+
+[Português (Brasil)](Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf) · [English](Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf) · [Français](Spanish%20language%20Guides%20by%20Athena/Constipado-pas-constipe.pdf) · [Русский](Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf) · [日本語](Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
 
 ### [Guias de russo para estrangeiros](Russian%20language%20Guides%20by%20Athena/README.md)
 
