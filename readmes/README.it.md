@@ -22,10 +22,15 @@
 - [Български <img src="bandeiras/bg.svg" width="20" alt="">](README.bg.md)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">](README.az.md)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">](README.id.md)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">](README.vi.md)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">](README.sw.md)
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
 - [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
@@ -64,7 +69,7 @@ E migliora con l’uso. Se trovi un errore, o una traduzione che suona strana ne
 Apri l’elenco di un libro e fai clic su una lingua per leggere il PDF qui, su GitHub. Nella cartella del libro ci sono anche i link per scaricarlo.
 
 - 💻 **Programmazione:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logica, LLM e agenti (La guida del signor Claude per giovani programmatori)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- 🗣️ **Imparare le lingue:** 🥐 [Francese <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portoghese per stranieri <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spagnolo per stranieri <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russo per stranieri <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Greco per stranieri <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md)
+- 🗣️ **Imparare le lingue:** 🥐 [Francese <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portoghese per stranieri <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spagnolo per stranieri <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russo per stranieri <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Greco per stranieri <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latino <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md)
 
 <details>
 <summary>🌐 Read this page in other languages · Leggi questa pagina in altre lingue</summary>
@@ -87,10 +92,15 @@ Apri l’elenco di un libro e fai clic su una lingua per leggere il PDF qui, su 
 - [Български <img src="bandeiras/bg.svg" width="20" alt="">](README.bg.md)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">](README.az.md)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">](README.id.md)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">](README.vi.md)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">](README.sw.md)
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
 - [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
@@ -388,6 +398,38 @@ Greco da zero al C2, con un’edizione apposita per i parlanti di ogni lingua.
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بعد از ماراتن، بفرمایید قهوه⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 這不是天書，是希臘文](../Greek%20language%20Guides%20by%20Athena/%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ギリギリセーフ、ギリシャ語](../Greek%20language%20Guides%20by%20Athena/%E3%82%AE%E3%83%AA%E3%82%AE%E3%83%AA%E3%82%BB%E3%83%BC%E3%83%95%E3%80%81%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3%E8%AA%9E%20%28ja%29.pdf)
+
+</details>
+
+### [Guide di latino](../Latin%20language%20Guides%20by%20Athena/README.md)
+
+Latino classico da zero a Virgilio, con un’edizione apposita per i parlanti di ogni lingua.
+
+<details>
+<summary>📖 Edizioni per lingua (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](../Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](../Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Todos los caminos llevan a Roma; este, además, declina](../Latin%20language%20Guides%20by%20Athena/Todos%20los%20caminos%20llevan%20a%20Roma%3B%20este%2C%20adem%C3%A1s%2C%20declina%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Tous les chemins mènent à Rome, le mien passe par l'ablatif](../Latin%20language%20Guides%20by%20Athena/Tous%20les%20chemins%20m%C3%A8nent%20%C3%A0%20Rome%2C%20le%20mien%20passe%20par%20l%27ablatif%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Rom wurde auch nicht an einem Tag dekliniert](../Latin%20language%20Guides%20by%20Athena/Rom%20wurde%20auch%20nicht%20an%20einem%20Tag%20dekliniert%20%28de%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Roma caput mundi, ablativo compreso](../Latin%20language%20Guides%20by%20Athena/Roma%20caput%20mundi%2C%20ablativo%20compreso%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ρωμιοί είμαστε, λατινικά θα μάθουμε](../Latin%20language%20Guides%20by%20Athena/%CE%A1%CF%89%CE%BC%CE%B9%CE%BF%CE%AF%20%CE%B5%CE%AF%CE%BC%CE%B1%CF%83%CF%84%CE%B5%2C%20%CE%BB%CE%B1%CF%84%CE%B9%CE%BD%CE%B9%CE%BA%CE%AC%20%CE%B8%CE%B1%20%CE%BC%CE%AC%CE%B8%CE%BF%CF%85%CE%BC%CE%B5%20%28el%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: შვიდი ბრუნვიდან შვიდ ბორცვამდე](../Latin%20language%20Guides%20by%20Athena/%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%98%E1%83%93%E1%83%90%E1%83%9C%20%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%20%E1%83%91%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%95%E1%83%90%E1%83%9B%E1%83%93%E1%83%94%20%28ka%29.pdf)
+- [მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: კოლხეთიშე რომიშა](../Latin%20language%20Guides%20by%20Athena/%E1%83%99%E1%83%9D%E1%83%9A%E1%83%AE%E1%83%94%E1%83%97%E1%83%98%E1%83%A8%E1%83%94%20%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A8%E1%83%90%20%28xmf%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Третий Рим учит язык первого](../Latin%20language%20Guides%20by%20Athena/%D0%A2%D1%80%D0%B5%D1%82%D0%B8%D0%B9%20%D0%A0%D0%B8%D0%BC%20%D1%83%D1%87%D0%B8%D1%82%20%D1%8F%D0%B7%D1%8B%D0%BA%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Roma Bir Günde Çekilmedi](../Latin%20language%20Guides%20by%20Athena/Roma%20Bir%20G%C3%BCnde%20%C3%87ekilmedi%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Bütün yollar Romaya aparır, bu yol isə altı haldan keçir](../Latin%20language%20Guides%20by%20Athena/B%C3%BCt%C3%BCn%20yollar%20Romaya%20apar%C4%B1r%2C%20bu%20yol%20is%C9%99%20alt%C4%B1%20haldan%20ke%C3%A7ir%20%28az%29.pdf)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Banyak Jalan Menuju Roma, Semuanya Lewat Deklinasi](../Latin%20language%20Guides%20by%20Athena/Banyak%20Jalan%20Menuju%20Roma%2C%20Semuanya%20Lewat%20Deklinasi%20%28id%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">: Đường nào cũng về La Mã, mà đường này có tới sáu cách](../Latin%20language%20Guides%20by%20Athena/%C4%90%C6%B0%E1%BB%9Dng%20n%C3%A0o%20c%C5%A9ng%20v%E1%BB%81%20La%20M%C3%A3%2C%20m%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20n%C3%A0y%20c%C3%B3%20t%E1%BB%9Bi%20s%C3%A1u%20c%C3%A1ch%20%28vi%29.pdf)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Njia Zote Huelekea Roma, Hii Ina Ngeli Tano](../Latin%20language%20Guides%20by%20Athena/Njia%20Zote%20Huelekea%20Roma%2C%20Hii%20Ina%20Ngeli%20Tano%20%28sw%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: كل الطرق تؤدي إلى روما، إلا الممنوع من الصرف⁩](../Latin%20language%20Guides%20by%20Athena/%D9%83%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%AA%D8%A4%D8%AF%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%B1%D9%88%D9%85%D8%A7%D8%8C%20%D8%A5%D9%84%D8%A7%20%D8%A7%D9%84%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D8%B1%D9%81%20%28ar%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: همهٔ راه‌ها به روم ختم می‌شود، بعد از صرف فعل⁩](../Latin%20language%20Guides%20by%20Athena/%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20%D8%B1%D9%88%D9%85%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%D8%8C%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D8%B5%D8%B1%D9%81%20%D9%81%D8%B9%D9%84%20%28fa%29.pdf)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: रोम-रोम में रोम](../Latin%20language%20Guides%20by%20Athena/%E0%A4%B0%E0%A5%8B%E0%A4%AE-%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%28hi%29.pdf)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: রোমের নামে রোমাঞ্চ](../Latin%20language%20Guides%20by%20Athena/%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%20%28bn%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 條條大路通羅馬，這條要變格](../Latin%20language%20Guides%20by%20Athena/%E6%A2%9D%E6%A2%9D%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BE%85%E9%A6%AC%EF%BC%8C%E9%80%99%E6%A2%9D%E8%A6%81%E8%AE%8A%E6%A0%BC%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ローマは一日にして活用せず](../Latin%20language%20Guides%20by%20Athena/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AF%E4%B8%80%E6%97%A5%E3%81%AB%E3%81%97%E3%81%A6%E6%B4%BB%E7%94%A8%E3%81%9B%E3%81%9A%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 모든 길은 로마로 통한다, 조사 없이도](../Latin%20language%20Guides%20by%20Athena/%EB%AA%A8%EB%93%A0%20%EA%B8%B8%EC%9D%80%20%EB%A1%9C%EB%A7%88%EB%A1%9C%20%ED%86%B5%ED%95%9C%EB%8B%A4%2C%20%EC%A1%B0%EC%82%AC%20%EC%97%86%EC%9D%B4%EB%8F%84%20%28ko%29.pdf)
 
 </details>
 
