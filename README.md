@@ -243,9 +243,10 @@ O guia completo de C++ em 24 meses, do primeiro ponto e vírgula ao nível profi
 Guia de SQL em dois anos, do primeiro `SELECT` ao trabalho profissional com PostgreSQL.
 
 <details>
-<summary>📖 Edições por idioma (1)</summary>
+<summary>📖 Edições por idioma (2)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Nederlands <img src="readmes/bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
 
 </details>
 
