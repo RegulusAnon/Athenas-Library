@@ -292,7 +292,7 @@
 الدليل الضخم والمهضوم والمباشر للي ما شاف كود بحياته.
 
 <details>
-<summary>📖 النسخ حسب اللغة (22)</summary>
+<summary>📖 النسخ حسب اللغة (23)</summary>
 
 - ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto⁩](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - ‏[⁦English <img src="bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide⁩](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
@@ -314,6 +314,7 @@
 - ‏[⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: بايثون من الصفر الصجي⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AC%D9%8A%20%28afb%29.pdf)
 - ‏[⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پایتون از صفرِ مطلق⁩](../Python%20do%20Zero%20Absoluto/%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86%20%D8%A7%D8%B2%20%D8%B5%D9%81%D8%B1%D9%90%20%D9%85%D8%B7%D9%84%D9%82%20%28fa%29.pdf)
 - ‏[⁦繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: Python 絕對零基礎 - 超大指南⁩](../Python%20do%20Zero%20Absoluto/Python%20%E7%B5%95%E5%B0%8D%E9%9B%B6%E5%9F%BA%E7%A4%8E%20-%20%E8%B6%85%E5%A4%A7%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf)
+- ‏[⁦粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Python 由零到搞掂⁩](../Python%20do%20Zero%20Absoluto/Python%20%E7%94%B1%E9%9B%B6%E5%88%B0%E6%90%9E%E6%8E%82%20%28yue%29.pdf)
 - ‏[⁦日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 本当のゼロから始めるPython⁩](../Python%20do%20Zero%20Absoluto/%E6%9C%AC%E5%BD%93%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8BPython%20%28ja%29.pdf)
 - ‏[⁦한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 진짜 0부터 시작하는 파이썬⁩](../Python%20do%20Zero%20Absoluto/%EC%A7%84%EC%A7%9C%200%EB%B6%80%ED%84%B0%20%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94%20%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%28ko%29.pdf)
 
