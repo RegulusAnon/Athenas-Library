@@ -13,9 +13,13 @@
 - [Català](README.ca.md)
 - [Latina](README.la.md)
 - [Pälzisch (Rhine Franconian)](README.pfl.md)
+- [Հայերեն](README.hy.md)
+- [ქართული](README.ka.md)
 - [Русский](README.ru.md)
 - [Türkçe](README.tr.md)
+- [Azərbaycan dili](README.az.md)
 - [العربية الفصحى](README.ar.md)
+- [العربية الشامية](README.apc.md)
 - [العربية الخليجية](README.afb.md)
 - [فارسی](README.fa.md)
 - [繁體中文](README.zh-Hant.md)
@@ -102,7 +106,7 @@
 
 Γαλλικά από το πρώτο *bonjour* ως το C2, με ξεχωριστή έκδοση για τους ομιλητές κάθε γλώσσας.
 
-[Português (Brasil)](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf) · [English](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf) · [Español](../French%20language%20Guides%20by%20Athena/Que-parientes-tan-falsos.pdf) · [Русский](../French%20language%20Guides%20by%20Athena/Francais-pour-russophones.pdf) · [日本語](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
+[Português (Brasil)](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf) · [English](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf) · [Español](../French%20language%20Guides%20by%20Athena/Que-parientes-tan-falsos.pdf) · [Ελληνικά](../French%20language%20Guides%20by%20Athena/%CE%A4%CF%81%CE%AF%CE%B1%20%CF%86%CF%89%CE%BD%CE%AE%CE%B5%CE%BD%CF%84%CE%B1%20%CE%B3%CE%B9%CE%B1%20%CE%AD%CE%BD%CE%B1%20%C2%AB%CE%BF%C2%BB%20%28el%29.pdf) · [Հայերեն](../French%20language%20Guides%20by%20Athena/%D4%B1%D5%A6%D5%B6%D5%A1%D5%BE%D5%B8%D6%82%D6%80%D5%AB%D6%81%20%D5%A1%D5%B5%D5%B6%20%D5%AF%D5%B8%D5%B2%D5%B4%20%28hy%29.pdf) · [ქართული](../French%20language%20Guides%20by%20Athena/%E1%83%9D%E1%83%97%E1%83%AE%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%93%E1%83%90%E1%83%AA%E1%83%AE%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%98%2C%20%E1%83%A4%E1%83%A0%E1%83%90%E1%83%9C%E1%83%92%E1%83%94%E1%83%91%E1%83%98%E1%83%AA%20%E1%83%90%E1%83%A1%E1%83%94%20%E1%83%98%E1%83%97%E1%83%95%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%20%28ka%29.pdf) · [Русский](../French%20language%20Guides%20by%20Athena/Francais-pour-russophones.pdf) · [Türkçe](../French%20language%20Guides%20by%20Athena/%C5%9Eof%C3%B6r%2C%20Kuaf%C3%B6r%2C%20Asans%C3%B6r%2C%20Me%C4%9Fer%20Frans%C4%B1zca%20Biliyormu%C5%9Fuz%20%28tr%29.pdf) · [Azərbaycan dili](../French%20language%20Guides%20by%20Athena/Doxsan%20doqquz.%20%C6%8Fvv%C9%99lc%C9%99%20d%C3%B6rd%C3%BC%20iyirmiy%C9%99%20vur%20%28az%29.pdf) · [العربية الفصحى](../French%20language%20Guides%20by%20Athena/%D9%86%D8%AD%D9%86%20%D9%84%D8%A7%20%D9%86%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A7%D8%AA%D8%8C%20%D9%88%D9%87%D9%85%20%D9%84%D8%A7%20%D9%8A%D9%86%D8%B7%D9%82%D9%88%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%20%28ar%29.pdf) · [العربية الشامية](../French%20language%20Guides%20by%20Athena/%D8%A8%D9%88%D9%86%D8%AC%D9%88%D8%B1%D9%8A%D9%86%20%D9%88%D9%85%D9%8A%D8%B1%D8%B3%D9%8A%20%D9%83%D8%AA%D9%8A%D8%B1%20%28apc%29.pdf) · [العربية الخليجية](../French%20language%20Guides%20by%20Athena/%D9%85%D9%88%20%D9%83%D9%84%20%D8%AD%D8%B1%D9%81%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%20%D9%8A%D9%86%D9%82%D8%A7%D9%84%20%28afb%29.pdf) · [فارسی](../French%20language%20Guides%20by%20Athena/%D9%85%D8%B1%D8%B3%DB%8C%20%D8%B1%D8%A7%20%DA%A9%D9%87%20%D8%A8%D9%84%D8%AF%20%D8%A8%D9%88%D8%AF%DB%8C%D9%85%20%28fa%29.pdf) · [繁體中文](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%94%B8%20%28zh-Hant%29.pdf) · [日本語](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
 
 ### [Οδηγοί πορτογαλικών για ξένους](../Portuguese%20language%20Guides%20by%20Athena/README.md)
 
