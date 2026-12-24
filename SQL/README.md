@@ -11,6 +11,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | --- | --- | ---: | --- |
 | Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [DELETE Sem WHERE, Nem Pensar - Guia de SQL em 2 anos](DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf) | 355 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf) |
 | Nederlands <img src="../readmes/bandeiras/nl.svg" width="20" alt=""> | [DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf) | 380 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf) |
+| Italiano <img src="../readmes/bandeiras/it.svg" width="20" alt=""> | [DELETE senza WHERE? Neanche per sogno - Guida all’SQL in 2 anni](DELETE%20senza%20WHERE%2C%20neanche%20per%20sogno%20-%20Guida%20all%27SQL%20in%202%20anni%20%28it%29.pdf) | 373 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/SQL/DELETE%20senza%20WHERE%2C%20neanche%20per%20sogno%20-%20Guida%20all%27SQL%20in%202%20anni%20%28it%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
