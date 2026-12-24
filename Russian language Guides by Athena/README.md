@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Guias de russo para estrangeiros
 
 Russo do zero ao C2, com uma edição própria para falantes de cada idioma.
