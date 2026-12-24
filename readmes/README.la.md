@@ -273,10 +273,11 @@ Dux ad linguam SQL duobus annis discendam, a nihilo absoluto usque ad gradum pro
 Dux ad linguam Arduino duobus annis discendam, a nihilo absoluto usque ad gradum professionalem.
 
 <details>
-<summary>📖 Editiones secundum linguas (2)</summary>
+<summary>📖 Editiones secundum linguas (3)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Het leeft! En heb je de GND aangesloten? - Gids voor Arduino in 2 jaar](../Arduino/Het%20leeft%21%20En%20heb%20je%20de%20GND%20aangesloten%20-%20Gids%20voor%20Arduino%20in%202%20jaar%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: È vivo! E il GND, l’hai collegato? - Guida ad Arduino in 2 anni](../Arduino/%C3%88%20vivo%21%20E%20il%20GND%2C%20l%27hai%20collegato%20-%20Guida%20ad%20Arduino%20in%202%20anni%20%28it%29.pdf)
 
 </details>
 
