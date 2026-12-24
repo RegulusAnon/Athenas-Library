@@ -10,6 +10,7 @@
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
+- [Afrikaans <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](README.af.md)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">](README.it.md)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
@@ -70,7 +71,7 @@ Athena's Library-ն ստեղծվել է, որպեսզի գիտելիքը դար�
 Բացեք գրքի ցանկը և սեղմեք լեզվի վրա՝ PDF-ը հենց այստեղ՝ GitHub-ում կարդալու համար։ Գրքի պանակում կան նաև ներբեռնման հղումները։
 
 - 💻 **Ծրագրավորում:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Տրամաբանություն, LLM-ներ և գործակալներ (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- 🗣️ **Լեզուների ուսուցում:** 🥐 [Ֆրանսերեն <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Պորտուգալերեն օտարերկրացիների համար <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Իսպաներեն օտարերկրացիների համար <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Ռուսերեն օտարերկրացիների համար <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Հունարեն օտարերկրացիների համար <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Լատիներեն <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md)
+- 🗣️ **Լեզուների ուսուցում:** 🥐 [Ֆրանսերեն <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Պորտուգալերեն օտարերկրացիների համար <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Իսպաներեն օտարերկրացիների համար <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Ռուսերեն օտարերկրացիների համար <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Հունարեն օտարերկրացիների համար <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Լատիներեն <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Աֆրիկաանս օտարերկրացիների համար <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
 
 <details>
 <summary>🌐 Read this page in other languages · Կարդացեք այս էջը այլ լեզուներով</summary>
@@ -81,6 +82,7 @@ Athena's Library-ն ստեղծվել է, որպեսզի գիտելիքը դար�
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
+- [Afrikaans <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](README.af.md)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">](README.it.md)
 - [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
@@ -443,6 +445,38 @@ SQL-ի երկամյա ձեռնարկ՝ բացարձակ զրոյից մինչև 
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 條條大路通羅馬，這條要變格](../Latin%20language%20Guides%20by%20Athena/%E6%A2%9D%E6%A2%9D%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BE%85%E9%A6%AC%EF%BC%8C%E9%80%99%E6%A2%9D%E8%A6%81%E8%AE%8A%E6%A0%BC%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ローマは一日にして活用せず](../Latin%20language%20Guides%20by%20Athena/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AF%E4%B8%80%E6%97%A5%E3%81%AB%E3%81%97%E3%81%A6%E6%B4%BB%E7%94%A8%E3%81%9B%E3%81%9A%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 모든 길은 로마로 통한다, 조사 없이도](../Latin%20language%20Guides%20by%20Athena/%EB%AA%A8%EB%93%A0%20%EA%B8%B8%EC%9D%80%20%EB%A1%9C%EB%A7%88%EB%A1%9C%20%ED%86%B5%ED%95%9C%EB%8B%A4%2C%20%EC%A1%B0%EC%82%AC%20%EC%97%86%EC%9D%B4%EB%8F%84%20%28ko%29.pdf)
+
+</details>
+
+### [Աֆրիկաանսի ձեռնարկներ օտարերկրացիների համար](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
+
+Աֆրիկաանս՝ առաջին *goeiemôre*-ից մինչև վերջին *ja-nee*-ն, առանձին հրատարակությամբ յուրաքանչյուր լեզվով խոսողների համար։
+
+<details>
+<summary>📖 Հրատարակություններն ըստ լեզվի (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Sei Não, Mas Vou Aprender](../Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: I Don’t Know Nothing (Yet)](../Afrikaans%20language%20Guides%20by%20Athena/I%20Don%27t%20Know%20Nothing%20%28Yet%29%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: No Sé Nada de Nada (Todavía)](../Afrikaans%20language%20Guides%20by%20Athena/No%20S%C3%A9%20Nada%20de%20Nada%20%28Todav%C3%ADa%29%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Un Nie ne vient jamais seul](../Afrikaans%20language%20Guides%20by%20Athena/Un%20Nie%20ne%20vient%20jamais%20seul%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Doppelt verneint hält besser](../Afrikaans%20language%20Guides%20by%20Athena/Doppelt%20verneint%20h%C3%A4lt%20besser%20%28de%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Non C’è Nie Senza Nie](../Afrikaans%20language%20Guides%20by%20Athena/Non%20C%E2%80%99%C3%A8%20Nie%20Senza%20Nie%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ένα nie δεν φέρνει την άρνηση](../Afrikaans%20language%20Guides%20by%20Athena/%CE%88%CE%BD%CE%B1%20nie%20%CE%B4%CE%B5%CE%BD%20%CF%86%CE%AD%CF%81%CE%BD%CE%B5%CE%B9%20%CF%84%CE%B7%CE%BD%20%CE%AC%CF%81%CE%BD%CE%B7%CF%83%CE%B7%20%28el%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ერთი არა არ კმარა](../Afrikaans%20language%20Guides%20by%20Athena/%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%90%E1%83%A0%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%99%E1%83%9B%E1%83%90%E1%83%A0%E1%83%90%20%28ka%29.pdf)
+- [მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: ქო დო ვარ](../Afrikaans%20language%20Guides%20by%20Athena/%E1%83%A5%E1%83%9D%20%E1%83%93%E1%83%9D%20%E1%83%95%E1%83%90%E1%83%A0%20%28xmf%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Семь раз отмерь, два раза nie](../Afrikaans%20language%20Guides%20by%20Athena/%D0%A1%D0%B5%D0%BC%D1%8C%20%D1%80%D0%B0%D0%B7%20%D0%BE%D1%82%D0%BC%D0%B5%D1%80%D1%8C%2C%20%D0%B4%D0%B2%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B0%20nie%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Bir Nie’nin Nesi Var, İki Nie’nin Sesi Var](../Afrikaans%20language%20Guides%20by%20Athena/Bir%20Nie%E2%80%99nin%20Nesi%20Var%2C%20%C4%B0ki%20Nie%E2%80%99nin%20Sesi%20Var%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Tək Nie-dən Səs Çıxmaz](../Afrikaans%20language%20Guides%20by%20Athena/T%C9%99k%20Nie-d%C9%99n%20S%C9%99s%20%C3%87%C4%B1xmaz%20%28az%29.pdf)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Dari Pisang ke Piesang](../Afrikaans%20language%20Guides%20by%20Athena/Dari%20Pisang%20ke%20Piesang%20%28id%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">: Đã Nie Thì Nie Cho Trót](../Afrikaans%20language%20Guides%20by%20Athena/%C4%90%C3%A3%20Nie%20Th%C3%AC%20Nie%20Cho%20Tr%C3%B3t%20%28vi%29.pdf)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Haba na Haba, Nie na Nie](../Afrikaans%20language%20Guides%20by%20Athena/Haba%20na%20Haba%2C%20Nie%20na%20Nie%20%28sw%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: لا مرّتين، وأهلًا ألف مرّة⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D9%84%D8%A7%20%D9%85%D8%B1%D9%91%D8%AA%D9%8A%D9%86%D8%8C%20%D9%88%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%A3%D9%84%D9%81%20%D9%85%D8%B1%D9%91%D8%A9%20%28ar%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: تا دو نشه، nie نشه⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D8%AA%D8%A7%20%D8%AF%D9%88%20%D9%86%D8%B4%D9%87%D8%8C%20nie%20%D9%86%D8%B4%D9%87%20%28fa%29.pdf)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: एक nie से भले दो](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A4%8F%E0%A4%95%20nie%20%E0%A4%B8%E0%A5%87%20%E0%A4%AD%E0%A4%B2%E0%A5%87%20%E0%A4%A6%E0%A5%8B%20%28hi%29.pdf)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: একটা না-তে হয় না](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A7%87%20%E0%A6%B9%E0%A6%AF%E0%A6%BC%20%E0%A6%A8%E0%A6%BE%20%28bn%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 一不做，二不休](../Afrikaans%20language%20Guides%20by%20Athena/%E4%B8%80%E4%B8%8D%E5%81%9A%EF%BC%8C%E4%BA%8C%E4%B8%8D%E4%BC%91%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ないないづくしのアフリカーンス語](../Afrikaans%20language%20Guides%20by%20Athena/%E3%81%AA%E3%81%84%E3%81%AA%E3%81%84%E3%81%A5%E3%81%8F%E3%81%97%E3%81%AE%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%BC%E3%83%B3%E3%82%B9%E8%AA%9E%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 가는 nie가 고와야 오는 nie가 곱다](../Afrikaans%20language%20Guides%20by%20Athena/%EA%B0%80%EB%8A%94%20nie%EA%B0%80%20%EA%B3%A0%EC%99%80%EC%95%BC%20%EC%98%A4%EB%8A%94%20nie%EA%B0%80%20%EA%B3%B1%EB%8B%A4%20%28ko%29.pdf)
 
 </details>
 
