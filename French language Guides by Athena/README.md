@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Guias de francês
 
 Francês do primeiro *bonjour* ao C2, com uma edição própria para falantes de cada idioma.
