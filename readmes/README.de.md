@@ -59,7 +59,7 @@ Und es wird durch Gebrauch besser. Wenn du einen Fehler findest oder eine Übers
 
 Klicke auf eine Sprache, um das PDF direkt hier auf GitHub zu lesen, oder öffne den Ordner des Buches, um auch die Download-Links zu sehen.
 
-- **Programmieren:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Logik, LLMs und Agenten (Em Herr Claude sei Leitfade fer junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- **Programmieren:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Logik, LLMs und Agenten (Herrn Claudes Leitfaden für junge Programmierer)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - **Sprachen lernen:** [Französisch](../French%20language%20Guides%20by%20Athena/README.md) · [Portugiesisch für Ausländer](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Spanisch für Ausländer](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Russisch für Ausländer](../Russian%20language%20Guides%20by%20Athena/README.md)
 
 ## Programmieren
@@ -175,7 +175,7 @@ Der riesige, lustige und direkte Leitfaden für alle, die noch nie im Leben Code
 - [日本語: 本当のゼロから始めるPython](../Python%20do%20Zero%20Absoluto/%E6%9C%AC%E5%BD%93%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8BPython%20%28ja%29.pdf)
 - [한국어: 진짜 0부터 시작하는 파이썬](../Python%20do%20Zero%20Absoluto/%EC%A7%84%EC%A7%9C%200%EB%B6%80%ED%84%B0%20%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94%20%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%28ko%29.pdf)
 
-### [Em Herr Claude sei Leitfade fer junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+### [Herrn Claudes Leitfaden für junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 
 Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 
@@ -183,6 +183,7 @@ Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 - [English: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
 - [Español: La guía de Claudión para jóvenes programadores](../O%20Guia%20do%20Claud%C3%A3o/La%20gu%C3%ADa%20de%20Claudi%C3%B3n%20para%20j%C3%B3venes%20programadores%20%28es%29.pdf)
 - [Français: Le guide de Monsieur Claude pour les jeunes programmeurs](../O%20Guia%20do%20Claud%C3%A3o/Le%20guide%20de%20Monsieur%20Claude%20pour%20les%20jeunes%20programmeurs%20%28fr%29.pdf)
+- [Deutsch: Herrn Claudes Leitfaden für junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/Herrn%20Claudes%20Leitfaden%20f%C3%BCr%20junge%20Programmierer%20%28de%29.pdf)
 - [Italiano: La guida del signor Claude per giovani programmatori](../O%20Guia%20do%20Claud%C3%A3o/La%20guida%20del%20signor%20Claude%20per%20giovani%20programmatori%20%28it%29.pdf)
 - [Català: La guia del senyor Claude per a joves programadors](../O%20Guia%20do%20Claud%C3%A3o/La%20guia%20del%20senyor%20Claude%20per%20a%20joves%20programadors%20%28ca%29.pdf)
 - [Latina: Magistri Claudii Dux iuvenum programmatorum](../O%20Guia%20do%20Claud%C3%A3o/Magistri%20Claudii%20Dux%20iuvenum%20programmatorum%20%28la%29.pdf)

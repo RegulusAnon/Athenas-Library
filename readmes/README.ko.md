@@ -183,6 +183,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 - [English: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
 - [Español: La guía de Claudión para jóvenes programadores](../O%20Guia%20do%20Claud%C3%A3o/La%20gu%C3%ADa%20de%20Claudi%C3%B3n%20para%20j%C3%B3venes%20programadores%20%28es%29.pdf)
 - [Français: Le guide de Monsieur Claude pour les jeunes programmeurs](../O%20Guia%20do%20Claud%C3%A3o/Le%20guide%20de%20Monsieur%20Claude%20pour%20les%20jeunes%20programmeurs%20%28fr%29.pdf)
+- [Deutsch: Herrn Claudes Leitfaden für junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/Herrn%20Claudes%20Leitfaden%20f%C3%BCr%20junge%20Programmierer%20%28de%29.pdf)
 - [Italiano: La guida del signor Claude per giovani programmatori](../O%20Guia%20do%20Claud%C3%A3o/La%20guida%20del%20signor%20Claude%20per%20giovani%20programmatori%20%28it%29.pdf)
 - [Català: La guia del senyor Claude per a joves programadors](../O%20Guia%20do%20Claud%C3%A3o/La%20guia%20del%20senyor%20Claude%20per%20a%20joves%20programadors%20%28ca%29.pdf)
 - [Latina: Magistri Claudii Dux iuvenum programmatorum](../O%20Guia%20do%20Claud%C3%A3o/Magistri%20Claudii%20Dux%20iuvenum%20programmatorum%20%28la%29.pdf)
