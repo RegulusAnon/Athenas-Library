@@ -259,9 +259,10 @@ Mwongozo kamili wa C++ wa miezi 24, kutoka nuktamkato ya kwanza hadi kiwango cha
 Mwongozo wa SQL wa miaka miwili, kutoka sifuri kabisa hadi kiwango cha kitaalamu.
 
 <details>
-<summary>📖 Matoleo kwa lugha (3)</summary>
+<summary>📖 Matoleo kwa lugha (4)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: DELETE ohne WHERE? Kommt nicht in die Tüte - SQL-Leitfaden für 2 Jahre](../SQL/DELETE%20ohne%20WHERE%2C%20kommt%20nicht%20in%20die%20T%C3%BCte%20-%20SQL-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](../SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: DELETE senza WHERE? Neanche per sogno - Guida all’SQL in 2 anni](../SQL/DELETE%20senza%20WHERE%2C%20neanche%20per%20sogno%20-%20Guida%20all%27SQL%20in%202%20anni%20%28it%29.pdf)
 
