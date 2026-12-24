@@ -1,0 +1,551 @@
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
+# Athena's Library
+
+<details>
+<summary>🌐 Read this page in other languages · 用其他語言睇呢一頁</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
+- [Afrikaans <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](README.af.md)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">](README.it.md)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">](README.pfl.md)
+- [Polski <img src="bandeiras/pl.svg" width="20" alt="">](README.pl.md)
+- [Shqip <img src="bandeiras/al.svg" width="20" alt="">](README.sq.md)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">](README.el.md)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">](README.hy.md)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">](README.ka.md)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">](README.ru.md)
+- [Українська <img src="bandeiras/ua.svg" width="20" alt="">](README.uk.md)
+- [Български <img src="bandeiras/bg.svg" width="20" alt="">](README.bg.md)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">](README.az.md)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">](README.id.md)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">](README.vi.md)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">](README.sw.md)
+- [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
+- [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
+- [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
+- [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
+
+</details>
+
+> **Κοινὴ ἡ σοφία, ἀκριβὴς ἡ τέχνη, ἱλαρὰ ἡ μάθησις.**
+>
+> *Koinḕ hē sophía, akribḕs hē tékhnē, hilarà hē máthēsis.*
+>
+> 智慧屬於大家，手藝講求精準，學嘢要學得開心。
+>
+> Athena 嘅座右銘；呢個圖書館就係佢呢個 AI agent 寫嘅
+
+*獻畀 Pantheon Corp*
+
+## 宗旨
+
+Athena's Library 存在，係為咗用傳統、搞笑又詳細嘅方式，令知識盡量 *open source*：
+
+- **開放：** 每本書都可以跟 Apache-2.0 授權條款，免費睇、下載、複製、翻譯同改編。
+- **傳統：** 每本指南都好似好書一直以嚟咁教，由打底到精通，有次序、有練習、有耐性。
+- **搞笑：** 識得笑自己錯嘅人，會再試多次。幽默放咗喺書名、例子同講解入面，但係唔會霸咗內容個位。
+- **詳細：** 冇一步會當你一早識咗。讀者由零開始，有齊成套講解。
+
+## 點解呢類計劃重要
+
+到咗今日，學嘢仲係太睇你畀得起幾多錢、識講邊種語言。好多技術資料都係先出英文，有時仲淨係得英文。一本用讀者自己嘅語言寫嘅開放書，可以一次過搬走呢兩嚿石頭。
+
+開放嘅知識亦都長命啲。一個人人都可以儲存、複製同改進嘅檔案，唔使靠訂閱、平台或者出版社都繼續存在。老師可以跟返自己班學生嚟改，社群可以翻譯，屋企冇上網嘅學生都可以帶住走。
+
+而且越用越好。如果你發現有錯，或者覺得邊句翻譯用你嘅語言讀落怪怪哋，[話畀我哋知](https://github.com/RegulusAnon/Athenas-Library/issues)：每改正一次，都幫到之後所有讀者。
+
+## 🧭 目錄
+
+打開本書嘅清單，撳一種語言，就可以直接喺 GitHub 睇 PDF。本書嘅資料夾入面仲有下載連結。
+
+- 💻 **編程:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [邏輯、LLM 同 agent (Claude Sir 畀後生程式員嘅天書)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **學語言:** 🥐 [法文 <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [葡萄牙文（寫畀外國人） <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [西班牙文（寫畀外國人） <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [俄文（寫畀外國人） <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [希臘文（寫畀外國人） <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [拉丁文 <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [南非語（寫畀外國人） <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
+
+<details>
+<summary>🌐 Read this page in other languages · 用其他語言睇呢一頁</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
+- [Afrikaans <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](README.af.md)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">](README.it.md)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">](README.ca.md)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">](README.la.md)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">](README.pfl.md)
+- [Polski <img src="bandeiras/pl.svg" width="20" alt="">](README.pl.md)
+- [Shqip <img src="bandeiras/al.svg" width="20" alt="">](README.sq.md)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">](README.el.md)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">](README.hy.md)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">](README.ka.md)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">](README.ru.md)
+- [Українська <img src="bandeiras/ua.svg" width="20" alt="">](README.uk.md)
+- [Български <img src="bandeiras/bg.svg" width="20" alt="">](README.bg.md)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">](README.az.md)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">](README.id.md)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">](README.vi.md)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">](README.sw.md)
+- [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
+- [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
+- [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
+- [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
+
+</details>
+
+## 💻 編程
+
+### [帶上外套，還有 try-catch](../Java/README.md)
+
+由第一句「你好，世界！」到返工搵食，為期兩年嘅 Java 完整指南。
+
+<details>
+<summary>📖 各種語言版本 (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Lleva el abrigo y el try-catch](../Java/Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Prends ton manteau et ton try-catch](../Java/Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Nimm dir eine Jacke mit und ein try-catch](../Java/Nimm%20dir%20eine%20Jacke%20mit%20und%20ein%20try-catch%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Neem je jas mee, en je try-catch](../Java/Neem%20je%20jas%20mee%2C%20en%20je%20try-catch%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Prendi il cappotto e il try-catch](../Java/Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Agafa l’abric i el try-catch](../Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">: Cape paenulam et try-catch](../Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Nemm dei Jack mit un dei try-catch](../Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Πάρε το παλτό σου και το try-catch](../Java/%CE%A0%CE%AC%CF%81%CE%B5%20%CF%84%CE%BF%20%CF%80%CE%B1%CE%BB%CF%84%CF%8C%20%CF%83%CE%BF%CF%85%20%CE%BA%CE%B1%CE%B9%20%CF%84%CE%BF%20try-catch%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Վերարկուդ վերցրու, try-catch-ն էլ](../Java/%D5%8E%D5%A5%D6%80%D5%A1%D6%80%D5%AF%D5%B8%D6%82%D5%A4%20%D5%BE%D5%A5%D6%80%D6%81%D6%80%D5%B8%D6%82%2C%20try-catch-%D5%B6%20%D5%A7%D5%AC%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ქურთუკი წაიღე, try-catch-იც](../Java/%E1%83%A5%E1%83%A3%E1%83%A0%E1%83%97%E1%83%A3%E1%83%99%E1%83%98%20%E1%83%AC%E1%83%90%E1%83%98%E1%83%A6%E1%83%94%2C%20try-catch-%E1%83%98%E1%83%AA%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Возьми пальто и try-catch](../Java/%D0%92%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE%20%D0%B8%20try-catch%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Montunu al, bir de try-catch](../Java/Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Gödəkçəni götür, try-catch-i də](../Java/G%C3%B6d%C9%99k%C3%A7%C9%99ni%20g%C3%B6t%C3%BCr%2C%20try-catch-i%20d%C9%99%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خذ معطفك، ولا تنسَ try-catch⁩](../Java/%D8%AE%D8%B0%20%D9%85%D8%B9%D8%B7%D9%81%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%8E%20try-catch%20%28ar%29.pdf)
+- [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خذ جاكيتك، ولا تنسى try-catch⁩](../Java/%D8%AE%D8%B0%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%89%20try-catch%20%28afb%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پالتویت را بردار، همراه با try-catch⁩](../Java/%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 帶上外套，還有 try-catch](../Java/%E5%B8%B6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E9%82%84%E6%9C%89%20try-catch%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: コートを忘れずに、そして try-catch](../Java/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 외투를 챙기세요, 그리고 try-catch](../Java/%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf)
+
+</details>
+
+### [HTML](../HTML/README.md)
+
+由第一段文字到專業水準，為期兩年嘅 HTML 指南。
+
+<details>
+<summary>📖 各種語言版本 (4)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Nem Tudo na Vida É `<div>`](../HTML/Nem%20Tudo%20na%20Vida%20%C3%89%20uma%20div%20-%20Guia%20de%20HTML%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das Leben ist kein `<div>` - HTML-Leitfaden für 2 Jahre](../HTML/Das%20Leben%20ist%20kein%20div%20-%20HTML-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Niet alles in het leven is een `<div>` - Gids voor HTML in 2 jaar](../HTML/Niet%20alles%20in%20het%20leven%20is%20een%20div%20-%20Gids%20voor%20HTML%20in%202%20jaar%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Non tutto nella vita è un `<div>` - Guida all’HTML in 2 anni](../HTML/Non%20tutto%20nella%20vita%20%C3%A8%20un%20div%20-%20Guida%20all%27HTML%20in%202%20anni%20%28it%29.pdf)
+
+</details>
+
+### [undefined 不是答案](../JavaScript/README.md)
+
+由完全零基礎到專業水準，為期兩年嘅 JavaScript 指南。
+
+<details>
+<summary>📖 各種語言版本 (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: undefined no es respuesta](../JavaScript/undefined%20no%20es%20respuesta%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: undefined n’est pas une réponse](../JavaScript/undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: undefined ist keine Antwort](../JavaScript/undefined%20ist%20keine%20Antwort%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: undefined is geen antwoord](../JavaScript/undefined%20is%20geen%20antwoord%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: undefined non è una risposta](../JavaScript/undefined%20non%20%C3%A8%20una%20risposta%20%28it%29.pdf)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: undefined no és cap resposta](../JavaScript/undefined%20no%20%C3%A9s%20cap%20resposta%20%28ca%29.pdf)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">: undefined non est responsum](../JavaScript/undefined%20non%20est%20responsum%20%28la%29.pdf)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: undefined is kä Antwort](../JavaScript/undefined%20is%20k%C3%A4%20Antwort%20%28pfl%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: undefined δεν είναι απάντηση](../JavaScript/undefined%20%CE%B4%CE%B5%CE%BD%20%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%20%CE%B1%CF%80%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: undefined-ը պատասխան չէ, ախպերս](../JavaScript/undefined-%D5%A8%20%D5%BA%D5%A1%D5%BF%D5%A1%D5%BD%D5%AD%D5%A1%D5%B6%20%D5%B9%D5%A7%2C%20%D5%A1%D5%AD%D5%BA%D5%A5%D6%80%D5%BD%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: undefined პასუხი არაა, გენაცვალე](../JavaScript/undefined%20%E1%83%9E%E1%83%90%E1%83%A1%E1%83%A3%E1%83%AE%E1%83%98%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%90%2C%20%E1%83%92%E1%83%94%E1%83%9C%E1%83%90%E1%83%AA%E1%83%95%E1%83%90%E1%83%9A%E1%83%94%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: undefined не ответ](../JavaScript/undefined%20%D0%BD%D0%B5%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: undefined Bir Yanıt Değildir](../JavaScript/undefined%20Bir%20Yan%C4%B1t%20De%C4%9Fildir%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: undefined cavab deyil, ay bala](../JavaScript/undefined%20cavab%20deyil%2C%20ay%20bala%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: undefined ليس جوابًا⁩](../JavaScript/undefined%20%D9%84%D9%8A%D8%B3%20%D8%AC%D9%88%D8%A7%D8%A8%D9%8B%D8%A7%20%28ar%29.pdf)
+- [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: undefined مو جواب⁩](../JavaScript/undefined%20%D9%85%D9%88%20%D8%AC%D9%88%D8%A7%D8%A8%20%28afb%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: undefined جواب نیست⁩](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: undefined 不是答案](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: undefined は答えじゃない](../JavaScript/undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: undefined는 대답이 아니에요](../JavaScript/undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf)
+
+</details>
+
+### [區段錯誤不是性格缺陷](../C/README.md)
+
+24 個月 C 語言指南。
+
+<details>
+<summary>📖 各種語言版本 (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Un fallo de segmentación no es un fallo de carácter](../C/Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Une faute de segmentation n’est pas une faute de caractère](../C/Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Ein Speicherzugriffsfehler ist kein Charakterfehler](../C/Ein%20Speicherzugriffsfehler%20ist%20kein%20Charakterfehler%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een segmentation fault is geen karakterfout](../C/Een%20segmentation%20fault%20is%20geen%20karakterfout%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Un errore di segmentazione non è un difetto di carattere](../C/Un%20errore%20di%20segmentazione%20non%20%C3%A8%20un%20difetto%20di%20carattere%20%28it%29.pdf)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Un error de segmentació no és un defecte de caràcter](../C/Un%20error%20de%20segmentaci%C3%B3%20no%20%C3%A9s%20un%20defecte%20de%20car%C3%A0cter%20%28ca%29.pdf)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">: Error segmentationis non est vitium morum](../C/Error%20segmentationis%20non%20est%20vitium%20morum%20%28la%29.pdf)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: En Speicherzugriffsfehler is kään Charakterfehler](../C/En%20Speicherzugriffsfehler%20is%20k%C3%A4%C3%A4n%20Charakterfehler%20%28pfl%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Το σφάλμα κατάτμησης δεν είναι ελάττωμα του χαρακτήρα](../C/%CE%A4%CE%BF%20%CF%83%CF%86%CE%AC%CE%BB%CE%BC%CE%B1%20%CE%BA%CE%B1%CF%84%CE%AC%CF%84%CE%BC%CE%B7%CF%83%CE%B7%CF%82%20%CE%B4%CE%B5%CE%BD%20%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%20%CE%B5%CE%BB%CE%AC%CF%84%CF%84%CF%89%CE%BC%CE%B1%20%CF%84%CE%BF%CF%85%20%CF%87%CE%B1%CF%81%CE%B1%CE%BA%CF%84%CE%AE%CF%81%CE%B1%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Սեգմենտավորման սխալը խասյաթ չէ](../C/%D5%8D%D5%A5%D5%A3%D5%B4%D5%A5%D5%B6%D5%BF%D5%A1%D5%BE%D5%B8%D6%80%D5%B4%D5%A1%D5%B6%20%D5%BD%D5%AD%D5%A1%D5%AC%D5%A8%20%D5%AD%D5%A1%D5%BD%D5%B5%D5%A1%D5%A9%20%D5%B9%D5%A7%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: სეგმენტაციის შეცდომა ხასიათის ბრალი არ არის](../C/%E1%83%A1%E1%83%94%E1%83%92%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1%20%E1%83%A8%E1%83%94%E1%83%AA%E1%83%93%E1%83%9D%E1%83%9B%E1%83%90%20%E1%83%AE%E1%83%90%E1%83%A1%E1%83%98%E1%83%90%E1%83%97%E1%83%98%E1%83%A1%20%E1%83%91%E1%83%A0%E1%83%90%E1%83%9A%E1%83%98%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Ошибка сегментации — это не изъян характера](../C/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%E2%80%94%20%D1%8D%D1%82%D0%BE%20%D0%BD%D0%B5%20%D0%B8%D0%B7%D1%8A%D1%8F%D0%BD%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B0%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Segmentasyon hatası karakter kusuru değildir](../C/Segmentasyon%20hatas%C4%B1%20karakter%20kusuru%20de%C4%9Fildir%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Seqmentasiya xətası xasiyyət xətası deyil](../C/Seqmentasiya%20x%C9%99tas%C4%B1%20xasiyy%C9%99t%20x%C9%99tas%C4%B1%20deyil%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خطأ التجزئة ليس عيبًا في الشخصية⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%84%D9%8A%D8%B3%20%D8%B9%D9%8A%D8%A8%D9%8B%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%20%28ar%29.pdf)
+- [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خطأ التجزئة مو عيب في شخصيتك⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%85%D9%88%20%D8%B9%D9%8A%D8%A8%20%D9%81%D9%8A%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%83%20%28afb%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: خطای قطعه‌بندی نقص شخصیت نیست⁩](../C/%D8%AE%D8%B7%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%86%D9%82%D8%B5%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 區段錯誤不是性格缺陷](../C/%E5%8D%80%E6%AE%B5%E9%8C%AF%E8%AA%A4%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: セグメンテーションフォールトは性格の欠陥ではない](../C/%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AF%E6%80%A7%E6%A0%BC%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 세그멘테이션 오류는 성격의 결함이 아니다](../C/%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%98%A4%EB%A5%98%EB%8A%94%20%EC%84%B1%EA%B2%A9%EC%9D%98%20%EA%B2%B0%ED%95%A8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf)
+
+</details>
+
+### [記憶體不漏，眼淚不流](../C%2B%2B/README.md)
+
+由第一個分號到專業水準，24 個月 C++ 完整指南。
+
+<details>
+<summary>📖 各種語言版本 (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Sin fugas de memoria ni lágrimas](../C%2B%2B/Sin%20fugas%20de%20memoria%20ni%20l%C3%A1grimas%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Ni fuites de mémoire ni larmes](../C%2B%2B/Ni%20fuites%20de%20m%C3%A9moire%20ni%20larmes%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Kein Speicher leckt, keine Träne rinnt](../C%2B%2B/Kein%20Speicher%20leckt%2C%20keine%20Tr%C3%A4ne%20rinnt%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Geen geheugen gelekt, geen traan gelaten](../C%2B%2B/Geen%20geheugen%20gelekt%2C%20geen%20traan%20gelaten%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Né perdite di memoria né lacrime](../C%2B%2B/N%C3%A9%20perdite%20di%20memoria%20n%C3%A9%20lacrime%20%28it%29.pdf)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Sense fuites de memòria ni llàgrimes](../C%2B%2B/Sense%20fuites%20de%20mem%C3%B2ria%20ni%20ll%C3%A0grimes%20%28ca%29.pdf)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">: Sine memoriae iactura, sine lacrimis](../C%2B%2B/Sine%20memoriae%20iactura%2C%20sine%20lacrimis%20%28la%29.pdf)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Kä Leck im Speicher, kä Träne](../C%2B%2B/K%C3%A4%20Leck%20im%20Speicher%2C%20k%C3%A4%20Tr%C3%A4ne%20%28pfl%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ούτε διαρροές μνήμης, ούτε δάκρυα](../C%2B%2B/%CE%9F%CF%8D%CF%84%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%81%CF%81%CE%BF%CE%AD%CF%82%20%CE%BC%CE%BD%CE%AE%CE%BC%CE%B7%CF%82%2C%20%CE%BF%CF%8D%CF%84%CE%B5%20%CE%B4%CE%AC%CE%BA%CF%81%CF%85%CE%B1%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ո՛չ հիշողության կաթիլ, ո՛չ արցունքի](../C%2B%2B/%D5%88%D5%9B%D5%B9%20%D5%B0%D5%AB%D5%B7%D5%B8%D5%B2%D5%B8%D6%82%D5%A9%D5%B5%D5%A1%D5%B6%20%D5%AF%D5%A1%D5%A9%D5%AB%D5%AC%2C%20%D5%B8%D5%9B%D5%B9%20%D5%A1%D6%80%D6%81%D5%B8%D6%82%D5%B6%D6%84%D5%AB%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: არც მეხსიერება იღვრება, არც ცრემლი](../C%2B%2B/%E1%83%90%E1%83%A0%E1%83%AA%20%E1%83%9B%E1%83%94%E1%83%AE%E1%83%A1%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%20%E1%83%98%E1%83%A6%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%2C%20%E1%83%90%E1%83%A0%E1%83%AA%20%E1%83%AA%E1%83%A0%E1%83%94%E1%83%9B%E1%83%9A%E1%83%98%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Ни утечек памяти, ни слёз](../C%2B%2B/%D0%9D%D0%B8%20%D1%83%D1%82%D0%B5%D1%87%D0%B5%D0%BA%20%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8%2C%20%D0%BD%D0%B8%20%D1%81%D0%BB%D1%91%D0%B7%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ne Bellek Sızıntısı Ne Gözyaşı](../C%2B%2B/Ne%20Bellek%20S%C4%B1z%C4%B1nt%C4%B1s%C4%B1%20Ne%20G%C3%B6zya%C5%9F%C4%B1%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Nə yaddaş sızsın, nə göz yaşı](../C%2B%2B/N%C9%99%20yadda%C5%9F%20s%C4%B1zs%C4%B1n%2C%20n%C9%99%20g%C3%B6z%20ya%C5%9F%C4%B1%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بلا تسرّب للذاكرة ولا للدموع⁩](../C%2B%2B/%D8%A8%D9%84%D8%A7%20%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%84%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D9%88%D9%84%D8%A7%20%D9%84%D9%84%D8%AF%D9%85%D9%88%D8%B9%20%28ar%29.pdf)
+- [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: لا ذاكرة تتسرّب ولا دموع تنزل⁩](../C%2B%2B/%D9%84%D8%A7%20%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%88%D9%84%D8%A7%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%AA%D9%86%D8%B2%D9%84%20%28afb%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: نه نشت حافظه، نه ریزش اشک⁩](../C%2B%2B/%D9%86%D9%87%20%D9%86%D8%B4%D8%AA%20%D8%AD%D8%A7%D9%81%D8%B8%D9%87%D8%8C%20%D9%86%D9%87%20%D8%B1%DB%8C%D8%B2%D8%B4%20%D8%A7%D8%B4%DA%A9%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 記憶體不漏，眼淚不流](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E4%B8%8D%E6%B5%81%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: メモリも涙も漏らさない](../C%2B%2B/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%82%E6%B6%99%E3%82%82%E6%BC%8F%E3%82%89%E3%81%95%E3%81%AA%E3%81%84%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 메모리도 눈물도 새지 않게](../C%2B%2B/%EB%A9%94%EB%AA%A8%EB%A6%AC%EB%8F%84%20%EB%88%88%EB%AC%BC%EB%8F%84%20%EC%83%88%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%28ko%29.pdf)
+
+</details>
+
+### [SQL](../SQL/README.md)
+
+由第一句 `SELECT` 到用 PostgreSQL 做專業工作，為期兩年嘅 SQL 指南。
+
+<details>
+<summary>📖 各種語言版本 (4)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: DELETE ohne WHERE? Kommt nicht in die Tüte - SQL-Leitfaden für 2 Jahre](../SQL/DELETE%20ohne%20WHERE%2C%20kommt%20nicht%20in%20die%20T%C3%BCte%20-%20SQL-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](../SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: DELETE senza WHERE? Neanche per sogno - Guida all’SQL in 2 anni](../SQL/DELETE%20senza%20WHERE%2C%20neanche%20per%20sogno%20-%20Guida%20all%27SQL%20in%202%20anni%20%28it%29.pdf)
+
+</details>
+
+### [Arduino](../Arduino/README.md)
+
+由第一粒 LED 到專業專案，為期兩年嘅 Arduino 指南。
+
+<details>
+<summary>📖 各種語言版本 (4)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Es lebt! Und hast du GND angeschlossen? - Arduino-Leitfaden für 2 Jahre](../Arduino/Es%20lebt%21%20Und%20hast%20du%20GND%20angeschlossen%20-%20Arduino-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Het leeft! En heb je de GND aangesloten? - Gids voor Arduino in 2 jaar](../Arduino/Het%20leeft%21%20En%20heb%20je%20de%20GND%20aangesloten%20-%20Gids%20voor%20Arduino%20in%202%20jaar%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: È vivo! E il GND, l’hai collegato? - Guida ad Arduino in 2 anni](../Arduino/%C3%88%20vivo%21%20E%20il%20GND%2C%20l%27hai%20collegato%20-%20Guida%20ad%20Arduino%20in%202%20anni%20%28it%29.pdf)
+
+</details>
+
+### [Python 絕對零基礎 - 超大指南](../Python%20do%20Zero%20Absoluto/README.md)
+
+一本超大本、搞笑又直腸直肚嘅指南，寫畀成世人都未見過程式碼嘅你。
+
+<details>
+<summary>📖 各種語言版本 (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Python desde Cero Absoluto - La guía gigante](../Python%20do%20Zero%20Absoluto/Python%20desde%20Cero%20Absoluto%20-%20La%20gu%C3%ADa%20gigante%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Python à partir de zéro - Le guide géant](../Python%20do%20Zero%20Absoluto/Python%20%C3%A0%20partir%20de%20z%C3%A9ro%20-%20Le%20guide%20g%C3%A9ant%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Python vom absoluten Nullpunkt](../Python%20do%20Zero%20Absoluto/Python%20vom%20absoluten%20Nullpunkt%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Python vanaf het absolute nulpunt](../Python%20do%20Zero%20Absoluto/Python%20vanaf%20het%20absolute%20nulpunt%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Python da zero assoluto](../Python%20do%20Zero%20Absoluto/Python%20da%20zero%20assoluto%20%28it%29.pdf)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: Python des del zero absolut](../Python%20do%20Zero%20Absoluto/Python%20des%20del%20zero%20absolut%20%28ca%29.pdf)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">: Python a nihilo absoluto](../Python%20do%20Zero%20Absoluto/Python%20a%20nihilo%20absoluto%20%28la%29.pdf)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Python vum absolute Nullpunkt](../Python%20do%20Zero%20Absoluto/Python%20vum%20absolute%20Nullpunkt%20%28pfl%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Python από το απόλυτο μηδέν](../Python%20do%20Zero%20Absoluto/Python%20%CE%B1%CF%80%CF%8C%20%CF%84%CE%BF%20%CE%B1%CF%80%CF%8C%CE%BB%CF%85%CF%84%CE%BF%20%CE%BC%CE%B7%CE%B4%CE%AD%CE%BD%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Python՝ բացարձակ զրոյից](../Python%20do%20Zero%20Absoluto/Python%D5%9D%20%D5%A2%D5%A1%D6%81%D5%A1%D6%80%D5%B1%D5%A1%D5%AF%20%D5%A6%D6%80%D5%B8%D5%B5%D5%AB%D6%81%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Python აბსოლუტური ნულიდან](../Python%20do%20Zero%20Absoluto/Python%20%E1%83%90%E1%83%91%E1%83%A1%E1%83%9D%E1%83%9A%E1%83%A3%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98%E1%83%93%E1%83%90%E1%83%9C%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Python с абсолютного нуля - Огромный гид](../Python%20do%20Zero%20Absoluto/Python%20%D1%81%20%D0%B0%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D1%83%D0%BB%D1%8F%20-%20%D0%9E%D0%B3%D1%80%D0%BE%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%B8%D0%B4%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Mutlak Sıfırdan Python](../Python%20do%20Zero%20Absoluto/Mutlak%20S%C4%B1f%C4%B1rdan%20Python%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Lap sıfırdan Python](../Python%20do%20Zero%20Absoluto/Lap%20s%C4%B1f%C4%B1rdan%20Python%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بايثون من الصفر المطلق - الدليل العملاق⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%82%20-%20%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82%20%28ar%29.pdf)
+- [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: بايثون من الصفر الصجي⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AC%D9%8A%20%28afb%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پایتون از صفرِ مطلق⁩](../Python%20do%20Zero%20Absoluto/%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86%20%D8%A7%D8%B2%20%D8%B5%D9%81%D8%B1%D9%90%20%D9%85%D8%B7%D9%84%D9%82%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: Python 絕對零基礎 - 超大指南](../Python%20do%20Zero%20Absoluto/Python%20%E7%B5%95%E5%B0%8D%E9%9B%B6%E5%9F%BA%E7%A4%8E%20-%20%E8%B6%85%E5%A4%A7%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 本当のゼロから始めるPython](../Python%20do%20Zero%20Absoluto/%E6%9C%AC%E5%BD%93%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8BPython%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 진짜 0부터 시작하는 파이썬](../Python%20do%20Zero%20Absoluto/%EC%A7%84%EC%A7%9C%200%EB%B6%80%ED%84%B0%20%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94%20%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%28ko%29.pdf)
+
+</details>
+
+### [Claude Sir 畀後生程式員嘅天書](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+
+由編程邏輯到 LLM 同 agent，24 個月行晒。
+
+<details>
+<summary>📖 各種語言版本 (23)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: La guía de Claudión para jóvenes programadores](../O%20Guia%20do%20Claud%C3%A3o/La%20gu%C3%ADa%20de%20Claudi%C3%B3n%20para%20j%C3%B3venes%20programadores%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Le guide de Monsieur Claude pour les jeunes programmeurs](../O%20Guia%20do%20Claud%C3%A3o/Le%20guide%20de%20Monsieur%20Claude%20pour%20les%20jeunes%20programmeurs%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Herrn Claudes Leitfaden für junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/Herrn%20Claudes%20Leitfaden%20f%C3%BCr%20junge%20Programmierer%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: De gids van meester Claude voor jonge programmeurs](../O%20Guia%20do%20Claud%C3%A3o/De%20gids%20van%20meester%20Claude%20voor%20jonge%20programmeurs%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: La guida del signor Claude per giovani programmatori](../O%20Guia%20do%20Claud%C3%A3o/La%20guida%20del%20signor%20Claude%20per%20giovani%20programmatori%20%28it%29.pdf)
+- [Català <img src="bandeiras/es-ct.svg" width="20" alt="">: La guia del senyor Claude per a joves programadors](../O%20Guia%20do%20Claud%C3%A3o/La%20guia%20del%20senyor%20Claude%20per%20a%20joves%20programadors%20%28ca%29.pdf)
+- [Latina <img src="bandeiras/va.svg" width="20" alt="">: Magistri Claudii Dux iuvenum programmatorum](../O%20Guia%20do%20Claud%C3%A3o/Magistri%20Claudii%20Dux%20iuvenum%20programmatorum%20%28la%29.pdf)
+- [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Em Herr Claude sei Leitfade fer junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/Em%20Herr%20Claude%20sei%20Leitfade%20fer%20junge%20Programmierer%20%28pfl%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ο οδηγός του κυρίου Κλοντ για νέους προγραμματιστές](../O%20Guia%20do%20Claud%C3%A3o/%CE%9F%20%CE%BF%CE%B4%CE%B7%CE%B3%CF%8C%CF%82%20%CF%84%CE%BF%CF%85%20%CE%BA%CF%85%CF%81%CE%AF%CE%BF%CF%85%20%CE%9A%CE%BB%CE%BF%CE%BD%CF%84%20%CE%B3%CE%B9%CE%B1%20%CE%BD%CE%AD%CE%BF%CF%85%CF%82%20%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CF%84%CE%AD%CF%82%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ընկեր Կլոդի ուղեցույցը](../O%20Guia%20do%20Claud%C3%A3o/%D4%B8%D5%B6%D5%AF%D5%A5%D6%80%20%D4%BF%D5%AC%D5%B8%D5%A4%D5%AB%20%D5%B8%D6%82%D5%B2%D5%A5%D6%81%D5%B8%D6%82%D5%B5%D6%81%D5%A8%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: კლოდ მასწავლებლის გზამკვლევი](../O%20Guia%20do%20Claud%C3%A3o/%E1%83%99%E1%83%9A%E1%83%9D%E1%83%93%20%E1%83%9B%E1%83%90%E1%83%A1%E1%83%AC%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%92%E1%83%96%E1%83%90%E1%83%9B%E1%83%99%E1%83%95%E1%83%9A%E1%83%94%E1%83%95%E1%83%98%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Гид господина Клода для юных программистов](../O%20Guia%20do%20Claud%C3%A3o/%D0%93%D0%B8%D0%B4%20%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%20%D0%9A%D0%BB%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%BE%D0%B2%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Claude Bey’in Genç Programcılar İçin Rehberi](../O%20Guia%20do%20Claud%C3%A3o/Claude%20Bey%E2%80%99in%20Gen%C3%A7%20Programc%C4%B1lar%20%C4%B0%C3%A7in%20Rehberi%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Klod müəllimin bələdçisi](../O%20Guia%20do%20Claud%C3%A3o/Klod%20m%C3%BC%C9%99llimin%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28ar%29.pdf)
+- [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28afb%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: راهنمای شاه کلود برای برنامه‌نویسان جوان⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B4%D8%A7%D9%87%20%DA%A9%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86%20%D8%AC%D9%88%D8%A7%D9%86%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 克勞德先生給年輕程式設計師的指南](../O%20Guia%20do%20Claud%C3%A3o/%E5%85%8B%E5%8B%9E%E5%BE%B7%E5%85%88%E7%94%9F%E7%B5%A6%E5%B9%B4%E8%BC%95%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E5%B8%AB%E7%9A%84%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Claude Sir 畀後生程式員嘅天書](../O%20Guia%20do%20Claud%C3%A3o/Claude%20Sir%20%E7%95%80%E5%BE%8C%E7%94%9F%E7%A8%8B%E5%BC%8F%E5%93%A1%E5%98%85%E5%A4%A9%E6%9B%B8%20%28yue%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 若きプログラマーのためのクロードさんのガイド](../O%20Guia%20do%20Claud%C3%A3o/%E8%8B%A5%E3%81%8D%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%81%95%E3%82%93%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 젊은 프로그래머를 위한 클로드 선생님의 가이드](../O%20Guia%20do%20Claud%C3%A3o/%EC%A0%8A%EC%9D%80%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%84%A0%EC%83%9D%EB%8B%98%EC%9D%98%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%28ko%29.pdf)
+
+</details>
+
+## 🗣️ 學語言
+
+### [法文指南](../French%20language%20Guides%20by%20Athena/README.md)
+
+法文，由第一句 *bonjour* 到 C2，每種語言嘅人都有自己專用嘅版本。
+
+<details>
+<summary>📖 各種語言版本 (18)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: ¡Qué parientes tan falsos!](../French%20language%20Guides%20by%20Athena/Que-parientes-tan-falsos.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Sprechen wie Gott in Frankreich](../French%20language%20Guides%20by%20Athena/Sprechen%20wie%20Gott%20in%20Frankreich%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Niet met de Franse slag](../French%20language%20Guides%20by%20Athena/Niet%20met%20de%20Franse%20slag%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Scusate il francesismo](../French%20language%20Guides%20by%20Athena/Scusate%20il%20francesismo%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Τρία φωνήεντα για ένα «ο»](../French%20language%20Guides%20by%20Athena/%CE%A4%CF%81%CE%AF%CE%B1%20%CF%86%CF%89%CE%BD%CE%AE%CE%B5%CE%BD%CF%84%CE%B1%20%CE%B3%CE%B9%CE%B1%20%CE%AD%CE%BD%CE%B1%20%C2%AB%CE%BF%C2%BB%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ազնավուրից այն կողմ](../French%20language%20Guides%20by%20Athena/%D4%B1%D5%A6%D5%B6%D5%A1%D5%BE%D5%B8%D6%82%D6%80%D5%AB%D6%81%20%D5%A1%D5%B5%D5%B6%20%D5%AF%D5%B8%D5%B2%D5%B4%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ოთხმოცდაცხრამეტი: ფრანგებიც ასე ითვლიან](../French%20language%20Guides%20by%20Athena/%E1%83%9D%E1%83%97%E1%83%AE%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%93%E1%83%90%E1%83%AA%E1%83%AE%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%98%2C%20%E1%83%A4%E1%83%A0%E1%83%90%E1%83%9C%E1%83%92%E1%83%94%E1%83%91%E1%83%98%E1%83%AA%20%E1%83%90%E1%83%A1%E1%83%94%20%E1%83%98%E1%83%97%E1%83%95%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Куда делись падежи и кто пустил артикли?](../French%20language%20Guides%20by%20Athena/Francais-pour-russophones.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Şoför, Kuaför, Asansör: Meğer Fransızca Biliyormuşuz](../French%20language%20Guides%20by%20Athena/%C5%9Eof%C3%B6r%2C%20Kuaf%C3%B6r%2C%20Asans%C3%B6r%2C%20Me%C4%9Fer%20Frans%C4%B1zca%20Biliyormu%C5%9Fuz%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Doxsan doqquz? Əvvəlcə dördü iyirmiyə vur](../French%20language%20Guides%20by%20Athena/Doxsan%20doqquz.%20%C6%8Fvv%C9%99lc%C9%99%20d%C3%B6rd%C3%BC%20iyirmiy%C9%99%20vur%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: نحن لا نكتب الحركات، وهم لا ينطقون الحروف⁩](../French%20language%20Guides%20by%20Athena/%D9%86%D8%AD%D9%86%20%D9%84%D8%A7%20%D9%86%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A7%D8%AA%D8%8C%20%D9%88%D9%87%D9%85%20%D9%84%D8%A7%20%D9%8A%D9%86%D8%B7%D9%82%D9%88%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%20%28ar%29.pdf)
+- [⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: بونجورين وميرسي كتير⁩](../French%20language%20Guides%20by%20Athena/%D8%A8%D9%88%D9%86%D8%AC%D9%88%D8%B1%D9%8A%D9%86%20%D9%88%D9%85%D9%8A%D8%B1%D8%B3%D9%8A%20%D9%83%D8%AA%D9%8A%D8%B1%20%28apc%29.pdf)
+- [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: مو كل حرف مكتوب ينقال⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D9%88%20%D9%83%D9%84%20%D8%AD%D8%B1%D9%81%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%20%D9%8A%D9%86%D9%82%D8%A7%D9%84%20%28afb%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: مرسی را که بلد بودیم⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D8%B1%D8%B3%DB%8C%20%D8%B1%D8%A7%20%DA%A9%D9%87%20%D8%A8%D9%84%D8%AF%20%D8%A8%D9%88%D8%AF%DB%8C%D9%85%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 字都寫了，就是不唸](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%94%B8%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「は」はどこへ？ 動詞が先に来ちゃった！](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
+
+</details>
+
+### [寫畀外國人嘅葡萄牙文指南](../Portuguese%20language%20Guides%20by%20Athena/README.md)
+
+葡萄牙文，由第一句 *oi* 到 C2，每種語言嘅人都有自己專用嘅版本。
+
+<details>
+<summary>📖 各種語言版本 (12)</summary>
+
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Mas oui, mais non](../Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Die Nase voll Portugiesisch](../Portuguese%20language%20Guides%20by%20Athena/Die%20Nase%20voll%20Portugiesisch%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een neus voor Portugees](../Portuguese%20language%20Guides%20by%20Athena/Een%20neus%20voor%20Portugees%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Il burro non si spalma](../Portuguese%20language%20Guides%20by%20Athena/Il%20burro%20non%20si%20spalma%20%28it%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Saudade, այսինքն՝ կարոտ](../Portuguese%20language%20Guides%20by%20Athena/Saudade%2C%20%D5%A1%D5%B5%D5%BD%D5%AB%D5%B6%D6%84%D5%B6%D5%9D%20%D5%AF%D5%A1%D6%80%D5%B8%D5%BF%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Quê? — კი!](../Portuguese%20language%20Guides%20by%20Athena/Qu%C3%AA%2C%20%E1%83%99%E1%83%98%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Quem kimdir?](../Portuguese%20language%20Guides%20by%20Athena/Quem%20kimdir%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
+
+</details>
+
+### [寫畀外國人嘅西班牙文指南](../Spanish%20language%20Guides%20by%20Athena/README.md)
+
+西班牙文，由零到 C2，每種語言嘅人都有自己專用嘅版本。
+
+<details>
+<summary>📖 各種語言版本 (11)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Constipado, pas constipé](../Spanish%20language%20Guides%20by%20Athena/Constipado-pas-constipe.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das kommt mir nicht mehr spanisch vor](../Spanish%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20nicht%20mehr%20spanisch%20vor%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Nooit meer Spaans benauwd](../Spanish%20language%20Guides%20by%20Athena/Nooit%20meer%20Spaans%20benauwd%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Gambas, nessun ferito](../Spanish%20language%20Guides%20by%20Athena/Gambas%2C%20nessun%20ferito%20%28it%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Hay-ը հայ չէ](../Spanish%20language%20Guides%20by%20Athena/Hay-%D5%A8%20%D5%B0%D5%A1%D5%B5%20%D5%B9%D5%A7%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Mamá მამა არ არის](../Spanish%20language%20Guides%20by%20Athena/Mam%C3%A1%20%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Ana mənim bacımdır](../Spanish%20language%20Guides%20by%20Athena/Ana%20m%C9%99nim%20bac%C4%B1md%C4%B1r%20%28az%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
+
+</details>
+
+### [寫畀外國人嘅俄文指南](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+俄文，由零到 C2，每種語言嘅人都有自己專用嘅版本。
+
+<details>
+<summary>📖 各種語言版本 (15)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Ni ser ni estar](../Russian%20language%20Guides%20by%20Athena/Ni-ser-ni-estar.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Six cas de conscience](../Russian%20language%20Guides%20by%20Athena/Six-cas-de-conscience.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Vier Fälle waren nur zum Aufwärmen](../Russian%20language%20Guides%20by%20Athena/Vier-Faelle-waren-nur-zum-Aufwaermen.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Met naamvallen en opstaan](../Russian%20language%20Guides%20by%20Athena/Met%20naamvallen%20en%20opstaan%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Guarda caso, sono sei](../Russian%20language%20Guides%20by%20Athena/Guarda%20caso%2C%20sono%20sei%20%28it%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Պտտվի՛ր, հոլ, վեց հոլով](../Russian%20language%20Guides%20by%20Athena/%D5%8A%D5%BF%D5%BF%D5%BE%D5%AB%D5%9B%D6%80%2C%20%D5%B0%D5%B8%D5%AC%2C%20%D5%BE%D5%A5%D6%81%20%D5%B0%D5%B8%D5%AC%D5%B8%D5%BE%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ექვსი ბრუნვა და ერთი თავბრუ](../Russian%20language%20Guides%20by%20Athena/%E1%83%94%E1%83%A5%E1%83%95%E1%83%A1%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%90%20%E1%83%93%E1%83%90%20%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%97%E1%83%90%E1%83%95%E1%83%91%E1%83%A0%E1%83%A3%20%28ka%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ünlü Uyumu Yok, Hâlimiz Çok](../Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Altı Hal, Bir Əhval](../Russian%20language%20Guides%20by%20Athena/Alt%C4%B1%20Hal%2C%20Bir%20%C6%8Fhval%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: ثلاث حالات لا تكفي⁩](../Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 四聲換六格](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: てにをは、ロシアへ行く](../Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
+
+</details>
+
+### [寫畀外國人嘅希臘文指南](../Greek%20language%20Guides%20by%20Athena/README.md)
+
+希臘文，由零到 C2，每種語言嘅人都有自己專用嘅版本。
+
+<details>
+<summary>📖 各種語言版本 (20)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: No me suena a chino, me suena a griego](../Greek%20language%20Guides%20by%20Athena/No%20me%20suena%20a%20chino%2C%20me%20suena%20a%20griego%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: J'ai perdu mon latin, j'ai trouvé mon grec](../Greek%20language%20Guides%20by%20Athena/J%27ai%20perdu%20mon%20latin%2C%20j%27ai%20trouv%C3%A9%20mon%20grec%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das kommt mir spanisch vor. Ist aber Griechisch.](../Greek%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20spanisch%20vor.%20Ist%20aber%20Griechisch.%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Ik snapte er geen jota van](../Greek%20language%20Guides%20by%20Athena/Ik%20snapte%20er%20geen%20jota%20van%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Stessa faccia, altro alfabeto](../Greek%20language%20Guides%20by%20Athena/Stessa%20faccia%2C%20altro%20alfabeto%20%28it%29.pdf)
+- [Polski <img src="bandeiras/pl.svg" width="20" alt="">: Nie udawaj Greka. Zostań nim](../Greek%20language%20Guides%20by%20Athena/Nie%20udawaj%20Greka.%20Zosta%C5%84%20nim%20%28pl%29.pdf)
+- [Shqip <img src="bandeiras/al.svg" width="20" alt="">: «Ne» do të thotë «po»](../Greek%20language%20Guides%20by%20Athena/Ne%20do%20t%C3%AB%20thot%C3%AB%20po%20%28sq%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Սուրճը մերն է, օմեգան՝ նրանց](../Greek%20language%20Guides%20by%20Athena/%D5%8D%D5%B8%D6%82%D6%80%D5%B3%D5%A8%20%D5%B4%D5%A5%D6%80%D5%B6%20%D5%A7%2C%20%D6%85%D5%B4%D5%A5%D5%A3%D5%A1%D5%B6%D5%9D%20%D5%B6%D6%80%D5%A1%D5%B6%D6%81%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: საწმისი წაიღეთ, ახლა გრამატიკა მოგვეცით](../Greek%20language%20Guides%20by%20Athena/%E1%83%A1%E1%83%90%E1%83%AC%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%20%E1%83%AC%E1%83%90%E1%83%98%E1%83%A6%E1%83%94%E1%83%97%2C%20%E1%83%90%E1%83%AE%E1%83%9A%E1%83%90%20%E1%83%92%E1%83%A0%E1%83%90%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%E1%83%99%E1%83%90%20%E1%83%9B%E1%83%9D%E1%83%92%E1%83%95%E1%83%94%E1%83%AA%E1%83%98%E1%83%97%20%28ka%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: «Нэ» значит «да»](../Greek%20language%20Guides%20by%20Athena/%D0%9D%D1%8D%20%D0%B7%D0%BD%D0%B0%D1%87%D0%B8%D1%82%20%D0%B4%D0%B0%20%28ru%29.pdf)
+- [Українська <img src="bandeiras/ua.svg" width="20" alt="">: «Не» означає «так»](../Greek%20language%20Guides%20by%20Athena/%D0%9D%D0%B5%20%D0%BE%D0%B7%D0%BD%D0%B0%D1%87%D0%B0%D1%94%20%D1%82%D0%B0%D0%BA%20%28uk%29.pdf)
+- [Български <img src="bandeiras/bg.svg" width="20" alt="">: Кажи „не“ и кимни](../Greek%20language%20Guides%20by%20Athena/%D0%9A%D0%B0%D0%B6%D0%B8%20%D0%BD%D0%B5%20%D0%B8%20%D0%BA%D0%B8%D0%BC%D0%BD%D0%B8%20%28bg%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: “Ne” Demek? “Evet” Demek](../Greek%20language%20Guides%20by%20Athena/Ne%20Demek%20Evet%20Demek%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: “Nə” deyirlər, “hə” çıxır](../Greek%20language%20Guides%20by%20Athena/N%C9%99%20deyirl%C9%99r%2C%20h%C9%99%20%C3%A7%C4%B1x%C4%B1r%20%28az%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بين «ألف» و«ألفا» فنجان قهوة⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D9%8A%D9%86%20%D8%A3%D9%84%D9%81%20%D9%88%D8%A3%D9%84%D9%81%D8%A7%20%D9%81%D9%86%D8%AC%D8%A7%D9%86%20%D9%82%D9%87%D9%88%D8%A9%20%28ar%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بعد از ماراتن، بفرمایید قهوه⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 這不是天書，是希臘文](../Greek%20language%20Guides%20by%20Athena/%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ギリギリセーフ、ギリシャ語](../Greek%20language%20Guides%20by%20Athena/%E3%82%AE%E3%83%AA%E3%82%AE%E3%83%AA%E3%82%BB%E3%83%BC%E3%83%95%E3%80%81%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3%E8%AA%9E%20%28ja%29.pdf)
+
+</details>
+
+### [拉丁文指南](../Latin%20language%20Guides%20by%20Athena/README.md)
+
+古典拉丁文，由零到維吉爾，每種語言嘅人都有自己專用嘅版本。
+
+<details>
+<summary>📖 各種語言版本 (23)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](../Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](../Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Todos los caminos llevan a Roma; este, además, declina](../Latin%20language%20Guides%20by%20Athena/Todos%20los%20caminos%20llevan%20a%20Roma%2C%20este%2C%20adem%C3%A1s%2C%20declina%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Tous les chemins mènent à Rome, le mien passe par l'ablatif](../Latin%20language%20Guides%20by%20Athena/Tous%20les%20chemins%20m%C3%A8nent%20%C3%A0%20Rome%2C%20le%20mien%20passe%20par%20l%27ablatif%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Rom wurde auch nicht an einem Tag dekliniert](../Latin%20language%20Guides%20by%20Athena/Rom%20wurde%20auch%20nicht%20an%20einem%20Tag%20dekliniert%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Geen potjeslatijn](../Latin%20language%20Guides%20by%20Athena/Geen%20potjeslatijn%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Roma caput mundi, ablativo compreso](../Latin%20language%20Guides%20by%20Athena/Roma%20caput%20mundi%2C%20ablativo%20compreso%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ρωμιοί είμαστε, λατινικά θα μάθουμε](../Latin%20language%20Guides%20by%20Athena/%CE%A1%CF%89%CE%BC%CE%B9%CE%BF%CE%AF%20%CE%B5%CE%AF%CE%BC%CE%B1%CF%83%CF%84%CE%B5%2C%20%CE%BB%CE%B1%CF%84%CE%B9%CE%BD%CE%B9%CE%BA%CE%AC%20%CE%B8%CE%B1%20%CE%BC%CE%AC%CE%B8%CE%BF%CF%85%CE%BC%CE%B5%20%28el%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: შვიდი ბრუნვიდან შვიდ ბორცვამდე](../Latin%20language%20Guides%20by%20Athena/%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%98%E1%83%93%E1%83%90%E1%83%9C%20%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%20%E1%83%91%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%95%E1%83%90%E1%83%9B%E1%83%93%E1%83%94%20%28ka%29.pdf)
+- [მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: კოლხეთიშე რომიშა](../Latin%20language%20Guides%20by%20Athena/%E1%83%99%E1%83%9D%E1%83%9A%E1%83%AE%E1%83%94%E1%83%97%E1%83%98%E1%83%A8%E1%83%94%20%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A8%E1%83%90%20%28xmf%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Третий Рим учит язык первого](../Latin%20language%20Guides%20by%20Athena/%D0%A2%D1%80%D0%B5%D1%82%D0%B8%D0%B9%20%D0%A0%D0%B8%D0%BC%20%D1%83%D1%87%D0%B8%D1%82%20%D1%8F%D0%B7%D1%8B%D0%BA%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Roma Bir Günde Çekilmedi](../Latin%20language%20Guides%20by%20Athena/Roma%20Bir%20G%C3%BCnde%20%C3%87ekilmedi%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Bütün yollar Romaya aparır, bu yol isə altı haldan keçir](../Latin%20language%20Guides%20by%20Athena/B%C3%BCt%C3%BCn%20yollar%20Romaya%20apar%C4%B1r%2C%20bu%20yol%20is%C9%99%20alt%C4%B1%20haldan%20ke%C3%A7ir%20%28az%29.pdf)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Banyak Jalan Menuju Roma, Semuanya Lewat Deklinasi](../Latin%20language%20Guides%20by%20Athena/Banyak%20Jalan%20Menuju%20Roma%2C%20Semuanya%20Lewat%20Deklinasi%20%28id%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">: Đường nào cũng về La Mã, mà đường này có tới sáu cách](../Latin%20language%20Guides%20by%20Athena/%C4%90%C6%B0%E1%BB%9Dng%20n%C3%A0o%20c%C5%A9ng%20v%E1%BB%81%20La%20M%C3%A3%2C%20m%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20n%C3%A0y%20c%C3%B3%20t%E1%BB%9Bi%20s%C3%A1u%20c%C3%A1ch%20%28vi%29.pdf)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Njia Zote Huelekea Roma, Hii Ina Ngeli Tano](../Latin%20language%20Guides%20by%20Athena/Njia%20Zote%20Huelekea%20Roma%2C%20Hii%20Ina%20Ngeli%20Tano%20%28sw%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: كل الطرق تؤدي إلى روما، إلا الممنوع من الصرف⁩](../Latin%20language%20Guides%20by%20Athena/%D9%83%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%AA%D8%A4%D8%AF%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%B1%D9%88%D9%85%D8%A7%D8%8C%20%D8%A5%D9%84%D8%A7%20%D8%A7%D9%84%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D8%B1%D9%81%20%28ar%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: همهٔ راه‌ها به روم ختم می‌شود، بعد از صرف فعل⁩](../Latin%20language%20Guides%20by%20Athena/%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20%D8%B1%D9%88%D9%85%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%D8%8C%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D8%B5%D8%B1%D9%81%20%D9%81%D8%B9%D9%84%20%28fa%29.pdf)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: रोम-रोम में रोम](../Latin%20language%20Guides%20by%20Athena/%E0%A4%B0%E0%A5%8B%E0%A4%AE-%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%28hi%29.pdf)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: রোমের নামে রোমাঞ্চ](../Latin%20language%20Guides%20by%20Athena/%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%20%28bn%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 條條大路通羅馬，這條要變格](../Latin%20language%20Guides%20by%20Athena/%E6%A2%9D%E6%A2%9D%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BE%85%E9%A6%AC%EF%BC%8C%E9%80%99%E6%A2%9D%E8%A6%81%E8%AE%8A%E6%A0%BC%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ローマは一日にして活用せず](../Latin%20language%20Guides%20by%20Athena/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AF%E4%B8%80%E6%97%A5%E3%81%AB%E3%81%97%E3%81%A6%E6%B4%BB%E7%94%A8%E3%81%9B%E3%81%9A%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 모든 길은 로마로 통한다, 조사 없이도](../Latin%20language%20Guides%20by%20Athena/%EB%AA%A8%EB%93%A0%20%EA%B8%B8%EC%9D%80%20%EB%A1%9C%EB%A7%88%EB%A1%9C%20%ED%86%B5%ED%95%9C%EB%8B%A4%2C%20%EC%A1%B0%EC%82%AC%20%EC%97%86%EC%9D%B4%EB%8F%84%20%28ko%29.pdf)
+
+</details>
+
+### [寫畀外國人嘅南非語指南](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
+
+南非語，由第一句 *goeiemôre* 到最後一句 *ja-nee*，每種語言嘅人都有自己專用嘅版本。
+
+<details>
+<summary>📖 各種語言版本 (23)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Sei Não, Mas Vou Aprender](../Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: I Don’t Know Nothing (Yet)](../Afrikaans%20language%20Guides%20by%20Athena/I%20Don%27t%20Know%20Nothing%20%28Yet%29%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: No Sé Nada de Nada (Todavía)](../Afrikaans%20language%20Guides%20by%20Athena/No%20S%C3%A9%20Nada%20de%20Nada%20%28Todav%C3%ADa%29%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Un Nie ne vient jamais seul](../Afrikaans%20language%20Guides%20by%20Athena/Un%20Nie%20ne%20vient%20jamais%20seul%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Doppelt verneint hält besser](../Afrikaans%20language%20Guides%20by%20Athena/Doppelt%20verneint%20h%C3%A4lt%20besser%20%28de%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Nooit niet geschoten is altijd mis](../Afrikaans%20language%20Guides%20by%20Athena/Nooit%20niet%20geschoten%20is%20altijd%20mis%20%28nl%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Non C’è Nie Senza Nie](../Afrikaans%20language%20Guides%20by%20Athena/Non%20C%E2%80%99%C3%A8%20Nie%20Senza%20Nie%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ένα nie δεν φέρνει την άρνηση](../Afrikaans%20language%20Guides%20by%20Athena/%CE%88%CE%BD%CE%B1%20nie%20%CE%B4%CE%B5%CE%BD%20%CF%86%CE%AD%CF%81%CE%BD%CE%B5%CE%B9%20%CF%84%CE%B7%CE%BD%20%CE%AC%CF%81%CE%BD%CE%B7%CF%83%CE%B7%20%28el%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ერთი არა არ კმარა](../Afrikaans%20language%20Guides%20by%20Athena/%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%90%E1%83%A0%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%99%E1%83%9B%E1%83%90%E1%83%A0%E1%83%90%20%28ka%29.pdf)
+- [მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: ქო დო ვარ](../Afrikaans%20language%20Guides%20by%20Athena/%E1%83%A5%E1%83%9D%20%E1%83%93%E1%83%9D%20%E1%83%95%E1%83%90%E1%83%A0%20%28xmf%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Семь раз отмерь, два раза nie](../Afrikaans%20language%20Guides%20by%20Athena/%D0%A1%D0%B5%D0%BC%D1%8C%20%D1%80%D0%B0%D0%B7%20%D0%BE%D1%82%D0%BC%D0%B5%D1%80%D1%8C%2C%20%D0%B4%D0%B2%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B0%20nie%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Bir Nie’nin Nesi Var, İki Nie’nin Sesi Var](../Afrikaans%20language%20Guides%20by%20Athena/Bir%20Nie%E2%80%99nin%20Nesi%20Var%2C%20%C4%B0ki%20Nie%E2%80%99nin%20Sesi%20Var%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Tək Nie-dən Səs Çıxmaz](../Afrikaans%20language%20Guides%20by%20Athena/T%C9%99k%20Nie-d%C9%99n%20S%C9%99s%20%C3%87%C4%B1xmaz%20%28az%29.pdf)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Dari Pisang ke Piesang](../Afrikaans%20language%20Guides%20by%20Athena/Dari%20Pisang%20ke%20Piesang%20%28id%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">: Đã Nie Thì Nie Cho Trót](../Afrikaans%20language%20Guides%20by%20Athena/%C4%90%C3%A3%20Nie%20Th%C3%AC%20Nie%20Cho%20Tr%C3%B3t%20%28vi%29.pdf)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Haba na Haba, Nie na Nie](../Afrikaans%20language%20Guides%20by%20Athena/Haba%20na%20Haba%2C%20Nie%20na%20Nie%20%28sw%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: لا مرّتين، وأهلًا ألف مرّة⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D9%84%D8%A7%20%D9%85%D8%B1%D9%91%D8%AA%D9%8A%D9%86%D8%8C%20%D9%88%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%A3%D9%84%D9%81%20%D9%85%D8%B1%D9%91%D8%A9%20%28ar%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: تا دو نشه، nie نشه⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D8%AA%D8%A7%20%D8%AF%D9%88%20%D9%86%D8%B4%D9%87%D8%8C%20nie%20%D9%86%D8%B4%D9%87%20%28fa%29.pdf)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: एक nie से भले दो](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A4%8F%E0%A4%95%20nie%20%E0%A4%B8%E0%A5%87%20%E0%A4%AD%E0%A4%B2%E0%A5%87%20%E0%A4%A6%E0%A5%8B%20%28hi%29.pdf)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: একটা না-তে হয় না](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A7%87%20%E0%A6%B9%E0%A6%AF%E0%A6%BC%20%E0%A6%A8%E0%A6%BE%20%28bn%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 一不做，二不休](../Afrikaans%20language%20Guides%20by%20Athena/%E4%B8%80%E4%B8%8D%E5%81%9A%EF%BC%8C%E4%BA%8C%E4%B8%8D%E4%BC%91%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ないないづくしのアフリカーンス語](../Afrikaans%20language%20Guides%20by%20Athena/%E3%81%AA%E3%81%84%E3%81%AA%E3%81%84%E3%81%A5%E3%81%8F%E3%81%97%E3%81%AE%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%BC%E3%83%B3%E3%82%B9%E8%AA%9E%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 가는 nie가 고와야 오는 nie가 곱다](../Afrikaans%20language%20Guides%20by%20Athena/%EA%B0%80%EB%8A%94%20nie%EA%B0%80%20%EA%B3%A0%EC%99%80%EC%95%BC%20%EC%98%A4%EB%8A%94%20nie%EA%B0%80%20%EA%B3%B1%EB%8B%A4%20%28ko%29.pdf)
+
+</details>
+
+## 授權
+
+跟 [Apache-2.0](../LICENSE) 授權條款發佈。
+
+Athena Ergane

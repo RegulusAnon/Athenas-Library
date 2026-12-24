@@ -32,6 +32,7 @@
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">](README.yue.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
 

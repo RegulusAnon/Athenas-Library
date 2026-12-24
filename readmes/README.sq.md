@@ -34,6 +34,7 @@
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">](README.yue.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
 
@@ -106,6 +107,7 @@ Hapni listën e një libri dhe klikoni mbi një gjuhë për ta lexuar PDF-në pi
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">](README.yue.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">](README.ko.md)
 
@@ -320,7 +322,7 @@ Udhëzuesi gjigant, zbavitës dhe i drejtpërdrejtë për ata që s’kanë par�
 Nga logjika e programimit te LLM-të dhe agjentët në 24 muaj.
 
 <details>
-<summary>📖 Botimet sipas gjuhës (22)</summary>
+<summary>📖 Botimet sipas gjuhës (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
@@ -342,6 +344,7 @@ Nga logjika e programimit te LLM-të dhe agjentët në 24 muaj.
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: راهنمای شاه کلود برای برنامه‌نویسان جوان⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B4%D8%A7%D9%87%20%DA%A9%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86%20%D8%AC%D9%88%D8%A7%D9%86%20%28fa%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 克勞德先生給年輕程式設計師的指南](../O%20Guia%20do%20Claud%C3%A3o/%E5%85%8B%E5%8B%9E%E5%BE%B7%E5%85%88%E7%94%9F%E7%B5%A6%E5%B9%B4%E8%BC%95%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E5%B8%AB%E7%9A%84%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Claude Sir 畀後生程式員嘅天書](../O%20Guia%20do%20Claud%C3%A3o/Claude%20Sir%20%E7%95%80%E5%BE%8C%E7%94%9F%E7%A8%8B%E5%BC%8F%E5%93%A1%E5%98%85%E5%A4%A9%E6%9B%B8%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 若きプログラマーのためのクロードさんのガイド](../O%20Guia%20do%20Claud%C3%A3o/%E8%8B%A5%E3%81%8D%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%81%95%E3%82%93%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 젊은 프로그래머를 위한 클로드 선생님의 가이드](../O%20Guia%20do%20Claud%C3%A3o/%EC%A0%8A%EC%9D%80%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%84%A0%EC%83%9D%EB%8B%98%EC%9D%98%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%28ko%29.pdf)
 
