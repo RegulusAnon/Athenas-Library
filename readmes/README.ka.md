@@ -57,7 +57,7 @@ Athena's Library არსებობს იმისთვის, რომ �
 
 ## სარჩევი
 
-დააწკაპუნეთ ენაზე, რომ PDF აქვე, GitHub-ზე წაიკითხოთ, ან გახსენით წიგნის საქაღალდე, რომ ჩამოსატვირთი ბმულებიც ნახოთ.
+გახსენით წიგნის სია და დააწკაპუნეთ ენაზე, რომ PDF აქვე, GitHub-ზე წაიკითხოთ. წიგნის საქაღალდეში ჩამოსატვირთი ბმულებიც არის.
 
 - **პროგრამირება:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [ლოგიკა, LLM-ები და აგენტები (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - **ენების შესწავლა:** [ფრანგული](../French%20language%20Guides%20by%20Athena/README.md) · [პორტუგალიური უცხოელებისთვის](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [ესპანური უცხოელებისთვის](../Spanish%20language%20Guides%20by%20Athena/README.md) · [რუსული უცხოელებისთვის](../Russian%20language%20Guides%20by%20Athena/README.md)
@@ -67,6 +67,9 @@ Athena's Library არსებობს იმისთვის, რომ �
 ### [Take Your Coat and Your try-catch](../Java/README.md)
 
 Java-ს სრული ორწლიანი სახელმძღვანელო, პირველი „გამარჯობა, მსოფლიო!“-დან პროფესიულ ცხოვრებამდე.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (17)</summary>
 
 - [Português (Brasil): Leve o Casaco e o try-catch](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English: Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
@@ -86,9 +89,14 @@ Java-ს სრული ორწლიანი სახელმძღვა
 - [日本語: コートを忘れずに、そして try-catch](../Java/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf)
 - [한국어: 외투를 챙기세요, 그리고 try-catch](../Java/%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf)
 
+</details>
+
 ### [undefined Is Not an Answer](../JavaScript/README.md)
 
 JavaScript-ის ორწლიანი სახელმძღვანელო, აბსოლუტური ნულიდან პროფესიულ დონემდე.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (18)</summary>
 
 - [Português (Brasil): undefined Não É Resposta](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English: undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
@@ -109,9 +117,14 @@ JavaScript-ის ორწლიანი სახელმძღვანე�
 - [日本語: undefined は答えじゃない](../JavaScript/undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어: undefined는 대답이 아니에요](../JavaScript/undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf)
 
+</details>
+
 ### [A Segmentation Fault Is Not a Character Flaw](../C/README.md)
 
 C-ის 24-თვიანი სახელმძღვანელო.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (17)</summary>
 
 - [Português (Brasil): Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
@@ -131,9 +144,14 @@ C-ის 24-თვიანი სახელმძღვანელო.
 - [日本語: セグメンテーションフォールトは性格の欠陥ではない](../C/%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AF%E6%80%A7%E6%A0%BC%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어: 세그멘테이션 오류는 성격의 결함이 아니다](../C/%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%98%A4%EB%A5%98%EB%8A%94%20%EC%84%B1%EA%B2%A9%EC%9D%98%20%EA%B2%B0%ED%95%A8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf)
 
+</details>
+
 ### [Leak No Memory, Shed No Tears](../C%2B%2B/README.md)
 
 C++-ის სრული 24-თვიანი სახელმძღვანელო, პირველი წერტილ-მძიმიდან პროფესიულ დონემდე.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (17)</summary>
 
 - [Português (Brasil): Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
@@ -153,9 +171,14 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [日本語: メモリも涙も漏らさない](../C%2B%2B/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%82%E6%B6%99%E3%82%82%E6%BC%8F%E3%82%89%E3%81%95%E3%81%AA%E3%81%84%20%28ja%29.pdf)
 - [한국어: 메모리도 눈물도 새지 않게](../C%2B%2B/%EB%A9%94%EB%AA%A8%EB%A6%AC%EB%8F%84%20%EB%88%88%EB%AC%BC%EB%8F%84%20%EC%83%88%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%28ko%29.pdf)
 
+</details>
+
 ### [Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/README.md)
 
 უზარმაზარი, სახალისო და პირდაპირი სახელმძღვანელო მათთვის, ვისაც ცხოვრებაში კოდი არ უნახავს.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (17)</summary>
 
 - [Português (Brasil): Python do Zero Absoluto](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - [English: Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
@@ -175,9 +198,14 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [日本語: 本当のゼロから始めるPython](../Python%20do%20Zero%20Absoluto/%E6%9C%AC%E5%BD%93%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8BPython%20%28ja%29.pdf)
 - [한국어: 진짜 0부터 시작하는 파이썬](../Python%20do%20Zero%20Absoluto/%EC%A7%84%EC%A7%9C%200%EB%B6%80%ED%84%B0%20%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94%20%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%28ko%29.pdf)
 
+</details>
+
 ### [Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 
 პროგრამირების ლოგიკიდან LLM-ებამდე და აგენტებამდე 24 თვეში.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (18)</summary>
 
 - [Português (Brasil): O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
@@ -198,11 +226,16 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [日本語: 若きプログラマーのためのクロードさんのガイド](../O%20Guia%20do%20Claud%C3%A3o/%E8%8B%A5%E3%81%8D%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%81%95%E3%82%93%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%20%28ja%29.pdf)
 - [한국어: 젊은 프로그래머를 위한 클로드 선생님의 가이드](../O%20Guia%20do%20Claud%C3%A3o/%EC%A0%8A%EC%9D%80%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%84%A0%EC%83%9D%EB%8B%98%EC%9D%98%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%28ko%29.pdf)
 
+</details>
+
 ## ენების შესწავლა
 
 ### [ფრანგულის სახელმძღვანელოები](../French%20language%20Guides%20by%20Athena/README.md)
 
 ფრანგული პირველი *bonjour*-დან C2-მდე, ცალკე გამოცემით თითოეულ ენაზე მოლაპარაკეთათვის.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (15)</summary>
 
 - [Português (Brasil): Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
@@ -220,9 +253,14 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [繁體中文: 字都寫了，就是不唸](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%94%B8%20%28zh-Hant%29.pdf)
 - [日本語: 「は」はどこへ？ 動詞が先に来ちゃった！](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
 
+</details>
+
 ### [პორტუგალიურის სახელმძღვანელოები უცხოელებისთვის](../Portuguese%20language%20Guides%20by%20Athena/README.md)
 
 პორტუგალიური პირველი *oi*-დან C2-მდე, ცალკე გამოცემით თითოეულ ენაზე მოლაპარაკეთათვის.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (6)</summary>
 
 - [English: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -231,9 +269,14 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [⁧العربية الفصحى: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
 - [日本語: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
 
+</details>
+
 ### [ესპანურის სახელმძღვანელოები უცხოელებისთვის](../Spanish%20language%20Guides%20by%20Athena/README.md)
 
 ესპანური ნულიდან C2-მდე, ცალკე გამოცემით თითოეულ ენაზე მოლაპარაკეთათვის.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (5)</summary>
 
 - [Português (Brasil): Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -241,9 +284,14 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [Русский: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
 - [日本語: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
 
+</details>
+
 ### [რუსულის სახელმძღვანელოები უცხოელებისთვის](../Russian%20language%20Guides%20by%20Athena/README.md)
 
 რუსული ნულიდან C2-მდე, ცალკე გამოცემით თითოეულ ენაზე მოლაპარაკეთათვის.
+
+<details>
+<summary>📖 გამოცემები ენების მიხედვით (10)</summary>
 
 - [Português (Brasil): É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -255,6 +303,8 @@ C++-ის სრული 24-თვიანი სახელმძღვა�
 - [⁧فارسی: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
 - [繁體中文: 四聲換六格](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf)
 - [日本語: てにをは、ロシアへ行く](../Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
+
+</details>
 
 ## ლიცენზია
 
