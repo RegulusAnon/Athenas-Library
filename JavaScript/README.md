@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # undefined Não É Resposta
 
 Guia de JavaScript em dois anos, do zero absoluto ao nível profissional.
