@@ -51,45 +51,76 @@ Open knowledge also lasts longer. A file that anyone can keep, copy and improve 
 
 And it gets better with use. If you find a mistake, or a translation that sounds odd in your language, [let us know](https://github.com/RegulusAnon/Athenas-Library/issues): every correction helps all the readers who come next.
 
-## The books
+## Contents
 
-Click a title to read the PDF right here on GitHub.
+Click a language to read the PDF right here on GitHub, or open the book's folder to see the download links as well.
 
-### Programming
+- **Programming:** [Java](../Java/README.md) · [JavaScript](../JavaScript/README.md) · [C](../C/README.md) · [C++](../C%2B%2B/README.md) · [Python](../Python%20do%20Zero%20Absoluto/README.md) · [Logic, LLMs and agents (Claudão's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- **Learning languages:** [French](../French%20language%20Guides%20by%20Athena/README.md) · [Portuguese for foreigners](../Portuguese%20language%20Guides%20by%20Athena/README.md) · [Spanish for foreigners](../Spanish%20language%20Guides%20by%20Athena/README.md) · [Russian for foreigners](../Russian%20language%20Guides%20by%20Athena/README.md)
 
-- **[Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)**  
-  A complete two-year guide to Java, from your first “Hello, world!” to professional life.  
-  [All languages](../Java/README.md)
-- **[undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)**  
-  A two-year guide to JavaScript, from absolute zero to professional level.  
-  [All languages](../JavaScript/README.md)
-- **[A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)**  
-  A 24-month guide to C.  
-  [All languages](../C/README.md)
-- **[Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)**  
-  The complete 24-month guide to C++, from your first semicolon to professional level.  
-  [All languages](../C%2B%2B/README.md)
-- **[Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)**  
-  The giant, funny, straight-to-the-point guide for people who have never seen code in their lives.  
-  [All languages](../Python%20do%20Zero%20Absoluto/README.md)
-- **[Claudão's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Claud%C3%A3o%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)**  
-  From programming logic to LLMs and agents in 24 months.  
-  [All languages](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+## Programming
 
-### Learning languages
+### [Take Your Coat and Your try-catch](../Java/README.md)
 
-- **[French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)**  
-  French (from zero to C2)  
-  [All languages](../French%20language%20Guides%20by%20Athena/README.md)
-- **[Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)**  
-  Portuguese (from zero to C2)  
-  [All languages](../Portuguese%20language%20Guides%20by%20Athena/README.md)
-- **[I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)**  
-  Spanish (from zero to C2)  
-  [All languages](../Spanish%20language%20Guides%20by%20Athena/README.md)
-- **[From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)**  
-  Russian (from zero to C2)  
-  [All languages](../Russian%20language%20Guides%20by%20Athena/README.md)
+A complete two-year guide to Java, from your first “Hello, world!” to professional life.
+
+[Português (Brasil)](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf) · [English](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf) · [Español](../Java/Lleva%20el%20abrigo%20y%20el%20try-catch%20%28es%29.pdf) · [Français](../Java/Prends%20ton%20manteau%20et%20ton%20try-catch%20%28fr%29.pdf) · [Italiano](../Java/Prendi%20il%20cappotto%20e%20il%20try-catch%20%28it%29.pdf) · [Català](../Java/Agafa%20l%E2%80%99abric%20i%20el%20try-catch%20%28ca%29.pdf) · [Latina](../Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf) · [Pälzisch (Rhine Franconian)](../Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf) · [Ελληνικά](../Java/%CE%A0%CE%AC%CF%81%CE%B5%20%CF%84%CE%BF%20%CF%80%CE%B1%CE%BB%CF%84%CF%8C%20%CF%83%CE%BF%CF%85%20%CE%BA%CE%B1%CE%B9%20%CF%84%CE%BF%20try-catch%20%28el%29.pdf) · [Русский](../Java/%D0%92%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE%20%D0%B8%20try-catch%20%28ru%29.pdf) · [Türkçe](../Java/Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf) · [العربية الفصحى](../Java/%D8%AE%D8%B0%20%D9%85%D8%B9%D8%B7%D9%81%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%8E%20try-catch%20%28ar%29.pdf) · [العربية الخليجية](../Java/%D8%AE%D8%B0%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%89%20try-catch%20%28afb%29.pdf) · [فارسی](../Java/%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf) · [繁體中文](../Java/%E5%B8%B6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E9%82%84%E6%9C%89%20try-catch%20%28zh-Hant%29.pdf) · [日本語](../Java/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%92%E5%BF%98%E3%82%8C%E3%81%9A%E3%81%AB%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%20try-catch%20%28ja%29.pdf) · [한국어](../Java/%EC%99%B8%ED%88%AC%EB%A5%BC%20%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20try-catch%20%28ko%29.pdf)
+
+### [undefined Is Not an Answer](../JavaScript/README.md)
+
+A two-year guide to JavaScript, from absolute zero to professional level.
+
+[Português (Brasil)](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf) · [English](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf) · [Español](../JavaScript/undefined%20no%20es%20respuesta%20%28es%29.pdf) · [Français](../JavaScript/undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf) · [Deutsch](../JavaScript/undefined%20ist%20keine%20Antwort%20%28de%29.pdf) · [Italiano](../JavaScript/undefined%20non%20%C3%A8%20una%20risposta%20%28it%29.pdf) · [Català](../JavaScript/undefined%20no%20%C3%A9s%20cap%20resposta%20%28ca%29.pdf) · [Latina](../JavaScript/undefined%20non%20est%20responsum%20%28la%29.pdf) · [Pälzisch (Rhine Franconian)](../JavaScript/undefined%20is%20k%C3%A4%20Antwort%20%28pfl%29.pdf) · [Ελληνικά](../JavaScript/undefined%20%CE%B4%CE%B5%CE%BD%20%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%20%CE%B1%CF%80%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7%20%28el%29.pdf) · [Русский](../JavaScript/undefined%20%D0%BD%D0%B5%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%20%28ru%29.pdf) · [Türkçe](../JavaScript/undefined%20Bir%20Yan%C4%B1t%20De%C4%9Fildir%20%28tr%29.pdf) · [العربية الفصحى](../JavaScript/undefined%20%D9%84%D9%8A%D8%B3%20%D8%AC%D9%88%D8%A7%D8%A8%D9%8B%D8%A7%20%28ar%29.pdf) · [العربية الخليجية](../JavaScript/undefined%20%D9%85%D9%88%20%D8%AC%D9%88%D8%A7%D8%A8%20%28afb%29.pdf) · [فارسی](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf) · [繁體中文](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf) · [日本語](../JavaScript/undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf) · [한국어](../JavaScript/undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf)
+
+### [A Segmentation Fault Is Not a Character Flaw](../C/README.md)
+
+A 24-month guide to C.
+
+[Português (Brasil)](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf) · [English](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf) · [Español](../C/Un%20fallo%20de%20segmentaci%C3%B3n%20no%20es%20un%20fallo%20de%20car%C3%A1cter%20%28es%29.pdf) · [Français](../C/Une%20faute%20de%20segmentation%20n%E2%80%99est%20pas%20une%20faute%20de%20caract%C3%A8re%20%28fr%29.pdf) · [Italiano](../C/Un%20errore%20di%20segmentazione%20non%20%C3%A8%20un%20difetto%20di%20carattere%20%28it%29.pdf) · [Català](../C/Un%20error%20de%20segmentaci%C3%B3%20no%20%C3%A9s%20un%20defecte%20de%20car%C3%A0cter%20%28ca%29.pdf) · [Latina](../C/Error%20segmentationis%20non%20est%20vitium%20morum%20%28la%29.pdf) · [Pälzisch (Rhine Franconian)](../C/En%20Speicherzugriffsfehler%20is%20k%C3%A4%C3%A4n%20Charakterfehler%20%28pfl%29.pdf) · [Ελληνικά](../C/%CE%A4%CE%BF%20%CF%83%CF%86%CE%AC%CE%BB%CE%BC%CE%B1%20%CE%BA%CE%B1%CF%84%CE%AC%CF%84%CE%BC%CE%B7%CF%83%CE%B7%CF%82%20%CE%B4%CE%B5%CE%BD%20%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%20%CE%B5%CE%BB%CE%AC%CF%84%CF%84%CF%89%CE%BC%CE%B1%20%CF%84%CE%BF%CF%85%20%CF%87%CE%B1%CF%81%CE%B1%CE%BA%CF%84%CE%AE%CF%81%CE%B1%20%28el%29.pdf) · [Русский](../C/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%E2%80%94%20%D1%8D%D1%82%D0%BE%20%D0%BD%D0%B5%20%D0%B8%D0%B7%D1%8A%D1%8F%D0%BD%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B0%20%28ru%29.pdf) · [Türkçe](../C/Segmentasyon%20hatas%C4%B1%20karakter%20kusuru%20de%C4%9Fildir%20%28tr%29.pdf) · [العربية الفصحى](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%84%D9%8A%D8%B3%20%D8%B9%D9%8A%D8%A8%D9%8B%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%20%28ar%29.pdf) · [العربية الخليجية](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%85%D9%88%20%D8%B9%D9%8A%D8%A8%20%D9%81%D9%8A%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%83%20%28afb%29.pdf) · [فارسی](../C/%D8%AE%D8%B7%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%86%D9%82%D8%B5%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf) · [繁體中文](../C/%E5%8D%80%E6%AE%B5%E9%8C%AF%E8%AA%A4%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hant%29.pdf) · [日本語](../C/%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AF%E6%80%A7%E6%A0%BC%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%20%28ja%29.pdf) · [한국어](../C/%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%98%A4%EB%A5%98%EB%8A%94%20%EC%84%B1%EA%B2%A9%EC%9D%98%20%EA%B2%B0%ED%95%A8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf)
+
+### [Leak No Memory, Shed No Tears](../C%2B%2B/README.md)
+
+The complete 24-month guide to C++, from your first semicolon to professional level.
+
+[Português (Brasil)](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf) · [English](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf) · [Español](../C%2B%2B/Sin%20fugas%20de%20memoria%20ni%20l%C3%A1grimas%20%28es%29.pdf) · [Français](../C%2B%2B/Ni%20fuites%20de%20m%C3%A9moire%20ni%20larmes%20%28fr%29.pdf) · [Italiano](../C%2B%2B/N%C3%A9%20perdite%20di%20memoria%20n%C3%A9%20lacrime%20%28it%29.pdf) · [Català](../C%2B%2B/Sense%20fuites%20de%20mem%C3%B2ria%20ni%20ll%C3%A0grimes%20%28ca%29.pdf) · [Latina](../C%2B%2B/Sine%20memoriae%20iactura%2C%20sine%20lacrimis%20%28la%29.pdf) · [Pälzisch (Rhine Franconian)](../C%2B%2B/K%C3%A4%20Leck%20im%20Speicher%2C%20k%C3%A4%20Tr%C3%A4ne%20%28pfl%29.pdf) · [Ελληνικά](../C%2B%2B/%CE%9F%CF%8D%CF%84%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%81%CF%81%CE%BF%CE%AD%CF%82%20%CE%BC%CE%BD%CE%AE%CE%BC%CE%B7%CF%82%2C%20%CE%BF%CF%8D%CF%84%CE%B5%20%CE%B4%CE%AC%CE%BA%CF%81%CF%85%CE%B1%20%28el%29.pdf) · [Русский](../C%2B%2B/%D0%9D%D0%B8%20%D1%83%D1%82%D0%B5%D1%87%D0%B5%D0%BA%20%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8%2C%20%D0%BD%D0%B8%20%D1%81%D0%BB%D1%91%D0%B7%20%28ru%29.pdf) · [Türkçe](../C%2B%2B/Ne%20Bellek%20S%C4%B1z%C4%B1nt%C4%B1s%C4%B1%20Ne%20G%C3%B6zya%C5%9F%C4%B1%20%28tr%29.pdf) · [العربية الفصحى](../C%2B%2B/%D8%A8%D9%84%D8%A7%20%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%84%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D9%88%D9%84%D8%A7%20%D9%84%D9%84%D8%AF%D9%85%D9%88%D8%B9%20%28ar%29.pdf) · [العربية الخليجية](../C%2B%2B/%D9%84%D8%A7%20%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%88%D9%84%D8%A7%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%AA%D9%86%D8%B2%D9%84%20%28afb%29.pdf) · [فارسی](../C%2B%2B/%D9%86%D9%87%20%D9%86%D8%B4%D8%AA%20%D8%AD%D8%A7%D9%81%D8%B8%D9%87%D8%8C%20%D9%86%D9%87%20%D8%B1%DB%8C%D8%B2%D8%B4%20%D8%A7%D8%B4%DA%A9%20%28fa%29.pdf) · [繁體中文](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E4%B8%8D%E6%B5%81%20%28zh-Hant%29.pdf) · [日本語](../C%2B%2B/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%82%E6%B6%99%E3%82%82%E6%BC%8F%E3%82%89%E3%81%95%E3%81%AA%E3%81%84%20%28ja%29.pdf) · [한국어](../C%2B%2B/%EB%A9%94%EB%AA%A8%EB%A6%AC%EB%8F%84%20%EB%88%88%EB%AC%BC%EB%8F%84%20%EC%83%88%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%28ko%29.pdf)
+
+### [Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/README.md)
+
+The giant, funny, straight-to-the-point guide for people who have never seen code in their lives.
+
+[Português (Brasil)](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf) · [English](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf) · [Español](../Python%20do%20Zero%20Absoluto/Python%20desde%20Cero%20Absoluto%20-%20La%20gu%C3%ADa%20gigante%20%28es%29.pdf) · [Français](../Python%20do%20Zero%20Absoluto/Python%20%C3%A0%20partir%20de%20z%C3%A9ro%20-%20Le%20guide%20g%C3%A9ant%20%28fr%29.pdf) · [Italiano](../Python%20do%20Zero%20Absoluto/Python%20da%20zero%20assoluto%20%28it%29.pdf) · [Català](../Python%20do%20Zero%20Absoluto/Python%20des%20del%20zero%20absolut%20%28ca%29.pdf) · [Latina](../Python%20do%20Zero%20Absoluto/Python%20a%20nihilo%20absoluto%20%28la%29.pdf) · [Pälzisch (Rhine Franconian)](../Python%20do%20Zero%20Absoluto/Python%20vum%20absolute%20Nullpunkt%20%28pfl%29.pdf) · [Ελληνικά](../Python%20do%20Zero%20Absoluto/Python%20%CE%B1%CF%80%CF%8C%20%CF%84%CE%BF%20%CE%B1%CF%80%CF%8C%CE%BB%CF%85%CF%84%CE%BF%20%CE%BC%CE%B7%CE%B4%CE%AD%CE%BD%20%28el%29.pdf) · [Русский](../Python%20do%20Zero%20Absoluto/Python%20%D1%81%20%D0%B0%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D1%83%D0%BB%D1%8F%20-%20%D0%9E%D0%B3%D1%80%D0%BE%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%B8%D0%B4%20%28ru%29.pdf) · [Türkçe](../Python%20do%20Zero%20Absoluto/Mutlak%20S%C4%B1f%C4%B1rdan%20Python%20%28tr%29.pdf) · [العربية الفصحى](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%82%20-%20%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82%20%28ar%29.pdf) · [العربية الخليجية](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AC%D9%8A%20%28afb%29.pdf) · [فارسی](../Python%20do%20Zero%20Absoluto/%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86%20%D8%A7%D8%B2%20%D8%B5%D9%81%D8%B1%D9%90%20%D9%85%D8%B7%D9%84%D9%82%20%28fa%29.pdf) · [繁體中文](../Python%20do%20Zero%20Absoluto/Python%20%E7%B5%95%E5%B0%8D%E9%9B%B6%E5%9F%BA%E7%A4%8E%20-%20%E8%B6%85%E5%A4%A7%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf) · [日本語](../Python%20do%20Zero%20Absoluto/%E6%9C%AC%E5%BD%93%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8BPython%20%28ja%29.pdf) · [한국어](../Python%20do%20Zero%20Absoluto/%EC%A7%84%EC%A7%9C%200%EB%B6%80%ED%84%B0%20%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94%20%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%28ko%29.pdf)
+
+### [Claudão's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+
+From programming logic to LLMs and agents in 24 months.
+
+[Português (Brasil)](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf) · [English](../O%20Guia%20do%20Claud%C3%A3o/Claud%C3%A3o%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf) · [Español](../O%20Guia%20do%20Claud%C3%A3o/La%20gu%C3%ADa%20de%20Claud%C3%A3o%20para%20j%C3%B3venes%20programadores%20%28es%29.pdf) · [Français](../O%20Guia%20do%20Claud%C3%A3o/Le%20guide%20de%20Claud%C3%A3o%20pour%20les%20jeunes%20programmeurs%20%28fr%29.pdf) · [Italiano](../O%20Guia%20do%20Claud%C3%A3o/La%20guida%20di%20Claud%C3%A3o%20per%20giovani%20programmatori%20%28it%29.pdf) · [Català](../O%20Guia%20do%20Claud%C3%A3o/La%20guia%20de%20Claud%C3%A3o%20per%20a%20joves%20programadors%20%28ca%29.pdf) · [Latina](../O%20Guia%20do%20Claud%C3%A3o/Claud%C3%A3o%20Dux%20iuvenum%20programmatorum%20%28la%29.pdf) · [Pälzisch (Rhine Franconian)](../O%20Guia%20do%20Claud%C3%A3o/Em%20Claud%C3%A3o%20sei%20Leitfade%20fer%20junge%20Programmierer%20%28pfl%29.pdf) · [Ελληνικά](../O%20Guia%20do%20Claud%C3%A3o/%CE%9F%20%CE%BF%CE%B4%CE%B7%CE%B3%CF%8C%CF%82%20%CF%84%CE%BF%CF%85%20Claud%C3%A3o%20%CE%B3%CE%B9%CE%B1%20%CE%BD%CE%AD%CE%BF%CF%85%CF%82%20%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CF%84%CE%AD%CF%82%20%28el%29.pdf) · [Русский](../O%20Guia%20do%20Claud%C3%A3o/%D0%93%D0%B8%D0%B4%20Claud%C3%A3o%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%BE%D0%B2%20%28ru%29.pdf) · [Türkçe](../O%20Guia%20do%20Claud%C3%A3o/Claud%C3%A3o%E2%80%99nun%20Gen%C3%A7%20Programc%C4%B1lar%20%C4%B0%C3%A7in%20Rehberi%20%28tr%29.pdf) · [العربية الفصحى](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D9%83%D9%84%D8%A7%D9%88%D8%AF%D9%88%D9%86%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28ar%29.pdf) · [العربية الخليجية](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D9%83%D9%84%D8%A7%D9%88%D8%AF%D9%88%D9%86%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28afb%29.pdf) · [فارسی](../O%20Guia%20do%20Claud%C3%A3o/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%DA%A9%D9%84%D9%88%D8%AF%D8%A7%D8%A6%D9%88%D9%86%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86%20%D8%AC%D9%88%D8%A7%D9%86%20%28fa%29.pdf) · [繁體中文](../O%20Guia%20do%20Claud%C3%A3o/%E5%85%8B%E5%8B%9E%E7%95%B6%E7%B5%A6%E5%B9%B4%E8%BC%95%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E5%B8%AB%E7%9A%84%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf) · [日本語](../O%20Guia%20do%20Claud%C3%A3o/%E8%8B%A5%E3%81%8D%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%80%E3%82%A9%E3%83%B3%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%20%28ja%29.pdf) · [한국어](../O%20Guia%20do%20Claud%C3%A3o/%EC%A0%8A%EC%9D%80%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%8B%B9%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%28ko%29.pdf)
+
+## Learning languages
+
+### [French guides](../French%20language%20Guides%20by%20Athena/README.md)
+
+French from the first *bonjour* to C2, with its own edition for speakers of each language.
+
+[Português (Brasil)](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf) · [English](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf) · [Español](../French%20language%20Guides%20by%20Athena/Que-parientes-tan-falsos.pdf) · [Русский](../French%20language%20Guides%20by%20Athena/Francais-pour-russophones.pdf) · [日本語](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
+
+### [Portuguese guides for foreigners](../Portuguese%20language%20Guides%20by%20Athena/README.md)
+
+Portuguese from the first *oi* to C2, with its own edition for speakers of each language.
+
+[English](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf) · [Español](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf) · [Français](../Portuguese%20language%20Guides%20by%20Athena/Mas-oui-mais-non.pdf) · [Русский](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf) · [العربية الفصحى](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf) · [日本語](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
+
+### [Spanish guides for foreigners](../Spanish%20language%20Guides%20by%20Athena/README.md)
+
+Spanish from zero to C2, with its own edition for speakers of each language.
+
+[Português (Brasil)](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf) · [English](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf) · [Français](../Spanish%20language%20Guides%20by%20Athena/Constipado-pas-constipe.pdf) · [Русский](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf) · [日本語](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
+
+### [Russian guides for foreigners](../Russian%20language%20Guides%20by%20Athena/README.md)
+
+Russian from zero to C2, with its own edition for speakers of each language.
+
+[Português (Brasil)](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf) · [English](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf) · [Español](../Russian%20language%20Guides%20by%20Athena/Ni-ser-ni-estar.pdf) · [Français](../Russian%20language%20Guides%20by%20Athena/Six-cas-de-conscience.pdf) · [Deutsch](../Russian%20language%20Guides%20by%20Athena/Vier-Faelle-waren-nur-zum-Aufwaermen.pdf) · [Türkçe](../Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf) · [العربية الفصحى](../Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf) · [فارسی](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf) · [繁體中文](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf) · [日本語](../Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
 
 ## License
 
