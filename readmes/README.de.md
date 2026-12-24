@@ -269,14 +269,15 @@ Ein SQL-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionell
 
 </details>
 
-### [Arduino](../Arduino/README.md)
+### [Es lebt! Und hast du GND angeschlossen? - Arduino-Leitfaden für 2 Jahre](../Arduino/README.md)
 
 Ein Arduino-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionellen Niveau.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (3)</summary>
+<summary>📖 Ausgaben nach Sprache (4)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Es lebt! Und hast du GND angeschlossen? - Arduino-Leitfaden für 2 Jahre](../Arduino/Es%20lebt%21%20Und%20hast%20du%20GND%20angeschlossen%20-%20Arduino-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Het leeft! En heb je de GND aangesloten? - Gids voor Arduino in 2 jaar](../Arduino/Het%20leeft%21%20En%20heb%20je%20de%20GND%20aangesloten%20-%20Gids%20voor%20Arduino%20in%202%20jaar%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: È vivo! E il GND, l’hai collegato? - Guida ad Arduino in 2 anni](../Arduino/%C3%88%20vivo%21%20E%20il%20GND%2C%20l%27hai%20collegato%20-%20Guida%20ad%20Arduino%20in%202%20anni%20%28it%29.pdf)
 
