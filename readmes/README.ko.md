@@ -272,9 +272,10 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 완전한 0에서 전문가 수준까지, 2년 Arduino 가이드.
 
 <details>
-<summary>📖 언어별 판 (1)</summary>
+<summary>📖 언어별 판 (2)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](../Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Het leeft! En heb je de GND aangesloten? - Gids voor Arduino in 2 jaar](../Arduino/Het%20leeft%21%20En%20heb%20je%20de%20GND%20aangesloten%20-%20Gids%20voor%20Arduino%20in%202%20jaar%20%28nl%29.pdf)
 
 </details>
 
