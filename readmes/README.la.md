@@ -33,6 +33,7 @@
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">](README.zh-Hans.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">](README.yue.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
@@ -106,6 +107,7 @@ Indicem libri aperi et linguam preme, ut librum hic ipse in GitHub legas. In pli
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">](README.zh-Hans.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">](README.yue.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
@@ -358,7 +360,7 @@ A logica programmandi ad LLM et agentia intra XXIV menses.
 Lingua Francogallica a primo *bonjour* ad gradum C2, cum editione propria pro cuiusque linguae loquentibus.
 
 <details>
-<summary>📖 Editiones secundum linguas (18)</summary>
+<summary>📖 Editiones secundum linguas (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
@@ -376,6 +378,7 @@ Lingua Francogallica a primo *bonjour* ad gradum C2, cum editione propria pro cu
 - [⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: بونجورين وميرسي كتير⁩](../French%20language%20Guides%20by%20Athena/%D8%A8%D9%88%D9%86%D8%AC%D9%88%D8%B1%D9%8A%D9%86%20%D9%88%D9%85%D9%8A%D8%B1%D8%B3%D9%8A%20%D9%83%D8%AA%D9%8A%D8%B1%20%28apc%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: مو كل حرف مكتوب ينقال⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D9%88%20%D9%83%D9%84%20%D8%AD%D8%B1%D9%81%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%20%D9%8A%D9%86%D9%82%D8%A7%D9%84%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: مرسی را که بلد بودیم⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D8%B1%D8%B3%DB%8C%20%D8%B1%D8%A7%20%DA%A9%D9%87%20%D8%A8%D9%84%D8%AF%20%D8%A8%D9%88%D8%AF%DB%8C%D9%85%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 字都写了，就是不念](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%86%99%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%BF%B5%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 字都寫了，就是不唸](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%94%B8%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「は」はどこへ？ 動詞が先に来ちゃった！](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
 
@@ -429,7 +432,7 @@ Lingua Hispanica a nihilo ad gradum C2, cum editione propria pro cuiusque lingua
 Lingua Russica a nihilo ad gradum C2, cum editione propria pro cuiusque linguae loquentibus.
 
 <details>
-<summary>📖 Editiones secundum linguas (15)</summary>
+<summary>📖 Editiones secundum linguas (16)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -444,6 +447,7 @@ Lingua Russica a nihilo ad gradum C2, cum editione propria pro cuiusque linguae 
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Altı Hal, Bir Əhval](../Russian%20language%20Guides%20by%20Athena/Alt%C4%B1%20Hal%2C%20Bir%20%C6%8Fhval%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: ثلاث حالات لا تكفي⁩](../Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 四声换六格](../Russian%20language%20Guides%20by%20Athena/%E5%9B%9B%E5%A3%B0%E6%8D%A2%E5%85%AD%E6%A0%BC%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 四聲換六格](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: てにをは、ロシアへ行く](../Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
 
@@ -454,7 +458,7 @@ Lingua Russica a nihilo ad gradum C2, cum editione propria pro cuiusque linguae 
 Lingua Graeca a nihilo ad gradum C2, cum editione propria pro cuiusque linguae loquentibus.
 
 <details>
-<summary>📖 Editiones secundum linguas (20)</summary>
+<summary>📖 Editiones secundum linguas (21)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
@@ -474,6 +478,7 @@ Lingua Graeca a nihilo ad gradum C2, cum editione propria pro cuiusque linguae l
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: “Nə” deyirlər, “hə” çıxır](../Greek%20language%20Guides%20by%20Athena/N%C9%99%20deyirl%C9%99r%2C%20h%C9%99%20%C3%A7%C4%B1x%C4%B1r%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بين «ألف» و«ألفا» فنجان قهوة⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D9%8A%D9%86%20%D8%A3%D9%84%D9%81%20%D9%88%D8%A3%D9%84%D9%81%D8%A7%20%D9%81%D9%86%D8%AC%D8%A7%D9%86%20%D9%82%D9%87%D9%88%D8%A9%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بعد از ماراتن، بفرمایید قهوه⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 这不是天书，是希腊文](../Greek%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E4%B9%A6%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%85%8A%E6%96%87%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 這不是天書，是希臘文](../Greek%20language%20Guides%20by%20Athena/%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ギリギリセーフ、ギリシャ語](../Greek%20language%20Guides%20by%20Athena/%E3%82%AE%E3%83%AA%E3%82%AE%E3%83%AA%E3%82%BB%E3%83%BC%E3%83%95%E3%80%81%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3%E8%AA%9E%20%28ja%29.pdf)
 
@@ -484,7 +489,7 @@ Lingua Graeca a nihilo ad gradum C2, cum editione propria pro cuiusque linguae l
 Lingua Latina classica a nihilo ad Vergilium, cum editione propria pro cuiusque linguae loquentibus.
 
 <details>
-<summary>📖 Editiones secundum linguas (23)</summary>
+<summary>📖 Editiones secundum linguas (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](../Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](../Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
@@ -506,6 +511,7 @@ Lingua Latina classica a nihilo ad Vergilium, cum editione propria pro cuiusque 
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: همهٔ راه‌ها به روم ختم می‌شود، بعد از صرف فعل⁩](../Latin%20language%20Guides%20by%20Athena/%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20%D8%B1%D9%88%D9%85%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%D8%8C%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D8%B5%D8%B1%D9%81%20%D9%81%D8%B9%D9%84%20%28fa%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: रोम-रोम में रोम](../Latin%20language%20Guides%20by%20Athena/%E0%A4%B0%E0%A5%8B%E0%A4%AE-%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: রোমের নামে রোমাঞ্চ](../Latin%20language%20Guides%20by%20Athena/%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%20%28bn%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 条条大路通罗马，这条要变格](../Latin%20language%20Guides%20by%20Athena/%E6%9D%A1%E6%9D%A1%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BD%97%E9%A9%AC%EF%BC%8C%E8%BF%99%E6%9D%A1%E8%A6%81%E5%8F%98%E6%A0%BC%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 條條大路通羅馬，這條要變格](../Latin%20language%20Guides%20by%20Athena/%E6%A2%9D%E6%A2%9D%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BE%85%E9%A6%AC%EF%BC%8C%E9%80%99%E6%A2%9D%E8%A6%81%E8%AE%8A%E6%A0%BC%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ローマは一日にして活用せず](../Latin%20language%20Guides%20by%20Athena/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AF%E4%B8%80%E6%97%A5%E3%81%AB%E3%81%97%E3%81%A6%E6%B4%BB%E7%94%A8%E3%81%9B%E3%81%9A%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 모든 길은 로마로 통한다, 조사 없이도](../Latin%20language%20Guides%20by%20Athena/%EB%AA%A8%EB%93%A0%20%EA%B8%B8%EC%9D%80%20%EB%A1%9C%EB%A7%88%EB%A1%9C%20%ED%86%B5%ED%95%9C%EB%8B%A4%2C%20%EC%A1%B0%EC%82%AC%20%EC%97%86%EC%9D%B4%EB%8F%84%20%28ko%29.pdf)
@@ -517,7 +523,7 @@ Lingua Latina classica a nihilo ad Vergilium, cum editione propria pro cuiusque 
 Lingua Africana (Afrikaans) a primo *goeiemôre* ad ultimum *ja-nee*, cum editione propria pro cuiusque linguae loquentibus.
 
 <details>
-<summary>📖 Editiones secundum linguas (23)</summary>
+<summary>📖 Editiones secundum linguas (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Sei Não, Mas Vou Aprender](../Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I Don’t Know Nothing (Yet)](../Afrikaans%20language%20Guides%20by%20Athena/I%20Don%27t%20Know%20Nothing%20%28Yet%29%20%28en%29.pdf)
@@ -539,6 +545,7 @@ Lingua Africana (Afrikaans) a primo *goeiemôre* ad ultimum *ja-nee*, cum editio
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: تا دو نشه، nie نشه⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D8%AA%D8%A7%20%D8%AF%D9%88%20%D9%86%D8%B4%D9%87%D8%8C%20nie%20%D9%86%D8%B4%D9%87%20%28fa%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: एक nie से भले दो](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A4%8F%E0%A4%95%20nie%20%E0%A4%B8%E0%A5%87%20%E0%A4%AD%E0%A4%B2%E0%A5%87%20%E0%A4%A6%E0%A5%8B%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: একটা না-তে হয় না](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A7%87%20%E0%A6%B9%E0%A6%AF%E0%A6%BC%20%E0%A6%A8%E0%A6%BE%20%28bn%29.pdf)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 一不做，二不休](../Afrikaans%20language%20Guides%20by%20Athena/%E4%B8%80%E4%B8%8D%E5%81%9A%EF%BC%8C%E4%BA%8C%E4%B8%8D%E4%BC%91%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 一不做，二不休](../Afrikaans%20language%20Guides%20by%20Athena/%E4%B8%80%E4%B8%8D%E5%81%9A%EF%BC%8C%E4%BA%8C%E4%B8%8D%E4%BC%91%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ないないづくしのアフリカーンス語](../Afrikaans%20language%20Guides%20by%20Athena/%E3%81%AA%E3%81%84%E3%81%AA%E3%81%84%E3%81%A5%E3%81%8F%E3%81%97%E3%81%AE%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%BC%E3%83%B3%E3%82%B9%E8%AA%9E%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 가는 nie가 고와야 오는 nie가 곱다](../Afrikaans%20language%20Guides%20by%20Athena/%EA%B0%80%EB%8A%94%20nie%EA%B0%80%20%EA%B3%A0%EC%99%80%EC%95%BC%20%EC%98%A4%EB%8A%94%20nie%EA%B0%80%20%EA%B3%B1%EB%8B%A4%20%28ko%29.pdf)

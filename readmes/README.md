@@ -31,6 +31,7 @@
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
+- [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">](README.zh-Hans.md)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">](README.zh-Hant.md)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">](README.yue.md)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">](README.ja.md)
