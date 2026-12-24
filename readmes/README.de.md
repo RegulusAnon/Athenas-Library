@@ -118,7 +118,7 @@ Und es wird durch Gebrauch besser. Wenn du einen Fehler findest oder eine Übers
 Ein vollständiger Java-Leitfaden für zwei Jahre, vom ersten „Hallo, Welt!“ bis ins Berufsleben.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (19)</summary>
+<summary>📖 Ausgaben nach Sprache (22)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
@@ -131,8 +131,11 @@ Ein vollständiger Java-Leitfaden für zwei Jahre, vom ersten „Hallo, Welt!“
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Cape paenulam et try-catch](../Java/Cape%20paenulam%20et%20try-catch%20%28la%29.pdf)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Nemm dei Jack mit un dei try-catch](../Java/Nemm%20dei%20Jack%20mit%20un%20dei%20try-catch%20%28pfl%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Πάρε το παλτό σου και το try-catch](../Java/%CE%A0%CE%AC%CF%81%CE%B5%20%CF%84%CE%BF%20%CF%80%CE%B1%CE%BB%CF%84%CF%8C%20%CF%83%CE%BF%CF%85%20%CE%BA%CE%B1%CE%B9%20%CF%84%CE%BF%20try-catch%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Վերարկուդ վերցրու, try-catch-ն էլ](../Java/%D5%8E%D5%A5%D6%80%D5%A1%D6%80%D5%AF%D5%B8%D6%82%D5%A4%20%D5%BE%D5%A5%D6%80%D6%81%D6%80%D5%B8%D6%82%2C%20try-catch-%D5%B6%20%D5%A7%D5%AC%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ქურთუკი წაიღე, try-catch-იც](../Java/%E1%83%A5%E1%83%A3%E1%83%A0%E1%83%97%E1%83%A3%E1%83%99%E1%83%98%20%E1%83%AC%E1%83%90%E1%83%98%E1%83%A6%E1%83%94%2C%20try-catch-%E1%83%98%E1%83%AA%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Возьми пальто и try-catch](../Java/%D0%92%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE%20%D0%B8%20try-catch%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Montunu al, bir de try-catch](../Java/Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Gödəkçəni götür, try-catch-i də](../Java/G%C3%B6d%C9%99k%C3%A7%C9%99ni%20g%C3%B6t%C3%BCr%2C%20try-catch-i%20d%C9%99%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خذ معطفك، ولا تنسَ try-catch⁩](../Java/%D8%AE%D8%B0%20%D9%85%D8%B9%D8%B7%D9%81%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%8E%20try-catch%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خذ جاكيتك، ولا تنسى try-catch⁩](../Java/%D8%AE%D8%B0%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%89%20try-catch%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پالتویت را بردار، همراه با try-catch⁩](../Java/%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf)
@@ -160,7 +163,7 @@ Ein HTML-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionel
 Ein JavaScript-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionellen Niveau.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (19)</summary>
+<summary>📖 Ausgaben nach Sprache (22)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
@@ -173,8 +176,11 @@ Ein JavaScript-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum profes
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: undefined non est responsum](../JavaScript/undefined%20non%20est%20responsum%20%28la%29.pdf)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: undefined is kä Antwort](../JavaScript/undefined%20is%20k%C3%A4%20Antwort%20%28pfl%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: undefined δεν είναι απάντηση](../JavaScript/undefined%20%CE%B4%CE%B5%CE%BD%20%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%20%CE%B1%CF%80%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: undefined-ը պատասխան չէ, ախպերս](../JavaScript/undefined-%D5%A8%20%D5%BA%D5%A1%D5%BF%D5%A1%D5%BD%D5%AD%D5%A1%D5%B6%20%D5%B9%D5%A7%2C%20%D5%A1%D5%AD%D5%BA%D5%A5%D6%80%D5%BD%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: undefined პასუხი არაა, გენაცვალე](../JavaScript/undefined%20%E1%83%9E%E1%83%90%E1%83%A1%E1%83%A3%E1%83%AE%E1%83%98%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%90%2C%20%E1%83%92%E1%83%94%E1%83%9C%E1%83%90%E1%83%AA%E1%83%95%E1%83%90%E1%83%9A%E1%83%94%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: undefined не ответ](../JavaScript/undefined%20%D0%BD%D0%B5%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: undefined Bir Yanıt Değildir](../JavaScript/undefined%20Bir%20Yan%C4%B1t%20De%C4%9Fildir%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: undefined cavab deyil, ay bala](../JavaScript/undefined%20cavab%20deyil%2C%20ay%20bala%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: undefined ليس جوابًا⁩](../JavaScript/undefined%20%D9%84%D9%8A%D8%B3%20%D8%AC%D9%88%D8%A7%D8%A8%D9%8B%D8%A7%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: undefined مو جواب⁩](../JavaScript/undefined%20%D9%85%D9%88%20%D8%AC%D9%88%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: undefined جواب نیست⁩](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
@@ -189,7 +195,7 @@ Ein JavaScript-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum profes
 Ein C-Leitfaden für 24 Monate.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (19)</summary>
+<summary>📖 Ausgaben nach Sprache (22)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
@@ -202,8 +208,11 @@ Ein C-Leitfaden für 24 Monate.
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Error segmentationis non est vitium morum](../C/Error%20segmentationis%20non%20est%20vitium%20morum%20%28la%29.pdf)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: En Speicherzugriffsfehler is kään Charakterfehler](../C/En%20Speicherzugriffsfehler%20is%20k%C3%A4%C3%A4n%20Charakterfehler%20%28pfl%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Το σφάλμα κατάτμησης δεν είναι ελάττωμα του χαρακτήρα](../C/%CE%A4%CE%BF%20%CF%83%CF%86%CE%AC%CE%BB%CE%BC%CE%B1%20%CE%BA%CE%B1%CF%84%CE%AC%CF%84%CE%BC%CE%B7%CF%83%CE%B7%CF%82%20%CE%B4%CE%B5%CE%BD%20%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%20%CE%B5%CE%BB%CE%AC%CF%84%CF%84%CF%89%CE%BC%CE%B1%20%CF%84%CE%BF%CF%85%20%CF%87%CE%B1%CF%81%CE%B1%CE%BA%CF%84%CE%AE%CF%81%CE%B1%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Սեգմենտավորման սխալը խասյաթ չէ](../C/%D5%8D%D5%A5%D5%A3%D5%B4%D5%A5%D5%B6%D5%BF%D5%A1%D5%BE%D5%B8%D6%80%D5%B4%D5%A1%D5%B6%20%D5%BD%D5%AD%D5%A1%D5%AC%D5%A8%20%D5%AD%D5%A1%D5%BD%D5%B5%D5%A1%D5%A9%20%D5%B9%D5%A7%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: სეგმენტაციის შეცდომა ხასიათის ბრალი არ არის](../C/%E1%83%A1%E1%83%94%E1%83%92%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%90%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1%20%E1%83%A8%E1%83%94%E1%83%AA%E1%83%93%E1%83%9D%E1%83%9B%E1%83%90%20%E1%83%AE%E1%83%90%E1%83%A1%E1%83%98%E1%83%90%E1%83%97%E1%83%98%E1%83%A1%20%E1%83%91%E1%83%A0%E1%83%90%E1%83%9A%E1%83%98%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Ошибка сегментации — это не изъян характера](../C/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%E2%80%94%20%D1%8D%D1%82%D0%BE%20%D0%BD%D0%B5%20%D0%B8%D0%B7%D1%8A%D1%8F%D0%BD%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B0%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Segmentasyon hatası karakter kusuru değildir](../C/Segmentasyon%20hatas%C4%B1%20karakter%20kusuru%20de%C4%9Fildir%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Seqmentasiya xətası xasiyyət xətası deyil](../C/Seqmentasiya%20x%C9%99tas%C4%B1%20xasiyy%C9%99t%20x%C9%99tas%C4%B1%20deyil%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خطأ التجزئة ليس عيبًا في الشخصية⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%84%D9%8A%D8%B3%20%D8%B9%D9%8A%D8%A8%D9%8B%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خطأ التجزئة مو عيب في شخصيتك⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%85%D9%88%20%D8%B9%D9%8A%D8%A8%20%D9%81%D9%8A%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%83%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: خطای قطعه‌بندی نقص شخصیت نیست⁩](../C/%D8%AE%D8%B7%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%86%D9%82%D8%B5%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
@@ -218,7 +227,7 @@ Ein C-Leitfaden für 24 Monate.
 Der vollständige C++-Leitfaden für 24 Monate, vom ersten Semikolon bis zum professionellen Niveau.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (19)</summary>
+<summary>📖 Ausgaben nach Sprache (22)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
@@ -231,8 +240,11 @@ Der vollständige C++-Leitfaden für 24 Monate, vom ersten Semikolon bis zum pro
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Sine memoriae iactura, sine lacrimis](../C%2B%2B/Sine%20memoriae%20iactura%2C%20sine%20lacrimis%20%28la%29.pdf)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Kä Leck im Speicher, kä Träne](../C%2B%2B/K%C3%A4%20Leck%20im%20Speicher%2C%20k%C3%A4%20Tr%C3%A4ne%20%28pfl%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ούτε διαρροές μνήμης, ούτε δάκρυα](../C%2B%2B/%CE%9F%CF%8D%CF%84%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%81%CF%81%CE%BF%CE%AD%CF%82%20%CE%BC%CE%BD%CE%AE%CE%BC%CE%B7%CF%82%2C%20%CE%BF%CF%8D%CF%84%CE%B5%20%CE%B4%CE%AC%CE%BA%CF%81%CF%85%CE%B1%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ո՛չ հիշողության կաթիլ, ո՛չ արցունքի](../C%2B%2B/%D5%88%D5%9B%D5%B9%20%D5%B0%D5%AB%D5%B7%D5%B8%D5%B2%D5%B8%D6%82%D5%A9%D5%B5%D5%A1%D5%B6%20%D5%AF%D5%A1%D5%A9%D5%AB%D5%AC%2C%20%D5%B8%D5%9B%D5%B9%20%D5%A1%D6%80%D6%81%D5%B8%D6%82%D5%B6%D6%84%D5%AB%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: არც მეხსიერება იღვრება, არც ცრემლი](../C%2B%2B/%E1%83%90%E1%83%A0%E1%83%AA%20%E1%83%9B%E1%83%94%E1%83%AE%E1%83%A1%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%20%E1%83%98%E1%83%A6%E1%83%95%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%2C%20%E1%83%90%E1%83%A0%E1%83%AA%20%E1%83%AA%E1%83%A0%E1%83%94%E1%83%9B%E1%83%9A%E1%83%98%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Ни утечек памяти, ни слёз](../C%2B%2B/%D0%9D%D0%B8%20%D1%83%D1%82%D0%B5%D1%87%D0%B5%D0%BA%20%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8%2C%20%D0%BD%D0%B8%20%D1%81%D0%BB%D1%91%D0%B7%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ne Bellek Sızıntısı Ne Gözyaşı](../C%2B%2B/Ne%20Bellek%20S%C4%B1z%C4%B1nt%C4%B1s%C4%B1%20Ne%20G%C3%B6zya%C5%9F%C4%B1%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Nə yaddaş sızsın, nə göz yaşı](../C%2B%2B/N%C9%99%20yadda%C5%9F%20s%C4%B1zs%C4%B1n%2C%20n%C9%99%20g%C3%B6z%20ya%C5%9F%C4%B1%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بلا تسرّب للذاكرة ولا للدموع⁩](../C%2B%2B/%D8%A8%D9%84%D8%A7%20%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%84%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D9%88%D9%84%D8%A7%20%D9%84%D9%84%D8%AF%D9%85%D9%88%D8%B9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: لا ذاكرة تتسرّب ولا دموع تنزل⁩](../C%2B%2B/%D9%84%D8%A7%20%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%88%D9%84%D8%A7%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%AA%D9%86%D8%B2%D9%84%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: نه نشت حافظه، نه ریزش اشک⁩](../C%2B%2B/%D9%86%D9%87%20%D9%86%D8%B4%D8%AA%20%D8%AD%D8%A7%D9%81%D8%B8%D9%87%D8%8C%20%D9%86%D9%87%20%D8%B1%DB%8C%D8%B2%D8%B4%20%D8%A7%D8%B4%DA%A9%20%28fa%29.pdf)
@@ -270,7 +282,7 @@ Ein Arduino-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professio
 Der riesige, lustige und direkte Leitfaden für alle, die noch nie im Leben Code gesehen haben.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (19)</summary>
+<summary>📖 Ausgaben nach Sprache (22)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
@@ -283,8 +295,11 @@ Der riesige, lustige und direkte Leitfaden für alle, die noch nie im Leben Code
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Python a nihilo absoluto](../Python%20do%20Zero%20Absoluto/Python%20a%20nihilo%20absoluto%20%28la%29.pdf)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Python vum absolute Nullpunkt](../Python%20do%20Zero%20Absoluto/Python%20vum%20absolute%20Nullpunkt%20%28pfl%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Python από το απόλυτο μηδέν](../Python%20do%20Zero%20Absoluto/Python%20%CE%B1%CF%80%CF%8C%20%CF%84%CE%BF%20%CE%B1%CF%80%CF%8C%CE%BB%CF%85%CF%84%CE%BF%20%CE%BC%CE%B7%CE%B4%CE%AD%CE%BD%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Python՝ բացարձակ զրոյից](../Python%20do%20Zero%20Absoluto/Python%D5%9D%20%D5%A2%D5%A1%D6%81%D5%A1%D6%80%D5%B1%D5%A1%D5%AF%20%D5%A6%D6%80%D5%B8%D5%B5%D5%AB%D6%81%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Python აბსოლუტური ნულიდან](../Python%20do%20Zero%20Absoluto/Python%20%E1%83%90%E1%83%91%E1%83%A1%E1%83%9D%E1%83%9A%E1%83%A3%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98%E1%83%93%E1%83%90%E1%83%9C%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Python с абсолютного нуля - Огромный гид](../Python%20do%20Zero%20Absoluto/Python%20%D1%81%20%D0%B0%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D1%83%D0%BB%D1%8F%20-%20%D0%9E%D0%B3%D1%80%D0%BE%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%B8%D0%B4%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Mutlak Sıfırdan Python](../Python%20do%20Zero%20Absoluto/Mutlak%20S%C4%B1f%C4%B1rdan%20Python%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Lap sıfırdan Python](../Python%20do%20Zero%20Absoluto/Lap%20s%C4%B1f%C4%B1rdan%20Python%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بايثون من الصفر المطلق - الدليل العملاق⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%82%20-%20%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: بايثون من الصفر الصجي⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AC%D9%8A%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پایتون از صفرِ مطلق⁩](../Python%20do%20Zero%20Absoluto/%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86%20%D8%A7%D8%B2%20%D8%B5%D9%81%D8%B1%D9%90%20%D9%85%D8%B7%D9%84%D9%82%20%28fa%29.pdf)
@@ -299,7 +314,7 @@ Der riesige, lustige und direkte Leitfaden für alle, die noch nie im Leben Code
 Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (19)</summary>
+<summary>📖 Ausgaben nach Sprache (22)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
@@ -312,8 +327,11 @@ Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 - [Latina <img src="bandeiras/va.svg" width="20" alt="">: Magistri Claudii Dux iuvenum programmatorum](../O%20Guia%20do%20Claud%C3%A3o/Magistri%20Claudii%20Dux%20iuvenum%20programmatorum%20%28la%29.pdf)
 - [Pälzisch (Rhine Franconian) <img src="bandeiras/de.svg" width="20" alt="">: Em Herr Claude sei Leitfade fer junge Programmierer](../O%20Guia%20do%20Claud%C3%A3o/Em%20Herr%20Claude%20sei%20Leitfade%20fer%20junge%20Programmierer%20%28pfl%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ο οδηγός του κυρίου Κλοντ για νέους προγραμματιστές](../O%20Guia%20do%20Claud%C3%A3o/%CE%9F%20%CE%BF%CE%B4%CE%B7%CE%B3%CF%8C%CF%82%20%CF%84%CE%BF%CF%85%20%CE%BA%CF%85%CF%81%CE%AF%CE%BF%CF%85%20%CE%9A%CE%BB%CE%BF%CE%BD%CF%84%20%CE%B3%CE%B9%CE%B1%20%CE%BD%CE%AD%CE%BF%CF%85%CF%82%20%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CF%84%CE%AD%CF%82%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ընկեր Կլոդի ուղեցույցը](../O%20Guia%20do%20Claud%C3%A3o/%D4%B8%D5%B6%D5%AF%D5%A5%D6%80%20%D4%BF%D5%AC%D5%B8%D5%A4%D5%AB%20%D5%B8%D6%82%D5%B2%D5%A5%D6%81%D5%B8%D6%82%D5%B5%D6%81%D5%A8%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: კლოდ მასწავლებლის გზამკვლევი](../O%20Guia%20do%20Claud%C3%A3o/%E1%83%99%E1%83%9A%E1%83%9D%E1%83%93%20%E1%83%9B%E1%83%90%E1%83%A1%E1%83%AC%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%92%E1%83%96%E1%83%90%E1%83%9B%E1%83%99%E1%83%95%E1%83%9A%E1%83%94%E1%83%95%E1%83%98%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Гид господина Клода для юных программистов](../O%20Guia%20do%20Claud%C3%A3o/%D0%93%D0%B8%D0%B4%20%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%20%D0%9A%D0%BB%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%BE%D0%B2%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Claude Bey’in Genç Programcılar İçin Rehberi](../O%20Guia%20do%20Claud%C3%A3o/Claude%20Bey%E2%80%99in%20Gen%C3%A7%20Programc%C4%B1lar%20%C4%B0%C3%A7in%20Rehberi%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Klod müəllimin bələdçisi](../O%20Guia%20do%20Claud%C3%A3o/Klod%20m%C3%BC%C9%99llimin%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: راهنمای شاه کلود برای برنامه‌نویسان جوان⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B4%D8%A7%D9%87%20%DA%A9%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86%20%D8%AC%D9%88%D8%A7%D9%86%20%28fa%29.pdf)
@@ -358,7 +376,7 @@ Französisch vom ersten *bonjour* bis C2, mit einer eigenen Ausgabe für die Spr
 Portugiesisch vom ersten *oi* bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (9)</summary>
+<summary>📖 Ausgaben nach Sprache (12)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -366,7 +384,10 @@ Portugiesisch vom ersten *oi* bis C2, mit einer eigenen Ausgabe für die Spreche
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Die Nase voll Portugiesisch](../Portuguese%20language%20Guides%20by%20Athena/Die%20Nase%20voll%20Portugiesisch%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Een neus voor Portugees](../Portuguese%20language%20Guides%20by%20Athena/Een%20neus%20voor%20Portugees%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Il burro non si spalma](../Portuguese%20language%20Guides%20by%20Athena/Il%20burro%20non%20si%20spalma%20%28it%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Saudade, այսինքն՝ կարոտ](../Portuguese%20language%20Guides%20by%20Athena/Saudade%2C%20%D5%A1%D5%B5%D5%BD%D5%AB%D5%B6%D6%84%D5%B6%D5%9D%20%D5%AF%D5%A1%D6%80%D5%B8%D5%BF%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Quê? — კი!](../Portuguese%20language%20Guides%20by%20Athena/Qu%C3%AA%2C%20%E1%83%99%E1%83%98%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Quem kimdir?](../Portuguese%20language%20Guides%20by%20Athena/Quem%20kimdir%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
 
@@ -395,7 +416,7 @@ Spanisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Spra
 Russisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (12)</summary>
+<summary>📖 Ausgaben nach Sprache (15)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -404,7 +425,10 @@ Russisch von null bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Spra
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Vier Fälle waren nur zum Aufwärmen](../Russian%20language%20Guides%20by%20Athena/Vier-Faelle-waren-nur-zum-Aufwaermen.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Met naamvallen en opstaan](../Russian%20language%20Guides%20by%20Athena/Met%20naamvallen%20en%20opstaan%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Guarda caso, sono sei](../Russian%20language%20Guides%20by%20Athena/Guarda%20caso%2C%20sono%20sei%20%28it%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Պտտվի՛ր, հոլ, վեց հոլով](../Russian%20language%20Guides%20by%20Athena/%D5%8A%D5%BF%D5%BF%D5%BE%D5%AB%D5%9B%D6%80%2C%20%D5%B0%D5%B8%D5%AC%2C%20%D5%BE%D5%A5%D6%81%20%D5%B0%D5%B8%D5%AC%D5%B8%D5%BE%20%28hy%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ექვსი ბრუნვა და ერთი თავბრუ](../Russian%20language%20Guides%20by%20Athena/%E1%83%94%E1%83%A5%E1%83%95%E1%83%A1%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%90%20%E1%83%93%E1%83%90%20%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%97%E1%83%90%E1%83%95%E1%83%91%E1%83%A0%E1%83%A3%20%28ka%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ünlü Uyumu Yok, Hâlimiz Çok](../Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Altı Hal, Bir Əhval](../Russian%20language%20Guides%20by%20Athena/Alt%C4%B1%20Hal%2C%20Bir%20%C6%8Fhval%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: ثلاث حالات لا تكفي⁩](../Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 四聲換六格](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf)
