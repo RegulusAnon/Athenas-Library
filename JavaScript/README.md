@@ -13,6 +13,8 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | English | [undefined Is Not an Answer](undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf) | 351 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf) |
 | Español | [undefined no es respuesta](undefined%20no%20es%20respuesta%20%28es%29.pdf) | 356 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20no%20es%20respuesta%20%28es%29.pdf) |
 | Français | [undefined n’est pas une réponse](undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf) | 360 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20n%E2%80%99est%20pas%20une%20r%C3%A9ponse%20%28fr%29.pdf) |
+| Italiano | [undefined non è una risposta](undefined%20non%20%C3%A8%20una%20risposta%20%28it%29.pdf) | 352 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20non%20%C3%A8%20una%20risposta%20%28it%29.pdf) |
+| Català | [undefined no és cap resposta](undefined%20no%20%C3%A9s%20cap%20resposta%20%28ca%29.pdf) | 350 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20no%20%C3%A9s%20cap%20resposta%20%28ca%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
