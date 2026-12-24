@@ -1,4 +1,4 @@
-<!-- Athena Ergane · Dedicado à Pantheon Corp -->
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Falha de Segmentação Não É Falha de Caráter
 
 Guia de C em 24 meses.
