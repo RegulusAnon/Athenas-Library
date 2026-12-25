@@ -243,7 +243,7 @@ A 24-month guide to C.
 The complete 24-month guide to C++, from your first semicolon to professional level.
 
 <details>
-<summary>📖 Editions by language (24)</summary>
+<summary>📖 Editions by language (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
@@ -261,6 +261,7 @@ The complete 24-month guide to C++, from your first semicolon to professional le
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Ни утечек памяти, ни слёз](../C%2B%2B/%D0%9D%D0%B8%20%D1%83%D1%82%D0%B5%D1%87%D0%B5%D0%BA%20%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8%2C%20%D0%BD%D0%B8%20%D1%81%D0%BB%D1%91%D0%B7%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ne Bellek Sızıntısı Ne Gözyaşı](../C%2B%2B/Ne%20Bellek%20S%C4%B1z%C4%B1nt%C4%B1s%C4%B1%20Ne%20G%C3%B6zya%C5%9F%C4%B1%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Nə yaddaş sızsın, nə göz yaşı](../C%2B%2B/N%C9%99%20yadda%C5%9F%20s%C4%B1zs%C4%B1n%2C%20n%C9%99%20g%C3%B6z%20ya%C5%9F%C4%B1%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Không rò bộ nhớ, chẳng rơi giọt lệ](../C%2B%2B/Kh%C3%B4ng%20r%C3%B2%20b%E1%BB%99%20nh%E1%BB%9B%2C%20ch%E1%BA%B3ng%20r%C6%A1i%20gi%E1%BB%8Dt%20l%E1%BB%87%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بلا تسرّب للذاكرة ولا للدموع⁩](../C%2B%2B/%D8%A8%D9%84%D8%A7%20%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%84%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D9%88%D9%84%D8%A7%20%D9%84%D9%84%D8%AF%D9%85%D9%88%D8%B9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: لا ذاكرة تتسرّب ولا دموع تنزل⁩](../C%2B%2B/%D9%84%D8%A7%20%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%88%D9%84%D8%A7%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%AA%D9%86%D8%B2%D9%84%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: نه نشت حافظه، نه ریزش اشک⁩](../C%2B%2B/%D9%86%D9%87%20%D9%86%D8%B4%D8%AA%20%D8%AD%D8%A7%D9%81%D8%B8%D9%87%D8%8C%20%D9%86%D9%87%20%D8%B1%DB%8C%D8%B2%D8%B4%20%D8%A7%D8%B4%DA%A9%20%28fa%29.pdf)
