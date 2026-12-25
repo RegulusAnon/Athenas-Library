@@ -315,7 +315,7 @@ Athena's Library съществува, за да направи знанието
 Огромният, забавен и директен учебник за хора, които никога през живота си не са виждали код.
 
 <details>
-<summary>📖 Издания по езици (24)</summary>
+<summary>📖 Издания по езици (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto](../Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide](../Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
@@ -333,6 +333,7 @@ Athena's Library съществува, за да направи знанието
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Python с абсолютного нуля - Огромный гид](../Python%20do%20Zero%20Absoluto/Python%20%D1%81%20%D0%B0%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D1%83%D0%BB%D1%8F%20-%20%D0%9E%D0%B3%D1%80%D0%BE%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%B8%D0%B4%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Mutlak Sıfırdan Python](../Python%20do%20Zero%20Absoluto/Mutlak%20S%C4%B1f%C4%B1rdan%20Python%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Lap sıfırdan Python](../Python%20do%20Zero%20Absoluto/Lap%20s%C4%B1f%C4%B1rdan%20Python%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Python từ con số không tròn trĩnh](../Python%20do%20Zero%20Absoluto/Python%20t%E1%BB%AB%20con%20s%E1%BB%91%20kh%C3%B4ng%20tr%C3%B2n%20tr%C4%A9nh%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بايثون من الصفر المطلق - الدليل العملاق⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%82%20-%20%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: بايثون من الصفر الصجي⁩](../Python%20do%20Zero%20Absoluto/%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AC%D9%8A%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پایتون از صفرِ مطلق⁩](../Python%20do%20Zero%20Absoluto/%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86%20%D8%A7%D8%B2%20%D8%B5%D9%81%D8%B1%D9%90%20%D9%85%D8%B7%D9%84%D9%82%20%28fa%29.pdf)
