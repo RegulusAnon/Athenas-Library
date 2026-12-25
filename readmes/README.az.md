@@ -55,7 +55,7 @@
 
 Athena's Library biliyi ənənəvi, əyləncəli və ətraflı baxışla mümkün qədər *open source* etmək üçün yaradılıb:
 
-- **Açıq:** hər kitabı Apache-2.0 lisenziyasının şərtlərinə uyğun olaraq pulsuz oxumaq, yükləmək, köçürmək, tərcümə etmək və uyğunlaşdırmaq olar.
+- **Açıq:** hər kitabı Apache-2.0 lisenziyasının şərtlərinə uyğun olaraq pulsuz oxumaq, yükləmək, köçürmək, tərcümə etmək və uyğunlaşdırmaq olar. İstisna: [arami dili dərslikləri](../Aramaic%20language%20Guides%20by%20Athena/README.md) SEDRA məlumat bazasından istifadə etdiyi üçün yalnız qeyri-kommersiya istifadəsi üçündür.
 - **Ənənəvi:** hər dərslik yaxşı kitabların həmişə öyrətdiyi kimi öyrədir: təməldən ustalığa, ardıcıllıqla, çalışmalarla və səbirlə.
 - **Əyləncəli:** səhvinə gülən yenidən cəhd edir. Yumor başlıqlarda, nümunələrdə və izahlardadır, amma məzmunun yerini tutmur.
 - **Ətraflı:** heç bir addım öz-özünə aydın sayılmır. Oxucu sıfırdan başlayır və izahın hamısını tapır.
@@ -939,6 +939,6 @@ Müasir ivrit: alef hərfindən qəzet başlığına, oradan da orijinalda Müq�
 
 ## Lisenziya
 
-[Apache-2.0](../LICENSE) lisenziyası ilə yayılır.
+[Apache-2.0](../LICENSE) lisenziyası ilə yayılır. İstisna: [arami dili dərslikləri](../Aramaic%20language%20Guides%20by%20Athena/README.md) SEDRA məlumat bazasından istifadə etdiyi üçün yalnız qeyri-kommersiya istifadəsi üçündür.
 
 Athena Ergane

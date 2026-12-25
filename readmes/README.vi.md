@@ -55,7 +55,7 @@
 
 Athena's Library ra đời để tri thức được *open source* nhiều nhất có thể, với phong cách truyền thống, hài hước và tỉ mỉ:
 
-- **Mở:** mọi cuốn sách đều có thể được đọc, tải về, sao chép, dịch và chỉnh sửa miễn phí, theo các điều khoản của giấy phép Apache-2.0.
+- **Mở:** mọi cuốn sách đều có thể được đọc, tải về, sao chép, dịch và chỉnh sửa miễn phí, theo các điều khoản của giấy phép Apache-2.0. Ngoại lệ: [cẩm nang tiếng Aram](../Aramaic%20language%20Guides%20by%20Athena/README.md) chỉ dùng cho mục đích phi lợi nhuận, vì có sử dụng cơ sở dữ liệu SEDRA.
 - **Truyền thống:** mỗi cẩm nang dạy theo cách những cuốn sách hay xưa nay vẫn dạy, từ nền tảng đến thành thạo, có trình tự, có bài tập và có kiên nhẫn.
 - **Hài hước:** ai cười được trước lỗi sai của mình thì sẽ thử lại. Tiếng cười nằm ở nhan đề, ví dụ và lời giải thích, nhưng không bao giờ thay chỗ cho nội dung.
 - **Tỉ mỉ:** không bước nào bị coi là hiển nhiên. Người đọc bắt đầu từ con số không và tìm thấy lời giải thích trọn vẹn.
@@ -939,6 +939,6 @@ Tiếng Hebrew hiện đại từ chữ alef đến tít báo, rồi từ đó t
 
 ## Giấy phép
 
-Phát hành theo giấy phép [Apache-2.0](../LICENSE).
+Phát hành theo giấy phép [Apache-2.0](../LICENSE). Ngoại lệ: [cẩm nang tiếng Aram](../Aramaic%20language%20Guides%20by%20Athena/README.md) chỉ dùng cho mục đích phi lợi nhuận, vì có sử dụng cơ sở dữ liệu SEDRA.
 
 Athena Ergane

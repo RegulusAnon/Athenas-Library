@@ -55,7 +55,7 @@
 
 Athena's Library, bilgiyi geleneksel, eğlenceli ve ayrıntılı bir bakışla olabildiğince *open source* kılmak için var:
 
-- **Açık:** Her kitap, Apache-2.0 lisansının koşullarına göre ücretsiz okunabilir, indirilebilir, kopyalanabilir, çevrilebilir ve uyarlanabilir.
+- **Açık:** Her kitap, Apache-2.0 lisansının koşullarına göre ücretsiz okunabilir, indirilebilir, kopyalanabilir, çevrilebilir ve uyarlanabilir. İstisna: [Aramice kılavuzları](../Aramaic%20language%20Guides%20by%20Athena/README.md), SEDRA veritabanını kullandıkları için yalnızca kâr amacı gütmeyen kullanım içindir.
 - **Geleneksel:** Her rehber, iyi kitapların hep öğrettiği gibi öğretir: temelden ustalığa, düzenle, alıştırmayla ve sabırla.
 - **Eğlenceli:** Hatasına gülen yeniden dener. Mizah başlıklarda, örneklerde ve açıklamalardadır, ama içeriğin yerini almaz.
 - **Ayrıntılı:** Hiçbir adım apaçık sayılmaz. Okur sıfırdan başlar ve açıklamanın tamamını bulur.
@@ -939,6 +939,6 @@ Alef harfinden gazete manşetine, oradan da özgün diliyle Kutsal Kitap’a mod
 
 ## Lisans
 
-[Apache-2.0](../LICENSE) lisansıyla dağıtılmaktadır.
+[Apache-2.0](../LICENSE) lisansıyla dağıtılmaktadır. İstisna: [Aramice kılavuzları](../Aramaic%20language%20Guides%20by%20Athena/README.md), SEDRA veritabanını kullandıkları için yalnızca kâr amacı gütmeyen kullanım içindir.
 
 Athena Ergane

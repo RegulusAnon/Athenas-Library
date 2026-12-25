@@ -55,7 +55,7 @@
 
 Athena's Library ekziston për ta bërë dijen sa më *open source* të jetë e mundur, me një qasje tradicionale, zbavitëse dhe të hollësishme:
 
-- **E hapur:** çdo libër mund të lexohet, të shkarkohet, të kopjohet, të përkthehet dhe të përshtatet falas, sipas kushteve të licencës Apache-2.0.
+- **E hapur:** çdo libër mund të lexohet, të shkarkohet, të kopjohet, të përkthehet dhe të përshtatet falas, sipas kushteve të licencës Apache-2.0. Përjashtim: [udhëzuesit e aramaishtes](../Aramaic%20language%20Guides%20by%20Athena/README.md) janë vetëm për përdorim jofitimprurës, sepse përdorin bazën e të dhënave SEDRA.
 - **Tradicionale:** çdo udhëzues mëson ashtu siç kanë mësuar gjithmonë librat e mirë: nga bazat deri te mjeshtëria, me rregull, ushtrime dhe durim.
 - **Zbavitëse:** kush qesh me gabimin e vet, provon përsëri. Humori gjendet te titujt, shembujt dhe shpjegimet, por nuk ia zë vendin përmbajtjes.
 - **E hollësishme:** asnjë hap nuk merret si i vetëkuptueshëm. Lexuesi fillon nga zeroja dhe e gjen shpjegimin të plotë.
@@ -939,6 +939,6 @@ Hebraishtja moderne nga shkronja alef deri te titulli i gazetës dhe, që andej,
 
 ## Licenca
 
-Shpërndahet sipas licencës [Apache-2.0](../LICENSE).
+Shpërndahet sipas licencës [Apache-2.0](../LICENSE). Përjashtim: [udhëzuesit e aramaishtes](../Aramaic%20language%20Guides%20by%20Athena/README.md) janë vetëm për përdorim jofitimprurës, sepse përdorin bazën e të dhënave SEDRA.
 
 Athena Ergane

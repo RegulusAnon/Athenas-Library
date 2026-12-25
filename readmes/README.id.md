@@ -55,7 +55,7 @@
 
 Athena's Library hadir untuk membuat pengetahuan se-*open source* mungkin, dengan pendekatan yang tradisional, lucu, dan terperinci:
 
-- **Terbuka:** setiap buku boleh dibaca, diunduh, disalin, diterjemahkan, dan disesuaikan secara gratis, menurut ketentuan lisensi Apache-2.0.
+- **Terbuka:** setiap buku boleh dibaca, diunduh, disalin, diterjemahkan, dan disesuaikan secara gratis, menurut ketentuan lisensi Apache-2.0. Pengecualian: [panduan bahasa Aram](../Aramaic%20language%20Guides%20by%20Athena/README.md) hanya untuk penggunaan nirlaba, karena memakai basis data SEDRA.
 - **Tradisional:** setiap panduan mengajar seperti buku-buku bagus sejak dulu, dari dasar sampai mahir, dengan urutan, latihan, dan kesabaran.
 - **Lucu:** orang yang menertawakan kesalahannya akan mencoba lagi. Humornya ada di judul, contoh, dan penjelasan, tanpa menggantikan isinya.
 - **Terperinci:** tidak ada langkah yang dianggap sudah jelas. Pembaca mulai dari nol dan menemukan penjelasan yang utuh.
@@ -939,6 +939,6 @@ Bahasa Ibrani modern dari huruf alef sampai tajuk surat kabar, lalu kembali ke A
 
 ## Lisensi
 
-Didistribusikan di bawah lisensi [Apache-2.0](../LICENSE).
+Didistribusikan di bawah lisensi [Apache-2.0](../LICENSE). Pengecualian: [panduan bahasa Aram](../Aramaic%20language%20Guides%20by%20Athena/README.md) hanya untuk penggunaan nirlaba, karena memakai basis data SEDRA.
 
 Athena Ergane

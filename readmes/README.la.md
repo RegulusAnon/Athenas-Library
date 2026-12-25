@@ -55,7 +55,7 @@
 
 Athena's Library eo consilio condita est, ut scientia quam maxime *open source* fiat, ratione tradita, faceta, accurata:
 
-- **Aperta:** omnes libros gratis legere, depromere, describere, vertere, accommodare licet, secundum condiciones licentiae Apache-2.0.
+- **Aperta:** omnes libros gratis legere, depromere, describere, vertere, accommodare licet, secundum condiciones licentiae Apache-2.0. Excipiuntur [libri linguae Aramaicae](../Aramaic%20language%20Guides%20by%20Athena/README.md), sine lucro tantum adhibendi, quia thesauro verborum SEDRA nituntur.
 - **Tradita:** quisque dux ita docet, ut boni libri semper docuerunt, a fundamentis ad peritiam, cum ordine, exercitationibus, patientia.
 - **Faceta:** qui errorem ridet, iterum conatur. Sales in titulis, exemplis, explicationibus insunt, neque rerum locum occupant.
 - **Accurata:** nullus gradus pro manifesto habetur. Lector a nihilo incipit et totam explicationem invenit.
@@ -939,6 +939,6 @@ Lingua Hebraica hodierna a littera aleph ad titulos actorum diurnorum, deinde ad
 
 ## Licentia
 
-Sub licentia [Apache-2.0](../LICENSE) divulgatum.
+Sub licentia [Apache-2.0](../LICENSE) divulgatum. Excipiuntur [libri linguae Aramaicae](../Aramaic%20language%20Guides%20by%20Athena/README.md), sine lucro tantum adhibendi, quia thesauro verborum SEDRA nituntur.
 
 Athena Ergane

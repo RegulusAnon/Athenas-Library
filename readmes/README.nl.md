@@ -55,7 +55,7 @@
 
 Athena's Library wil kennis zo *open source* mogelijk maken, met een traditionele, grappige en grondige aanpak:
 
-- **Open:** elk boek mag gratis worden gelezen, gedownload, gekopieerd, vertaald en bewerkt, volgens de voorwaarden van de Apache-2.0-licentie.
+- **Open:** elk boek mag gratis worden gelezen, gedownload, gekopieerd, vertaald en bewerkt, volgens de voorwaarden van de Apache-2.0-licentie. Uitzondering: de [gidsen Aramees](../Aramaic%20language%20Guides%20by%20Athena/README.md) zijn alleen voor gebruik zonder winstoogmerk, omdat ze de database SEDRA gebruiken.
 - **Traditioneel:** elke gids geeft les zoals goede boeken dat altijd hebben gedaan, van de basis tot het meesterschap, met orde, oefeningen en geduld.
 - **Grappig:** wie om een fout lacht, probeert het nog een keer. De humor zit in de titels, de voorbeelden en de uitleg, en neemt nooit de plaats van de inhoud in.
 - **Grondig:** geen enkele stap heet vanzelfsprekend. Je begint bij nul en vindt de hele uitleg.
@@ -939,6 +939,6 @@ Modern Hebreeuws van de letter alef tot de krantenkop, en van daar terug naar de
 
 ## Licentie
 
-Verspreid onder de [Apache-2.0](../LICENSE)-licentie.
+Verspreid onder de [Apache-2.0](../LICENSE)-licentie. Uitzondering: de [gidsen Aramees](../Aramaic%20language%20Guides%20by%20Athena/README.md) zijn alleen voor gebruik zonder winstoogmerk, omdat ze de database SEDRA gebruiken.
 
 Athena Ergane

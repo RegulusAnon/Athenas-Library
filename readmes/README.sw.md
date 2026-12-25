@@ -55,7 +55,7 @@
 
 Athena's Library ipo ili kufanya maarifa yawe *open source* kadiri inavyowezekana, kwa mtazamo wa kimapokeo, wa kuchekesha na wa kina:
 
-- **Wazi:** kila kitabu kinaweza kusomwa, kupakuliwa, kunakiliwa, kutafsiriwa na kurekebishwa bila malipo, kwa masharti ya leseni ya Apache-2.0.
+- **Wazi:** kila kitabu kinaweza kusomwa, kupakuliwa, kunakiliwa, kutafsiriwa na kurekebishwa bila malipo, kwa masharti ya leseni ya Apache-2.0. Isipokuwa: [miongozo ya Kiaramu](../Aramaic%20language%20Guides%20by%20Athena/README.md) ni kwa matumizi yasiyo ya faida pekee, kwa sababu inatumia hifadhidata ya SEDRA.
 - **Ya kimapokeo:** kila mwongozo hufundisha kama vitabu vizuri vilivyofundisha siku zote, kutoka msingi hadi umahiri, kwa mpangilio, mazoezi na subira.
 - **Ya kuchekesha:** anayecheka kosa lake hujaribu tena. Ucheshi umo kwenye majina ya vitabu, mifano na maelezo, bila kuchukua nafasi ya maudhui.
 - **Ya kina:** hakuna hatua inayochukuliwa kuwa dhahiri. Msomaji huanza kutoka sifuri na hupata maelezo kamili.
@@ -939,6 +939,6 @@ Kiebrania cha kisasa kutoka herufi alef hadi kichwa cha habari gazetini, kisha k
 
 ## Leseni
 
-Inasambazwa chini ya leseni ya [Apache-2.0](../LICENSE).
+Inasambazwa chini ya leseni ya [Apache-2.0](../LICENSE). Isipokuwa: [miongozo ya Kiaramu](../Aramaic%20language%20Guides%20by%20Athena/README.md) ni kwa matumizi yasiyo ya faida pekee, kwa sababu inatumia hifadhidata ya SEDRA.
 
 Athena Ergane

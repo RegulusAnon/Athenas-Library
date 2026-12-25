@@ -55,7 +55,7 @@
 
 Die Athena's Library gebt's, fer Wisse so *open source* wie meeglich zu mache, uf e traditionelli, luschdichi un ausfiehrlichi Art:
 
-- **Offe:** Jedes Buch derf mer nooch de Apache-2.0-Lizenz umsunscht lese, runnerlade, kopiere, iwwersetze un aabasse.
+- **Offe:** Jedes Buch derf mer nooch de Apache-2.0-Lizenz umsunscht lese, runnerlade, kopiere, iwwersetze un aabasse. Ausnahm: Die [Aramäisch-Leitfäde](../Aramaic%20language%20Guides%20by%20Athena/README.md) sin nur fer Zwecke ohne Gewinn, weil se die Datebank SEDRA benutze.
 - **Traditionell:** Jeder Leitfade lehrt so, wie gude Bicher's immer gemacht hän: vun de Grundlaache bis zur Meischderschaft, mit Ordnung, Iewunge un Geduld.
 - **Luschdich:** Wer iwwer en Fehler lacht, probiert's nochemol. De Humor steckt in de Titel, in de Beispiele un in de Erklärunge, awwer er verdrängt de Inhalt net.
 - **Ausfiehrlich:** Kä Schritt gilt als selbschtverständlich. Mer fangt bei Null aa un find die ganz Erklärung.
@@ -939,6 +939,6 @@ Modernes Hebräisch vum Buchstawe Alef bis zur Schlagzeil in de Zeidung, un vun 
 
 ## Lizenz
 
-Rausgewwe unner de Lizenz [Apache-2.0](../LICENSE).
+Rausgewwe unner de Lizenz [Apache-2.0](../LICENSE). Ausnahm: Die [Aramäisch-Leitfäde](../Aramaic%20language%20Guides%20by%20Athena/README.md) sin nur fer Zwecke ohne Gewinn, weil se die Datebank SEDRA benutze.
 
 Athena Ergane
