@@ -176,7 +176,7 @@ Guide HTML en deux ans, du zéro absolu au niveau professionnel.
 Guide de JavaScript en deux ans, du zéro absolu au niveau professionnel.
 
 <details>
-<summary>📖 Éditions par langue (24)</summary>
+<summary>📖 Éditions par langue (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
@@ -194,6 +194,7 @@ Guide de JavaScript en deux ans, du zéro absolu au niveau professionnel.
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: undefined не ответ](../JavaScript/undefined%20%D0%BD%D0%B5%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: undefined Bir Yanıt Değildir](../JavaScript/undefined%20Bir%20Yan%C4%B1t%20De%C4%9Fildir%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: undefined cavab deyil, ay bala](../JavaScript/undefined%20cavab%20deyil%2C%20ay%20bala%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: undefined không phải là câu trả lời](../JavaScript/undefined%20kh%C3%B4ng%20ph%E1%BA%A3i%20l%C3%A0%20c%C3%A2u%20tr%E1%BA%A3%20l%E1%BB%9Di%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: undefined ليس جوابًا⁩](../JavaScript/undefined%20%D9%84%D9%8A%D8%B3%20%D8%AC%D9%88%D8%A7%D8%A8%D9%8B%D8%A7%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: undefined مو جواب⁩](../JavaScript/undefined%20%D9%85%D9%88%20%D8%AC%D9%88%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: undefined جواب نیست⁩](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
