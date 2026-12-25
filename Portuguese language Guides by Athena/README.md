@@ -7,6 +7,8 @@ Português do primeiro *oi* ao C2, com uma edição própria para falantes de ca
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
+Edições nesta pasta: 16
+
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | English <img src="../readmes/bandeiras/gb.svg" width="20" alt=""> | [Puxe Means Pull](Puxe-Means-Pull.pdf) | 183 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf) |
