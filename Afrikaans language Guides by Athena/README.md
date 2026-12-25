@@ -7,6 +7,8 @@ Africâner do primeiro *goeiemôre* ao último *ja-nee*, com uma edição própr
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
+Edições nesta pasta: 26
+
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [Não Sei Não, Mas Vou Aprender](N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf) | 173 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf) |
