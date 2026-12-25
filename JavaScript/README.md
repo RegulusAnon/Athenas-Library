@@ -37,6 +37,6 @@ Edições nesta pasta: 25
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [undefined は答えじゃない](undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf) | 356 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%20%E3%81%AF%E7%AD%94%E3%81%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%20%28ja%29.pdf) |
 | 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [undefined는 대답이 아니에요](undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf) | 344 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/JavaScript/undefined%EB%8A%94%20%EB%8C%80%EB%8B%B5%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94%20%28ko%29.pdf) |
 
-[Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
+[Voltar à biblioteca](../readmes/README.pt-BR.md) · Licença [Apache-2.0](../LICENSE)
 
 Athena Ergane
