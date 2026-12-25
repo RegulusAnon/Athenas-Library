@@ -55,7 +55,7 @@
 
 Athena's Library exists to make knowledge as *open source* as possible, with a traditional, funny and detailed approach:
 
-- **Open:** every book can be read, downloaded, copied, translated and adapted free of charge, under the terms of the Apache-2.0 license.
+- **Open:** every book can be read, downloaded, copied, translated and adapted free of charge, under the terms of the Apache-2.0 license. Exception: the [Aramaic guides](Aramaic%20language%20Guides%20by%20Athena/README.md) are for non-profit use only, because they use the SEDRA database.
 - **Traditional:** each guide teaches the way good books always have, from the foundations to mastery, with order, exercises and patience.
 - **Funny:** people who laugh at a mistake try again. The humor is in the titles, the examples and the explanations, and it never takes the place of the content.
 - **Detailed:** no step is treated as obvious. Readers start from zero and find the whole explanation.
@@ -939,6 +939,6 @@ Modern Hebrew from the letter alef to the newspaper headline, and back to the Bi
 
 ## License
 
-Distributed under the [Apache-2.0](LICENSE) license.
+Distributed under the [Apache-2.0](LICENSE) license. Exception: the [Aramaic guides](Aramaic%20language%20Guides%20by%20Athena/README.md) are for non-profit use only, because they use the SEDRA database.
 
 Athena Ergane
