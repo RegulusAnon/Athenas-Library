@@ -7,6 +7,8 @@ Francês do primeiro *bonjour* ao C2, com uma edição própria para falantes de
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
+Edições nesta pasta: 22
+
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [Pardon, o gâteau não mia!](Pardon-o-Gateau-Nao-Mia.pdf) | 197 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf) |
