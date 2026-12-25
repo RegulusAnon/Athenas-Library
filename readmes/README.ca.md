@@ -389,7 +389,7 @@ De la lògica de programació als LLM i als agents en 24 mesos.
 Francès des del primer *bonjour* fins al C2, amb una edició pròpia per als parlants de cada idioma.
 
 <details>
-<summary>📖 Edicions per idioma (20)</summary>
+<summary>📖 Edicions per idioma (21)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
@@ -411,6 +411,7 @@ Francès des del primer *bonjour* fins al C2, amb una edició pròpia per als pa
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 字都寫了，就是不唸](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%94%B8%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 字都寫咗，就係唔讀](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E5%92%97%EF%BC%8C%E5%B0%B1%E4%BF%82%E5%94%94%E8%AE%80%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「は」はどこへ？ 動詞が先に来ちゃった！](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 묵음 수행, 프랑스어 입문에서 득도까지](../French%20language%20Guides%20by%20Athena/%EB%AC%B5%EC%9D%8C%20%EC%88%98%ED%96%89%2C%20%ED%94%84%EB%9E%91%EC%8A%A4%EC%96%B4%20%EC%9E%85%EB%AC%B8%EC%97%90%EC%84%9C%20%EB%93%9D%EB%8F%84%EA%B9%8C%EC%A7%80%20%28ko%29.pdf)
 
 </details>
 
