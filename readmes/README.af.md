@@ -209,7 +209,7 @@ Maak 'n boek se lys oop en klik op 'n taal om die PDF net hier op GitHub te lees
 'n C-gids oor 24 maande.
 
 <details>
-<summary>📖 Uitgawes volgens taal (24)</summary>
+<summary>📖 Uitgawes volgens taal (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
@@ -227,6 +227,7 @@ Maak 'n boek se lys oop en klik op 'n taal om die PDF net hier op GitHub te lees
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Ошибка сегментации — это не изъян характера](../C/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%E2%80%94%20%D1%8D%D1%82%D0%BE%20%D0%BD%D0%B5%20%D0%B8%D0%B7%D1%8A%D1%8F%D0%BD%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B0%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Segmentasyon hatası karakter kusuru değildir](../C/Segmentasyon%20hatas%C4%B1%20karakter%20kusuru%20de%C4%9Fildir%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Seqmentasiya xətası xasiyyət xətası deyil](../C/Seqmentasiya%20x%C9%99tas%C4%B1%20xasiyy%C9%99t%20x%C9%99tas%C4%B1%20deyil%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Lỗi phân đoạn không phải lỗi nhân cách](../C/L%E1%BB%97i%20ph%C3%A2n%20%C4%91o%E1%BA%A1n%20kh%C3%B4ng%20ph%E1%BA%A3i%20l%E1%BB%97i%20nh%C3%A2n%20c%C3%A1ch%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خطأ التجزئة ليس عيبًا في الشخصية⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%84%D9%8A%D8%B3%20%D8%B9%D9%8A%D8%A8%D9%8B%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خطأ التجزئة مو عيب في شخصيتك⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%85%D9%88%20%D8%B9%D9%8A%D8%A8%20%D9%81%D9%8A%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%83%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: خطای قطعه‌بندی نقص شخصیت نیست⁩](../C/%D8%AE%D8%B7%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%86%D9%82%D8%B5%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
