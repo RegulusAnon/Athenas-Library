@@ -73,7 +73,7 @@ E migliora con l’uso. Se trovi un errore, o una traduzione che suona strana ne
 Apri l’elenco di un libro e fai clic su una lingua per leggere il PDF qui, su GitHub. Nella cartella del libro ci sono anche i link per scaricarlo.
 
 - 💻 **Programmazione:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logica, LLM e agenti (La guida del signor Claude per giovani programmatori)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- 🗣️ **Imparare le lingue:** 🥐 [Francese <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portoghese per stranieri <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spagnolo per stranieri <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russo per stranieri <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Greco per stranieri <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latino <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Afrikaans per stranieri <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Aramaico <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md)
+- 🗣️ **Imparare le lingue:** 🥐 [Francese <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portoghese per stranieri <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spagnolo per stranieri <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russo per stranieri <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Greco per stranieri <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latino <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Afrikaans per stranieri <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Aramaico <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [Catalano per stranieri <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md)
 
 <details>
 <summary>🌐 Read this page in other languages · Leggi questa pagina in altre lingue</summary>
@@ -633,6 +633,38 @@ Siriaco classico dalla prima lettera alle pagine intere, poi l’aramaico di Dan
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: می‌نوشتند مَلکا، می‌خواندند شاه⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%85%DB%8C%20%D9%86%D9%88%D8%B4%D8%AA%D9%86%D8%AF%20%D9%85%D9%8E%D9%84%DA%A9%D8%A7%D8%8C%20%D9%85%DB%8C%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%D8%AF%20%D8%B4%D8%A7%D9%87%20%28fa%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 三個子音走天下](../Aramaic%20language%20Guides%20by%20Athena/%E4%B8%89%E5%80%8B%E5%AD%90%E9%9F%B3%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 子音だけで生きていく](../Aramaic%20language%20Guides%20by%20Athena/%E5%AD%90%E9%9F%B3%E3%81%A0%E3%81%91%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%8F%20%28ja%29.pdf)
+
+</details>
+
+### [Guide di catalano per stranieri](../Catalan%20language%20Guides%20by%20Athena/README.md)
+
+Catalano dal primo *bon dia* all’ultimo *Déu n’hi do*, con un’edizione apposita per i parlanti di ogni lingua.
+
+<details>
+<summary>📖 Edizioni per lingua (22)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Nem Espanhol, Nem Francês, Muito Pelo Contrário](../Catalan%20language%20Guides%20by%20Athena/Nem%20Espanhol%2C%20Nem%20Franc%C3%AAs%2C%20Muito%20Pelo%20Contr%C3%A1rio%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: Going, Going, Went](../Catalan%20language%20Guides%20by%20Athena/Going%2C%20Going%2C%20Went%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: Voy a cantar, o sea, canté](../Catalan%20language%20Guides%20by%20Athena/Voy%20a%20cantar%2C%20o%20sea%2C%20cant%C3%A9%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Chercher midi à deux quarts d’une](../Catalan%20language%20Guides%20by%20Athena/Chercher%20midi%20%C3%A0%20deux%20quarts%20d%E2%80%99une%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Halb drei, ganz Katalanisch](../Catalan%20language%20Guides%20by%20Athena/Halb%20drei%2C%20ganz%20Katalanisch%20%28de%29.pdf)
+- [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Non c’è due quarti senza tre](../Catalan%20language%20Guides%20by%20Athena/Non%20c%E2%80%99%C3%A8%20due%20quarti%20senza%20tre%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Οι Καταλανοί ξανάρχονται](../Catalan%20language%20Guides%20by%20Athena/%CE%9F%CE%B9%20%CE%9A%CE%B1%CF%84%CE%B1%CE%BB%CE%B1%CE%BD%CE%BF%CE%AF%20%CE%BE%CE%B1%CE%BD%CE%AC%CF%81%CF%87%CE%BF%CE%BD%CF%84%CE%B1%CE%B9%20%28el%29.pdf)
+- [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: სამის ნახევარია, დროა!](../Catalan%20language%20Guides%20by%20Athena/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%98%E1%83%A1%20%E1%83%9C%E1%83%90%E1%83%AE%E1%83%94%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%2C%20%E1%83%93%E1%83%A0%E1%83%9D%E1%83%90%21%20%28ka%29.pdf)
+- [მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: კოლხეთიშე ბარსელონაშა](../Catalan%20language%20Guides%20by%20Athena/%E1%83%99%E1%83%9D%E1%83%9A%E1%83%AE%E1%83%94%E1%83%97%E1%83%98%E1%83%A8%E1%83%94%20%E1%83%91%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%90%E1%83%A8%E1%83%90%20%28xmf%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Без пяти минут каталонец](../Catalan%20language%20Guides%20by%20Athena/%D0%91%D0%B5%D0%B7%20%D0%BF%D1%8F%D1%82%D0%B8%20%D0%BC%D0%B8%D0%BD%D1%83%D1%82%20%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B5%D1%86%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Söz Uçar, Nokta da Uçar](../Catalan%20language%20Guides%20by%20Athena/S%C3%B6z%20U%C3%A7ar%2C%20Nokta%20da%20U%C3%A7ar%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Üçün Yarısı, Katalanın Hamısı](../Catalan%20language%20Guides%20by%20Athena/%C3%9C%C3%A7%C3%BCn%20Yar%C4%B1s%C4%B1%2C%20Katalan%C4%B1n%20Ham%C4%B1s%C4%B1%20%28az%29.pdf)
+- [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Setengah Tiga, Sepenuh Hati](../Catalan%20language%20Guides%20by%20Athena/Setengah%20Tiga%2C%20Sepenuh%20Hati%20%28id%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Thêm Một Dấu Chấm Biết Bay](../Catalan%20language%20Guides%20by%20Athena/Th%C3%AAm%20M%E1%BB%99t%20D%E1%BA%A5u%20Ch%E1%BA%A5m%20Bi%E1%BA%BFt%20Bay%20%28vi%29.pdf)
+- [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Mahakimu Kumi na Sita na Ini Moja](../Catalan%20language%20Guides%20by%20Athena/Mahakimu%20Kumi%20na%20Sita%20na%20Ini%20Moja%20%28sw%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: أعيدوا إلينا الباذنجان⁩](../Catalan%20language%20Guides%20by%20Athena/%D8%A3%D8%B9%D9%8A%D8%AF%D9%88%D8%A7%20%D8%A5%D9%84%D9%8A%D9%86%D8%A7%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86%20%28ar%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بادمجان بم در بارسلون⁩](../Catalan%20language%20Guides%20by%20Athena/%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86%20%D8%A8%D9%85%20%D8%AF%D8%B1%20%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%20%28fa%29.pdf)
+- [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: सोलह आने कातालान](../Catalan%20language%20Guides%20by%20Athena/%E0%A4%B8%E0%A5%8B%E0%A4%B2%E0%A4%B9%20%E0%A4%86%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%28hi%29.pdf)
+- [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: ষোলো বিচারক, ষোলো আনা কাতালান](../Catalan%20language%20Guides%20by%20Athena/%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%2C%20%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%86%E0%A6%A8%E0%A6%BE%20%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%20%28bn%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 加泰，不太難](../Catalan%20language%20Guides%20by%20Athena/%E5%8A%A0%E6%B3%B0%EF%BC%8C%E4%B8%8D%E5%A4%AA%E9%9B%A3%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 三時の四分の一は二時十五分](../Catalan%20language%20Guides%20by%20Athena/%E4%B8%89%E6%99%82%E3%81%AE%E5%9B%9B%E5%88%86%E3%81%AE%E4%B8%80%E3%81%AF%E4%BA%8C%E6%99%82%E5%8D%81%E4%BA%94%E5%88%86%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 몬세라트도 식후경](../Catalan%20language%20Guides%20by%20Athena/%EB%AA%AC%EC%84%B8%EB%9D%BC%ED%8A%B8%EB%8F%84%20%EC%8B%9D%ED%9B%84%EA%B2%BD%20%28ko%29.pdf)
 
 </details>
 
