@@ -4,8 +4,8 @@
 <details>
 <summary>🌐 Read this page in other languages · Diese Seite in anderen Sprachen lesen</summary>
 
-- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
-- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](README.pt-BR.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](../README.md)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
@@ -78,8 +78,8 @@ Und es wird durch Gebrauch besser. Wenn du einen Fehler findest oder eine Übers
 <details>
 <summary>🌐 Read this page in other languages · Diese Seite in anderen Sprachen lesen</summary>
 
-- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
-- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](README.pt-BR.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](../README.md)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)

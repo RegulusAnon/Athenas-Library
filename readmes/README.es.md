@@ -4,8 +4,8 @@
 <details>
 <summary>🌐 Read this page in other languages · Leer esta página en otros idiomas</summary>
 
-- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
-- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](README.pt-BR.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](../README.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)
@@ -78,8 +78,8 @@ Abre la lista de un libro y haz clic en un idioma para leer el PDF aquí mismo, 
 <details>
 <summary>🌐 Read this page in other languages · Leer esta página en otros idiomas</summary>
 
-- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
-- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](README.pt-BR.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](../README.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">](README.nl.md)

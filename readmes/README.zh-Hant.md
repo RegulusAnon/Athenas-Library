@@ -4,8 +4,8 @@
 <details>
 <summary>🌐 Read this page in other languages · 以其他語言閱讀本頁</summary>
 
-- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
-- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](README.pt-BR.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](../README.md)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
@@ -78,8 +78,8 @@ Athena's Library 的存在，是要以傳統、有趣又詳盡的方式，讓知
 <details>
 <summary>🌐 Read this page in other languages · 以其他語言閱讀本頁</summary>
 
-- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
-- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](README.pt-BR.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](../README.md)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)

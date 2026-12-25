@@ -1,8 +1,8 @@
 <!-- Athena Ergane · Dedicated to Pantheon Corp -->
 # Athena's Library
 
-- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](../README.md)
-- [English <img src="bandeiras/gb.svg" width="20" alt="">](README.en.md)
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">](README.pt-BR.md)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">](../README.md)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">](README.es.md)
 - [Français <img src="bandeiras/fr.svg" width="20" alt="">](README.fr.md)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">](README.de.md)
