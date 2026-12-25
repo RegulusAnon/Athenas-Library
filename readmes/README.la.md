@@ -521,7 +521,7 @@ Lingua Graeca a nihilo ad gradum C2, cum editione propria pro cuiusque linguae l
 Lingua Latina classica a nihilo ad Vergilium, cum editione propria pro cuiusque linguae loquentibus.
 
 <details>
-<summary>📖 Editiones secundum linguas (25)</summary>
+<summary>📖 Editiones secundum linguas (26)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](../Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](../Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
@@ -531,6 +531,7 @@ Lingua Latina classica a nihilo ad Vergilium, cum editione propria pro cuiusque 
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Geen potjeslatijn](../Latin%20language%20Guides%20by%20Athena/Geen%20potjeslatijn%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Roma caput mundi, ablativo compreso](../Latin%20language%20Guides%20by%20Athena/Roma%20caput%20mundi%2C%20ablativo%20compreso%20%28it%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ρωμιοί είμαστε, λατινικά θα μάθουμε](../Latin%20language%20Guides%20by%20Athena/%CE%A1%CF%89%CE%BC%CE%B9%CE%BF%CE%AF%20%CE%B5%CE%AF%CE%BC%CE%B1%CF%83%CF%84%CE%B5%2C%20%CE%BB%CE%B1%CF%84%CE%B9%CE%BD%CE%B9%CE%BA%CE%AC%20%CE%B8%CE%B1%20%CE%BC%CE%AC%CE%B8%CE%BF%CF%85%CE%BC%CE%B5%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Տրդատը Հռոմ ձիով գնաց, մենք՝ հոլովներով](../Latin%20language%20Guides%20by%20Athena/%D5%8F%D6%80%D5%A4%D5%A1%D5%BF%D5%A8%20%D5%80%D5%BC%D5%B8%D5%B4%20%D5%B1%D5%AB%D5%B8%D5%BE%20%D5%A3%D5%B6%D5%A1%D6%81%2C%20%D5%B4%D5%A5%D5%B6%D6%84%D5%9D%20%D5%B0%D5%B8%D5%AC%D5%B8%D5%BE%D5%B6%D5%A5%D6%80%D5%B8%D5%BE%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: შვიდი ბრუნვიდან შვიდ ბორცვამდე](../Latin%20language%20Guides%20by%20Athena/%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%98%E1%83%93%E1%83%90%E1%83%9C%20%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%20%E1%83%91%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%95%E1%83%90%E1%83%9B%E1%83%93%E1%83%94%20%28ka%29.pdf)
 - [მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: კოლხეთიშე რომიშა](../Latin%20language%20Guides%20by%20Athena/%E1%83%99%E1%83%9D%E1%83%9A%E1%83%AE%E1%83%94%E1%83%97%E1%83%98%E1%83%A8%E1%83%94%20%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%98%E1%83%A8%E1%83%90%20%28xmf%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Третий Рим учит язык первого](../Latin%20language%20Guides%20by%20Athena/%D0%A2%D1%80%D0%B5%D1%82%D0%B8%D0%B9%20%D0%A0%D0%B8%D0%BC%20%D1%83%D1%87%D0%B8%D1%82%20%D1%8F%D0%B7%D1%8B%D0%BA%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%28ru%29.pdf)
