@@ -7,6 +7,8 @@ O guia completo de C++ em 24 meses, do primeiro ponto e vírgula ao nível profi
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
+Edições nesta pasta: 25
+
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [Sem Vazar Memória Nem Lágrimas - Guia completo de C++ em 24 meses](Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf) | 223 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf) |
