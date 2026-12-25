@@ -411,7 +411,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 첫 *oi*부터 C2까지 배우는 포르투갈어. 언어마다 그 언어 사용자를 위한 전용 판이 있습니다.
 
 <details>
-<summary>📖 언어별 판 (13)</summary>
+<summary>📖 언어별 판 (14)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -425,6 +425,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Quem kimdir?](../Portuguese%20language%20Guides%20by%20Athena/Quem%20kimdir%20%28az%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 这串葡萄不酸](../Portuguese%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 呢抽葡萄唔酸](../Portuguese%20language%20Guides%20by%20Athena/%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
 
 </details>
