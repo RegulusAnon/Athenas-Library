@@ -21,7 +21,7 @@ Editions in this folder: 18
 
 </div>
 
-| Language · שפה | Read on GitHub · לקריאה ב־GitHub | Pages · עמודים | File · קובץ |
+| Language · שפה | Read on GitHub · לקריאה | Pages · עמודים | File · קובץ |
 | --- | --- | ---: | --- |
 | Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [Quarenta Anos no Deserto e Nenhum Dicionário](Quarenta%20Anos%20no%20Deserto%20e%20Nenhum%20Dicion%C3%A1rio%20%28pt-BR%29.pdf) | 231 | [Download · הורדה](https://github.com/RegulusAnon/Athenas-Library/raw/main/Hebrew%20language%20Guides%20by%20Athena/Quarenta%20Anos%20no%20Deserto%20e%20Nenhum%20Dicion%C3%A1rio%20%28pt-BR%29.pdf) |
 | English <img src="../readmes/bandeiras/gb.svg" width="20" alt=""> | [Even Moses Stuttered](Even%20Moses%20Stuttered%20%28en%29.pdf) | 233 | [Download · הורדה](https://github.com/RegulusAnon/Athenas-Library/raw/main/Hebrew%20language%20Guides%20by%20Athena/Even%20Moses%20Stuttered%20%28en%29.pdf) |
