@@ -157,7 +157,7 @@ Mwongozo kamili wa Java wa miaka miwili, kutoka “Habari, dunia!” ya kwanza h
 Mwongozo wa HTML wa miaka miwili, kutoka sifuri kabisa hadi kiwango cha kitaalamu.
 
 <details>
-<summary>📖 Matoleo kwa lugha (10)</summary>
+<summary>📖 Matoleo kwa lugha (11)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Nem Tudo na Vida É `<div>`](../HTML/Nem%20Tudo%20na%20Vida%20%C3%89%20uma%20div%20-%20Guia%20de%20HTML%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das Leben ist kein `<div>` - HTML-Leitfaden für 2 Jahre](../HTML/Das%20Leben%20ist%20kein%20div%20-%20HTML-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -166,6 +166,7 @@ Mwongozo wa HTML wa miaka miwili, kutoka sifuri kabisa hadi kiwango cha kitaalam
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ամեն տուփ `<div>` չէ - HTML-ի երկամյա ուղեցույց](../HTML/%D4%B1%D5%B4%D5%A5%D5%B6%20%D5%BF%D5%B8%D6%82%D6%83%20div%20%D5%B9%D5%A7%20-%20HTML-%D5%AB%20%D5%A5%D6%80%D5%AF%D5%A1%D5%B4%D5%B5%D5%A1%20%D5%B8%D6%82%D5%B2%D5%A5%D6%81%D5%B8%D6%82%D5%B5%D6%81%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ყველაფერი `<div>` არ არის, რაც ყუთია - HTML-ის ორწლიანი სახელმძღვანელო](../HTML/%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98%20div%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%2C%20%E1%83%A0%E1%83%90%E1%83%AA%20%E1%83%A7%E1%83%A3%E1%83%97%E1%83%98%E1%83%90%20-%20HTML-%E1%83%98%E1%83%A1%20%E1%83%9D%E1%83%A0%E1%83%AC%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%20%28ka%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Hər qutudan `<div>` çıxmaz - İki illik HTML bələdçisi](../HTML/H%C9%99r%20qutudan%20div%20%C3%A7%C4%B1xmaz%20-%20%C4%B0ki%20illik%20HTML%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Đời không phải cái gì cũng là `<div>` - Cẩm nang HTML trong hai năm](../HTML/%C4%90%E1%BB%9Di%20kh%C3%B4ng%20ph%E1%BA%A3i%20c%C3%A1i%20g%C3%AC%20c%C5%A9ng%20l%C3%A0%20div%20-%20C%E1%BA%A9m%20nang%20HTML%20trong%20hai%20n%C4%83m%20%28vi%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 人生不只是一个 div - 两年 HTML 学习指南](../HTML/%E4%BA%BA%E7%94%9F%E4%B8%8D%E5%8F%AA%E6%98%AF%E4%B8%80%E4%B8%AA%20div%20-%20%E4%B8%A4%E5%B9%B4%20HTML%20%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 人生唔止 div](../HTML/%E4%BA%BA%E7%94%9F%E5%94%94%E6%AD%A2%20div%20%28yue%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 인생은 div만이 아니다](../HTML/%EC%9D%B8%EC%83%9D%EC%9D%80%20div%EB%A7%8C%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf)
