@@ -51,6 +51,8 @@
 
 *Dicatum societati Pantheon Corp*
 
+🔓 **Athena's Library semper aperta (open source) et gratuita est eritque.**
+
 ## Propositum
 
 Athena's Library eo consilio condita est, ut scientia quam maxime *open source* fiat, ratione tradita, faceta, accurata:

@@ -51,6 +51,8 @@
 
 *De Pantheon Corp gewidmet*
 
+🔓 **Athena's Library is un bleibt immer Open Source un umsunscht.**
+
 ## Fer was des gut is
 
 Die Athena's Library gebt's, fer Wisse so *open source* wie meeglich zu mache, uf e traditionelli, luschdichi un ausfiehrlichi Art:

@@ -51,6 +51,8 @@
 
 *Pantheon Corp’a ithaf edilmiştir*
 
+🔓 **Athena's Library open source ve ücretsizdir, her zaman da öyle kalacaktır.**
+
 ## Amaç
 
 Athena's Library, bilgiyi geleneksel, eğlenceli ve ayrıntılı bir bakışla olabildiğince *open source* kılmak için var:

@@ -51,6 +51,8 @@
 
 *Dedicado à Pantheon Corp*
 
+🔓 **A Athena's Library é e sempre será open source e gratuita.**
+
 ## Propósito
 
 A Athena's Library existe para tornar o conhecimento o mais *open source* possível, com uma visão tradicional, engraçada e detalhada:

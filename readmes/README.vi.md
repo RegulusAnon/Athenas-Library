@@ -51,6 +51,8 @@
 
 *Kính tặng Pantheon Corp*
 
+🔓 **Athena's Library là open source và miễn phí, và sẽ mãi mãi như vậy.**
+
 ## Mục đích
 
 Athena's Library ra đời để tri thức được *open source* nhiều nhất có thể, với phong cách truyền thống, hài hước và tỉ mỉ:

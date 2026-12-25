@@ -51,6 +51,8 @@
 
 *Kushtuar Pantheon Corp*
 
+🔓 **Athena's Library është dhe do të jetë gjithmonë open source dhe falas.**
+
 ## Qëllimi
 
 Athena's Library ekziston për ta bërë dijen sa më *open source* të jetë e mundur, me një qasje tradicionale, zbavitëse dhe të hollësishme:

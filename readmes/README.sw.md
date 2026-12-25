@@ -51,6 +51,8 @@
 
 *Kwa heshima ya Pantheon Corp*
 
+🔓 **Athena's Library ni open source na ya bure, na itabaki hivyo daima.**
+
 ## Lengo
 
 Athena's Library ipo ili kufanya maarifa yawe *open source* kadiri inavyowezekana, kwa mtazamo wa kimapokeo, wa kuchekesha na wa kina:
