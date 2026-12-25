@@ -304,7 +304,7 @@ Guia de SQL em dois anos, do primeiro `SELECT` ao trabalho profissional com Post
 Guia de Arduino em dois anos, do primeiro LED aos projetos profissionais.
 
 <details>
-<summary>📖 Edições por idioma (10)</summary>
+<summary>📖 Edições por idioma (11)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">: Es lebt! Und hast du GND angeschlossen? - Arduino-Leitfaden für 2 Jahre](Arduino/Es%20lebt%21%20Und%20hast%20du%20GND%20angeschlossen%20-%20Arduino-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -316,6 +316,7 @@ Guia de Arduino em dois anos, do primeiro LED aos projetos profissionais.
 - [Tiếng Việt <img src="readmes/bandeiras/vn-sul.svg" width="20" alt="">: Có điện rồi! Thế đã nối GND chưa? - Cẩm nang Arduino trong hai năm](Arduino/C%C3%B3%20%C4%91i%E1%BB%87n%20r%E1%BB%93i%21%20Th%E1%BA%BF%20%C4%91%C3%A3%20n%E1%BB%91i%20GND%20ch%C6%B0a%20-%20C%E1%BA%A9m%20nang%20Arduino%20trong%20hai%20n%C4%83m%20%28vi%29.pdf)
 - [简体中文 <img src="readmes/bandeiras/cn.svg" width="20" alt="">: 亮了！GND 你接了吗 - 两年 Arduino 学习指南](Arduino/%E4%BA%AE%E4%BA%86%EF%BC%81GND%20%E4%BD%A0%E6%8E%A5%E4%BA%86%E5%90%97%20-%20%E4%B8%A4%E5%B9%B4%20Arduino%20%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="readmes/bandeiras/hk.svg" width="20" alt="">: 佢生勾勾呀！GND 駁咗未 - 兩年 Arduino 指南](Arduino/%E4%BD%A2%E7%94%9F%E5%8B%BE%E5%8B%BE%E5%91%80%EF%BC%81GND%20%E9%A7%81%E5%92%97%E6%9C%AA%20-%20%E5%85%A9%E5%B9%B4%20Arduino%20%E6%8C%87%E5%8D%97%20%28yue%29.pdf)
+- [한국어 <img src="readmes/bandeiras/kr.svg" width="20" alt="">: 살아 있다! 근데 GND는 연결했어 - 2년 아두이노 안내서](Arduino/%EC%82%B4%EC%95%84%20%EC%9E%88%EB%8B%A4%21%20%EA%B7%BC%EB%8D%B0%20GND%EB%8A%94%20%EC%97%B0%EA%B2%B0%ED%96%88%EC%96%B4%20-%202%EB%85%84%20%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8%20%EC%95%88%EB%82%B4%EC%84%9C%20%28ko%29.pdf)
 
 </details>
 
