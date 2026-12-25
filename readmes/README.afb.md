@@ -124,7 +124,7 @@
 دليل كامل تتعلم فيه Java في سنتين، من أول «هلا يا عالم!» لين الوظيفة.
 
 <details>
-<summary>📖 النسخ حسب اللغة (24)</summary>
+<summary>📖 النسخ حسب اللغة (25)</summary>
 
 - ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch⁩](../Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - ‏[⁦English <img src="bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch⁩](../Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
@@ -142,6 +142,7 @@
 - ‏[⁦Русский <img src="bandeiras/ru.svg" width="20" alt="">: Возьми пальто и try-catch⁩](../Java/%D0%92%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE%20%D0%B8%20try-catch%20%28ru%29.pdf)
 - ‏[⁦Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Montunu al, bir de try-catch⁩](../Java/Montunu%20al%2C%20bir%20de%20try-catch%20%28tr%29.pdf)
 - ‏[⁦Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Gödəkçəni götür, try-catch-i də⁩](../Java/G%C3%B6d%C9%99k%C3%A7%C9%99ni%20g%C3%B6t%C3%BCr%2C%20try-catch-i%20d%C9%99%20%28az%29.pdf)
+- ‏[⁦Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Nhớ mang theo áo khoác và try-catch⁩](../Java/Nh%E1%BB%9B%20mang%20theo%20%C3%A1o%20kho%C3%A1c%20v%C3%A0%20try-catch%20%28vi%29.pdf)
 - ‏[⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خذ معطفك، ولا تنسَ try-catch⁩](../Java/%D8%AE%D8%B0%20%D9%85%D8%B9%D8%B7%D9%81%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%8E%20try-catch%20%28ar%29.pdf)
 - ‏[⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خذ جاكيتك، ولا تنسى try-catch⁩](../Java/%D8%AE%D8%B0%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%89%20try-catch%20%28afb%29.pdf)
 - ‏[⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: پالتویت را بردار، همراه با try-catch⁩](../Java/%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf)
