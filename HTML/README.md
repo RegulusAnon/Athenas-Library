@@ -23,6 +23,6 @@ Edições nesta pasta: 11
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [人生唔止 div](%E4%BA%BA%E7%94%9F%E5%94%94%E6%AD%A2%20div%20%28yue%29.pdf) | 257 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/HTML/%E4%BA%BA%E7%94%9F%E5%94%94%E6%AD%A2%20div%20%28yue%29.pdf) |
 | 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [인생은 div만이 아니다](%EC%9D%B8%EC%83%9D%EC%9D%80%20div%EB%A7%8C%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf) | 258 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/HTML/%EC%9D%B8%EC%83%9D%EC%9D%80%20div%EB%A7%8C%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf) |
 
-[Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
+[Voltar à biblioteca](../readmes/README.pt-BR.md) · Licença [Apache-2.0](../LICENSE)
 
 Athena Ergane
