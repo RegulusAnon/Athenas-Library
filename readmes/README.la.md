@@ -879,7 +879,7 @@ Lingua Theodisca (Deutsch) a primo *guten Tag* ad ultimum *doch*, cum editione p
 
 ### [Libri linguae Anglicae Britannicae (British English) peregrinis](../British%20English%20language%20Guides%20by%20Athena/README.md)
 
-Lingua Anglica Britannica (Deutsch) a primo *good morning* ad ultimum *sorry*, cum editione propria pro cuiusque linguae loquentibus.
+Lingua Anglica Britannica (British English) a primo *good morning* ad ultimum *sorry*, cum editione propria pro cuiusque linguae loquentibus.
 
 <details>
 <summary>📖 Editiones secundum linguas (22)</summary>
