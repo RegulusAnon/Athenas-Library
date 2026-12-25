@@ -37,6 +37,6 @@ Edições nesta pasta: 25
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [若きプログラマーのためのクロードさんのガイド](%E8%8B%A5%E3%81%8D%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%81%95%E3%82%93%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%20%28ja%29.pdf) | 30 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/O%20Guia%20do%20Claud%C3%A3o/%E8%8B%A5%E3%81%8D%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%81%95%E3%82%93%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%20%28ja%29.pdf) |
 | 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [젊은 프로그래머를 위한 클로드 선생님의 가이드](%EC%A0%8A%EC%9D%80%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%84%A0%EC%83%9D%EB%8B%98%EC%9D%98%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%28ko%29.pdf) | 29 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/O%20Guia%20do%20Claud%C3%A3o/%EC%A0%8A%EC%9D%80%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%84%A0%EC%83%9D%EB%8B%98%EC%9D%98%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%28ko%29.pdf) |
 
-[Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
+[Voltar à biblioteca](../readmes/README.pt-BR.md) · Licença [Apache-2.0](../LICENSE)
 
 Athena Ergane
