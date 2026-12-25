@@ -617,7 +617,7 @@
 سریانی کلاسیک از نخستین حرف تا صفحه‌های کامل، و سپس آرامی دانیال و عزرا، با ویرایشی جداگانه برای گویشوران هر زبان. رایگان، فقط برای استفادهٔ غیرانتفاعی.
 
 <details>
-<summary>📖 ویرایش‌ها به تفکیک زبان (15)</summary>
+<summary>📖 ویرایش‌ها به تفکیک زبان (16)</summary>
 
 - ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Edessa, e Quem Tem Garganta Chega Antes⁩](../Aramaic%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Edessa%2C%20e%20Quem%20Tem%20Garganta%20Chega%20Antes%20%28pt-BR%29.pdf)
 - ‏[⁦English <img src="bandeiras/gb.svg" width="20" alt="">: The Writing on the Wall, and How to Actually Read It⁩](../Aramaic%20language%20Guides%20by%20Athena/The%20Writing%20on%20the%20Wall%2C%20and%20How%20to%20Actually%20Read%20It%20%28en%29.pdf)
@@ -628,6 +628,7 @@
 - ‏[⁦Русский <img src="bandeiras/ru.svg" width="20" alt="">: Не китайская грамота, а арамейская⁩](../Aramaic%20language%20Guides%20by%20Athena/%D0%9D%D0%B5%20%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%B0%2C%20%D0%B0%20%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%28ru%29.pdf)
 - ‏[⁦Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ekleme, İçini Değiştir⁩](../Aramaic%20language%20Guides%20by%20Athena/Ekleme%2C%20%C4%B0%C3%A7ini%20De%C4%9Fi%C5%9Ftir%20%28tr%29.pdf)
 - ‏[⁦Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Şəkilçi bitdi, kök qaldı⁩](../Aramaic%20language%20Guides%20by%20Athena/%C5%9E%C9%99kil%C3%A7i%20bitdi%2C%20k%C3%B6k%20qald%C4%B1%20%28az%29.pdf)
+- ‏[⁦Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Mất nguyên âm, còn nguyên nghĩa⁩](../Aramaic%20language%20Guides%20by%20Athena/M%E1%BA%A5t%20nguy%C3%AAn%20%C3%A2m%2C%20c%C3%B2n%20nguy%C3%AAn%20ngh%C4%A9a%20%28vi%29.pdf)
 - ‏[⁧עברית <img src="bandeiras/il.svg" width="20" alt="">: אבא, אמא ועוד ארמית שכבר ידעתם⁩](../Aramaic%20language%20Guides%20by%20Athena/%D7%90%D7%91%D7%90%2C%20%D7%90%D7%9E%D7%90%20%D7%95%D7%A2%D7%95%D7%93%20%D7%90%D7%A8%D7%9E%D7%99%D7%AA%20%D7%A9%D7%9B%D7%91%D7%A8%20%D7%99%D7%93%D7%A2%D7%AA%D7%9D%20%28he%29.pdf)
 - ‏[⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: يا ابن عمّي، لماذا تكتب السين شيناً؟⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%8A%D8%A7%20%D8%A7%D8%A8%D9%86%20%D8%B9%D9%85%D9%91%D9%8A%D8%8C%20%D9%84%D9%85%D8%A7%D8%B0%D8%A7%20%D8%AA%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D9%86%20%D8%B4%D9%8A%D9%86%D8%A7%D9%8B%D8%9F%20%28ar%29.pdf)
 - ‏[⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: نصّ حكيك سرياني⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%86%D8%B5%D9%91%20%D8%AD%D9%83%D9%8A%D9%83%20%D8%B3%D8%B1%D9%8A%D8%A7%D9%86%D9%8A%20%28apc%29.pdf)
