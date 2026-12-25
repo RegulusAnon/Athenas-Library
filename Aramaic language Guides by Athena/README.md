@@ -28,7 +28,7 @@ Edições nesta pasta: 16
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [三個子音走天下](%E4%B8%89%E5%80%8B%E5%AD%90%E9%9F%B3%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hant%29.pdf) | 179 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/%E4%B8%89%E5%80%8B%E5%AD%90%E9%9F%B3%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hant%29.pdf) |
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [子音だけで生きていく](%E5%AD%90%E9%9F%B3%E3%81%A0%E3%81%91%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%8F%20%28ja%29.pdf) | 192 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/%E5%AD%90%E9%9F%B3%E3%81%A0%E3%81%91%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%8F%20%28ja%29.pdf) |
 
-Guias feitos pelo modelo da Athena. Nenhum falante nativo nem especialista em siríaco os revisou.
+Guias feitos pelo modelo da Athena.
 
 **Licença:** This work makes use of the Syriac Electronic Data Retrieval Archive (SEDRA) by George A. Kiraz, distributed by the Syriac Computing Institute. A SEDRA só permite uso sem fins lucrativos; por isso, estes PDFs são gratuitos, mas não seguem a licença Apache-2.0 do resto da biblioteca.
 
