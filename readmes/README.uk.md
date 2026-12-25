@@ -493,7 +493,7 @@ Athena's Library існує, щоб зробити знання якомога �
 Грецька з нуля до C2, з окремим виданням для носіїв кожної мови.
 
 <details>
-<summary>📖 Видання за мовами (22)</summary>
+<summary>📖 Видання за мовами (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
@@ -517,6 +517,7 @@ Athena's Library існує, щоб зробити знання якомога �
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 這不是天書，是希臘文](../Greek%20language%20Guides%20by%20Athena/%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 呢本唔係天書，係希臘文](../Greek%20language%20Guides%20by%20Athena/%E5%91%A2%E6%9C%AC%E5%94%94%E4%BF%82%E5%A4%A9%E6%9B%B8%EF%BC%8C%E4%BF%82%E5%B8%8C%E8%87%98%E6%96%87%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ギリギリセーフ、ギリシャ語](../Greek%20language%20Guides%20by%20Athena/%E3%82%AE%E3%83%AA%E3%82%AE%E3%83%AA%E3%82%BB%E3%83%BC%E3%83%95%E3%80%81%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3%E8%AA%9E%20%28ja%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 그리 스며드는 그리스어](../Greek%20language%20Guides%20by%20Athena/%EA%B7%B8%EB%A6%AC%20%EC%8A%A4%EB%A9%B0%EB%93%9C%EB%8A%94%20%EA%B7%B8%EB%A6%AC%EC%8A%A4%EC%96%B4%20%28ko%29.pdf)
 
 </details>
 
