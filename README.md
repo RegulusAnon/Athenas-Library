@@ -850,7 +850,7 @@ Chinês (mandarim, em caracteres simplificados) do primeiro *nǐ hǎo* ao últim
 Alemão do primeiro *guten Tag* ao último *doch*, com uma edição própria para falantes de cada idioma.
 
 <details>
-<summary>📖 Edições por idioma (21)</summary>
+<summary>📖 Edições por idioma (22)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Calma, que o Verbo Já Vem](German%20language%20Guides%20by%20Athena/Calma%2C%20que%20o%20Verbo%20J%C3%A1%20Vem%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Please Remain Seated Until the Verb Arrives](German%20language%20Guides%20by%20Athena/Please%20Remain%20Seated%20Until%20the%20Verb%20Arrives%20%28en%29.pdf)
@@ -860,6 +860,7 @@ Alemão do primeiro *guten Tag* ao último *doch*, com uma edição própria par
 - [Italiano <img src="readmes/bandeiras/it.svg" width="20" alt="">: Un attimo, sta arrivando il verbo](German%20language%20Guides%20by%20Athena/Un%20attimo%2C%20sta%20arrivando%20il%20verbo%20%28it%29.pdf)
 - [Ελληνικά <img src="readmes/bandeiras/gr.svg" width="20" alt="">: Προσοχή στο κενό μεταξύ υποκειμένου και ρήματος](German%20language%20Guides%20by%20Athena/%CE%A0%CF%81%CE%BF%CF%83%CE%BF%CF%87%CE%AE%20%CF%83%CF%84%CE%BF%20%CE%BA%CE%B5%CE%BD%CF%8C%20%CE%BC%CE%B5%CF%84%CE%B1%CE%BE%CF%8D%20%CF%85%CF%80%CE%BF%CE%BA%CE%B5%CE%B9%CE%BC%CE%AD%CE%BD%CE%BF%CF%85%20%CE%BA%CE%B1%CE%B9%20%CF%81%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82%20%28el%29.pdf)
 - [ქართული <img src="readmes/bandeiras/ge.svg" width="20" alt="">: ჯერ არ დალიოთ, ზმნა ბოლოშია](German%20language%20Guides%20by%20Athena/%E1%83%AF%E1%83%94%E1%83%A0%20%E1%83%90%E1%83%A0%20%E1%83%93%E1%83%90%E1%83%9A%E1%83%98%E1%83%9D%E1%83%97%2C%20%E1%83%96%E1%83%9B%E1%83%9C%E1%83%90%20%E1%83%91%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%A8%E1%83%98%E1%83%90%20%28ka%29.pdf)
+- [მარგალური <img src="readmes/bandeiras/ge.svg" width="20" alt="">: გომორძგუა! ზმნა ბოლო ვაგონშია](German%20language%20Guides%20by%20Athena/%E1%83%92%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%AB%E1%83%92%E1%83%A3%E1%83%90%21%20%E1%83%96%E1%83%9B%E1%83%9C%E1%83%90%20%E1%83%91%E1%83%9D%E1%83%9A%E1%83%9D%20%E1%83%95%E1%83%90%E1%83%92%E1%83%9D%E1%83%9C%E1%83%A8%E1%83%98%E1%83%90%20%28xmf%29.pdf)
 - [Русский <img src="readmes/bandeiras/ru.svg" width="20" alt="">: Осторожно, глагол в последнем вагоне](German%20language%20Guides%20by%20Athena/%D0%9E%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%2C%20%D0%B3%D0%BB%D0%B0%D0%B3%D0%BE%D0%BB%20%D0%B2%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%BC%20%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%B5%20%28ru%29.pdf)
 - [Türkçe <img src="readmes/bandeiras/tr.svg" width="20" alt="">: Fiil Sonda, Çay Ocakta](German%20language%20Guides%20by%20Athena/Fiil%20Sonda%2C%20%C3%87ay%20Ocakta%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="readmes/bandeiras/az.svg" width="20" alt="">: Fel Axırda, Çay Armudu Stəkanda](German%20language%20Guides%20by%20Athena/Fel%20Ax%C4%B1rda%2C%20%C3%87ay%20Armudu%20St%C9%99kanda%20%28az%29.pdf)
