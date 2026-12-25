@@ -7,6 +7,8 @@ Siríaco clássico da primeira letra às páginas inteiras, depois o aramaico de
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
+Edições nesta pasta: 15
+
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [Quem Tem Boca Vai a Edessa, e Quem Tem Garganta Chega Antes](Quem%20Tem%20Boca%20Vai%20a%20Edessa%2C%20e%20Quem%20Tem%20Garganta%20Chega%20Antes%20%28pt-BR%29.pdf) | 193 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Edessa%2C%20e%20Quem%20Tem%20Garganta%20Chega%20Antes%20%28pt-BR%29.pdf) |
