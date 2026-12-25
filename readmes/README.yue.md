@@ -459,7 +459,7 @@ Athena's Library 存在，係為咗用傳統、搞笑又詳細嘅方式，令知
 俄文，由零到 C2，每種語言嘅人都有自己專用嘅版本。
 
 <details>
-<summary>📖 各種語言版本 (16)</summary>
+<summary>📖 各種語言版本 (17)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -476,6 +476,7 @@ Athena's Library 存在，係為咗用傳統、搞笑又詳細嘅方式，令知
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 四声换六格](../Russian%20language%20Guides%20by%20Athena/%E5%9B%9B%E5%A3%B0%E6%8D%A2%E5%85%AD%E6%A0%BC%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 四聲換六格](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 九聲換六格](../Russian%20language%20Guides%20by%20Athena/%E4%B9%9D%E8%81%B2%E6%8F%9B%E5%85%AD%E6%A0%BC%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: てにをは、ロシアへ行く](../Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
 
 </details>

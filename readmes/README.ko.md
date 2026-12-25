@@ -459,7 +459,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 0에서 C2까지 배우는 러시아어. 언어마다 그 언어 사용자를 위한 전용 판이 있습니다.
 
 <details>
-<summary>📖 언어별 판 (16)</summary>
+<summary>📖 언어별 판 (17)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -476,6 +476,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 四声换六格](../Russian%20language%20Guides%20by%20Athena/%E5%9B%9B%E5%A3%B0%E6%8D%A2%E5%85%AD%E6%A0%BC%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 四聲換六格](../Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 九聲換六格](../Russian%20language%20Guides%20by%20Athena/%E4%B9%9D%E8%81%B2%E6%8F%9B%E5%85%AD%E6%A0%BC%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: てにをは、ロシアへ行く](../Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf)
 
 </details>
