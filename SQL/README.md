@@ -23,6 +23,6 @@ Edições nesta pasta: 11
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [DELETE 冇 WHERE，諗都唔好諗](DELETE%20%E5%86%87%20WHERE%EF%BC%8C%E8%AB%97%E9%83%BD%E5%94%94%E5%A5%BD%E8%AB%97%20%28yue%29.pdf) | 358 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/SQL/DELETE%20%E5%86%87%20WHERE%EF%BC%8C%E8%AB%97%E9%83%BD%E5%94%94%E5%A5%BD%E8%AB%97%20%28yue%29.pdf) |
 | 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [WHERE 없는 DELETE, 꿈도 꾸지 마](WHERE%20%EC%97%86%EB%8A%94%20DELETE%2C%20%EA%BF%88%EB%8F%84%20%EA%BE%B8%EC%A7%80%20%EB%A7%88%20%28ko%29.pdf) | 364 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/SQL/WHERE%20%EC%97%86%EB%8A%94%20DELETE%2C%20%EA%BF%88%EB%8F%84%20%EA%BE%B8%EC%A7%80%20%EB%A7%88%20%28ko%29.pdf) |
 
-[Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
+[Voltar à biblioteca](../readmes/README.pt-BR.md) · Licença [Apache-2.0](../LICENSE)
 
 Athena Ergane
