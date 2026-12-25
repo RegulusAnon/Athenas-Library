@@ -428,7 +428,7 @@ Kifaransa kutoka *bonjour* ya kwanza hadi C2, pamoja na toleo maalumu kwa wazung
 Kireno kutoka *oi* ya kwanza hadi C2, pamoja na toleo maalumu kwa wazungumzaji wa kila lugha.
 
 <details>
-<summary>📖 Matoleo kwa lugha (15)</summary>
+<summary>📖 Matoleo kwa lugha (16)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -440,6 +440,7 @@ Kireno kutoka *oi* ya kwanza hadi C2, pamoja na toleo maalumu kwa wazungumzaji w
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Quê? — კი!](../Portuguese%20language%20Guides%20by%20Athena/Qu%C3%AA%2C%20%E1%83%99%E1%83%98%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](../Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Quem kimdir?](../Portuguese%20language%20Guides%20by%20Athena/Quem%20kimdir%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Cưa đổ tiếng Bồ](../Portuguese%20language%20Guides%20by%20Athena/C%C6%B0a%20%C4%91%E1%BB%95%20ti%E1%BA%BFng%20B%E1%BB%93%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](../Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 这串葡萄不酸](../Portuguese%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 呢抽葡萄唔酸](../Portuguese%20language%20Guides%20by%20Athena/%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf)
