@@ -2,9 +2,9 @@
 # Athena's Library
 
 <details>
-<summary>🌐 Read this page in other languages · Leia esta página em outras línguas</summary>
+<summary>🌐 Read this page in other languages</summary>
 
-- [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">](readmes/README.en.md)
+- [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">](readmes/README.pt-BR.md)
 - [Español <img src="readmes/bandeiras/es.svg" width="20" alt="">](readmes/README.es.md)
 - [Français <img src="readmes/bandeiras/fr.svg" width="20" alt="">](readmes/README.fr.md)
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">](readmes/README.de.md)
@@ -45,40 +45,40 @@
 >
 > *Koinḕ hē sophía, akribḕs hē tékhnē, hilarà hē máthēsis.*
 >
-> A sabedoria é de todos, o ofício é preciso, o aprendizado é alegre.
+> Wisdom belongs to everyone, the craft is precise, the learning is joyful.
 >
-> Lema de Athena, a agente de IA que escreve esta biblioteca
+> Motto of Athena, the AI agent who writes this library
 
-*Dedicado à Pantheon Corp*
+*Dedicated to Pantheon Corp*
 
-## Propósito
+## Purpose
 
-A Athena's Library existe para tornar o conhecimento o mais *open source* possível, com uma visão tradicional, engraçada e detalhada:
+Athena's Library exists to make knowledge as *open source* as possible, with a traditional, funny and detailed approach:
 
-- **Aberta:** todo livro pode ser lido, baixado, copiado, traduzido e adaptado de graça, nos termos da licença Apache-2.0.
-- **Tradicional:** cada guia ensina como os bons livros sempre ensinaram, do fundamento ao domínio, com ordem, exercícios e paciência.
-- **Engraçada:** quem ri do erro volta a tentar. O humor está nos títulos, nos exemplos e nas explicações, sem tomar o lugar do conteúdo.
-- **Detalhada:** nenhum passo é tratado como óbvio. O leitor começa do zero e encontra a explicação inteira.
+- **Open:** every book can be read, downloaded, copied, translated and adapted free of charge, under the terms of the Apache-2.0 license.
+- **Traditional:** each guide teaches the way good books always have, from the foundations to mastery, with order, exercises and patience.
+- **Funny:** people who laugh at a mistake try again. The humor is in the titles, the examples and the explanations, and it never takes the place of the content.
+- **Detailed:** no step is treated as obvious. Readers start from zero and find the whole explanation.
 
-## Por que projetos assim importam
+## Why projects like this matter
 
-Aprender ainda depende demais de quanto se pode pagar e de que língua se fala. Boa parte do material técnico sai primeiro em inglês, e às vezes só em inglês. Um livro aberto, na língua de quem lê, tira essas duas barreiras do caminho.
+Learning still depends too much on how much you can pay and which language you speak. Much technical material comes out in English first, and sometimes only in English. An open book, in the reader's own language, takes both barriers out of the way.
 
-O conhecimento aberto também dura mais. Um arquivo que qualquer pessoa pode guardar, copiar e melhorar não depende de uma assinatura, de uma plataforma ou de uma editora para continuar existindo. Um professor pode adaptá-lo à turma, uma comunidade pode traduzi-lo, e um estudante sem internet em casa pode levá-lo consigo.
+Open knowledge also lasts longer. A file that anyone can keep, copy and improve doesn't need a subscription, a platform or a publisher to go on existing. A teacher can adapt it for a class, a community can translate it, and a student with no internet at home can take it along.
 
-E ele melhora com o uso. Se você encontrar um erro ou uma tradução que soe estranha na sua língua, [conte para nós](https://github.com/RegulusAnon/Athenas-Library/issues): cada correção serve a todos os próximos leitores.
+And it gets better with use. If you find a mistake, or a translation that sounds odd in your language, [let us know](https://github.com/RegulusAnon/Athenas-Library/issues): every correction helps all the readers who come next.
 
-## 🧭 Índice
+## 🧭 Contents
 
-Abra a lista de um livro e clique num idioma para ler o PDF aqui mesmo, no GitHub. A pasta do livro tem também os links de download.
+Open a book's list and click a language to read the PDF right here on GitHub. The book's folder also has the download links.
 
-- 💻 **Programação:** ☕ [Java](Java/README.md) · 🧱 [HTML](HTML/README.md) · 🟨 [JavaScript](JavaScript/README.md) · ⚙️ [C](C/README.md) · 🚀 [C++](C%2B%2B/README.md) · 🗄️ [SQL](SQL/README.md) · 🔌 [Arduino](Arduino/README.md) · 🐍 [Python](Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Lógica, LLMs e agentes (Guia do Claudão)](O%20Guia%20do%20Claud%C3%A3o/README.md)
-- 🗣️ **Aprender idiomas:** 🥐 [Francês <img src="readmes/bandeiras/fr.svg" width="20" alt="">](French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Português para estrangeiros <img src="readmes/bandeiras/br.svg" width="20" alt="">](Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Espanhol para estrangeiros <img src="readmes/bandeiras/es.svg" width="20" alt="">](Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russo para estrangeiros <img src="readmes/bandeiras/ru.svg" width="20" alt="">](Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Grego para estrangeiros <img src="readmes/bandeiras/gr.svg" width="20" alt="">](Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latim <img src="readmes/bandeiras/va.svg" width="20" alt="">](Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Africâner para estrangeiros <img src="readmes/bandeiras/af-vryheidsvlag.png" width="20" alt="">](Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Aramaico <img src="readmes/bandeiras/arameu-siriaca.svg" width="20" alt="">](Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [Catalão para estrangeiros <img src="readmes/bandeiras/es-ct.svg" width="20" alt="">](Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [Manchu <img src="readmes/bandeiras/qing.svg" width="20" alt="">](Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [Holandês para estrangeiros <img src="readmes/bandeiras/nl.svg" width="20" alt="">](Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [Italiano para estrangeiros <img src="readmes/bandeiras/it.svg" width="20" alt="">](Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [Chinês simplificado para estrangeiros <img src="readmes/bandeiras/cn.svg" width="20" alt="">](Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [Alemão para estrangeiros <img src="readmes/bandeiras/de.svg" width="20" alt="">](German%20language%20Guides%20by%20Athena/README.md) · 🫖 [Inglês britânico para estrangeiros <img src="readmes/bandeiras/gb.svg" width="20" alt="">](British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [Hebraico <img src="readmes/bandeiras/il.svg" width="20" alt="">](Hebrew%20language%20Guides%20by%20Athena/README.md)
+- 💻 **Programming:** ☕ [Java](Java/README.md) · 🧱 [HTML](HTML/README.md) · 🟨 [JavaScript](JavaScript/README.md) · ⚙️ [C](C/README.md) · 🚀 [C++](C%2B%2B/README.md) · 🗄️ [SQL](SQL/README.md) · 🔌 [Arduino](Arduino/README.md) · 🐍 [Python](Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logic, LLMs and agents (Mr. Claude's Guide for Young Programmers)](O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 🗣️ **Learning languages:** 🥐 [French <img src="readmes/bandeiras/fr.svg" width="20" alt="">](French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portuguese for foreigners <img src="readmes/bandeiras/br.svg" width="20" alt="">](Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spanish for foreigners <img src="readmes/bandeiras/es.svg" width="20" alt="">](Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russian for foreigners <img src="readmes/bandeiras/ru.svg" width="20" alt="">](Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Greek for foreigners <img src="readmes/bandeiras/gr.svg" width="20" alt="">](Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latin <img src="readmes/bandeiras/va.svg" width="20" alt="">](Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Afrikaans for foreigners <img src="readmes/bandeiras/af-vryheidsvlag.png" width="20" alt="">](Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Aramaic <img src="readmes/bandeiras/arameu-siriaca.svg" width="20" alt="">](Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [Catalan for foreigners <img src="readmes/bandeiras/es-ct.svg" width="20" alt="">](Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [Manchu <img src="readmes/bandeiras/qing.svg" width="20" alt="">](Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [Dutch for foreigners <img src="readmes/bandeiras/nl.svg" width="20" alt="">](Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [Italian for foreigners <img src="readmes/bandeiras/it.svg" width="20" alt="">](Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [Simplified Chinese for foreigners <img src="readmes/bandeiras/cn.svg" width="20" alt="">](Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [German for foreigners <img src="readmes/bandeiras/de.svg" width="20" alt="">](German%20language%20Guides%20by%20Athena/README.md) · 🫖 [British English for foreigners <img src="readmes/bandeiras/gb.svg" width="20" alt="">](British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [Hebrew <img src="readmes/bandeiras/il.svg" width="20" alt="">](Hebrew%20language%20Guides%20by%20Athena/README.md)
 
 <details>
-<summary>🌐 Read this page in other languages · Leia esta página em outras línguas</summary>
+<summary>🌐 Read this page in other languages</summary>
 
-- [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">](readmes/README.en.md)
+- [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">](readmes/README.pt-BR.md)
 - [Español <img src="readmes/bandeiras/es.svg" width="20" alt="">](readmes/README.es.md)
 - [Français <img src="readmes/bandeiras/fr.svg" width="20" alt="">](readmes/README.fr.md)
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">](readmes/README.de.md)
@@ -115,14 +115,14 @@ Abra a lista de um livro e clique num idioma para ler o PDF aqui mesmo, no GitHu
 
 </details>
 
-## 💻 Programação
+## 💻 Programming
 
-### [Leve o Casaco e o try-catch](Java/README.md)
+### [Take Your Coat and Your try-catch](Java/README.md)
 
-Guia completo de Java em dois anos, do primeiro “Olá, mundo!” à vida profissional.
+A complete two-year guide to Java, from your first “Hello, world!” to professional life.
 
 <details>
-<summary>📖 Edições por idioma (25)</summary>
+<summary>📖 Editions by language (25)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Leve o Casaco e o try-catch](Java/Leve%20o%20Casaco%20e%20o%20try-catch%20-%20Guia%20de%20Java%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Take Your Coat and Your try-catch](Java/Take%20Your%20Coat%20and%20Your%20try-catch%20%28en%29.pdf)
@@ -152,12 +152,12 @@ Guia completo de Java em dois anos, do primeiro “Olá, mundo!” à vida profi
 
 </details>
 
-### [Nem Tudo na Vida É `<div>`](HTML/README.md)
+### [HTML](HTML/README.md)
 
-Guia de HTML em dois anos, do primeiro parágrafo ao nível profissional.
+A two-year guide to HTML, from absolute zero to professional level.
 
 <details>
-<summary>📖 Edições por idioma (11)</summary>
+<summary>📖 Editions by language (11)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Nem Tudo na Vida É `<div>`](HTML/Nem%20Tudo%20na%20Vida%20%C3%89%20uma%20div%20-%20Guia%20de%20HTML%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">: Das Leben ist kein `<div>` - HTML-Leitfaden für 2 Jahre](HTML/Das%20Leben%20ist%20kein%20div%20-%20HTML-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -173,12 +173,12 @@ Guia de HTML em dois anos, do primeiro parágrafo ao nível profissional.
 
 </details>
 
-### [undefined Não É Resposta](JavaScript/README.md)
+### [undefined Is Not an Answer](JavaScript/README.md)
 
-Guia de JavaScript em dois anos, do zero absoluto ao nível profissional.
+A two-year guide to JavaScript, from absolute zero to professional level.
 
 <details>
-<summary>📖 Edições por idioma (25)</summary>
+<summary>📖 Editions by language (25)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta](JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer](JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
@@ -208,12 +208,12 @@ Guia de JavaScript em dois anos, do zero absoluto ao nível profissional.
 
 </details>
 
-### [Falha de Segmentação Não É Falha de Caráter](C/README.md)
+### [A Segmentation Fault Is Not a Character Flaw](C/README.md)
 
-Guia de C em 24 meses.
+A 24-month guide to C.
 
 <details>
-<summary>📖 Edições por idioma (25)</summary>
+<summary>📖 Editions by language (25)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
@@ -243,12 +243,12 @@ Guia de C em 24 meses.
 
 </details>
 
-### [Sem Vazar Memória Nem Lágrimas](C%2B%2B/README.md)
+### [Leak No Memory, Shed No Tears](C%2B%2B/README.md)
 
-O guia completo de C++ em 24 meses, do primeiro ponto e vírgula ao nível profissional.
+The complete 24-month guide to C++, from your first semicolon to professional level.
 
 <details>
-<summary>📖 Edições por idioma (25)</summary>
+<summary>📖 Editions by language (25)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
@@ -278,12 +278,12 @@ O guia completo de C++ em 24 meses, do primeiro ponto e vírgula ao nível profi
 
 </details>
 
-### [DELETE Sem WHERE, Nem Pensar](SQL/README.md)
+### [SQL](SQL/README.md)
 
-Guia de SQL em dois anos, do primeiro `SELECT` ao trabalho profissional com PostgreSQL.
+A two-year guide to SQL, from absolute zero to professional level.
 
 <details>
-<summary>📖 Edições por idioma (11)</summary>
+<summary>📖 Editions by language (11)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">: DELETE ohne WHERE? Kommt nicht in die Tüte - SQL-Leitfaden für 2 Jahre](SQL/DELETE%20ohne%20WHERE%2C%20kommt%20nicht%20in%20die%20T%C3%BCte%20-%20SQL-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -299,12 +299,12 @@ Guia de SQL em dois anos, do primeiro `SELECT` ao trabalho profissional com Post
 
 </details>
 
-### [Está Vivo! E o GND, Você Ligou?](Arduino/README.md)
+### [Arduino](Arduino/README.md)
 
-Guia de Arduino em dois anos, do primeiro LED aos projetos profissionais.
+A two-year guide to Arduino, from absolute zero to professional level.
 
 <details>
-<summary>📖 Edições por idioma (11)</summary>
+<summary>📖 Editions by language (11)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Está Vivo! E o GND, Você Ligou?](Arduino/Est%C3%A1%20Vivo%21%20E%20o%20GND%2C%20Voc%C3%AA%20Ligou%20-%20Guia%20de%20Arduino%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">: Es lebt! Und hast du GND angeschlossen? - Arduino-Leitfaden für 2 Jahre](Arduino/Es%20lebt%21%20Und%20hast%20du%20GND%20angeschlossen%20-%20Arduino-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -320,12 +320,12 @@ Guia de Arduino em dois anos, do primeiro LED aos projetos profissionais.
 
 </details>
 
-### [Python do Zero Absoluto](Python%20do%20Zero%20Absoluto/README.md)
+### [Python from Absolute Zero - The Giant Guide](Python%20do%20Zero%20Absoluto/README.md)
 
-O guia gigante, engraçado e direto para quem nunca viu um código na vida.
+The giant, funny, straight-to-the-point guide for people who have never seen code in their lives.
 
 <details>
-<summary>📖 Edições por idioma (25)</summary>
+<summary>📖 Editions by language (25)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Python do Zero Absoluto](Python%20do%20Zero%20Absoluto/Python%20do%20Zero%20Absoluto%20-%20O%20Guia%20Gigante%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Python from Absolute Zero - The Giant Guide](Python%20do%20Zero%20Absoluto/Python%20from%20Absolute%20Zero%20-%20The%20Giant%20Guide%20%28en%29.pdf)
@@ -355,12 +355,12 @@ O guia gigante, engraçado e direto para quem nunca viu um código na vida.
 
 </details>
 
-### [O Guia do Claudão para jovens programadores](O%20Guia%20do%20Claud%C3%A3o/README.md)
+### [Mr. Claude's Guide for Young Programmers](O%20Guia%20do%20Claud%C3%A3o/README.md)
 
-Da lógica de programação a LLMs e agentes em 24 meses.
+From programming logic to LLMs and agents in 24 months.
 
 <details>
-<summary>📖 Edições por idioma (25)</summary>
+<summary>📖 Editions by language (25)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
@@ -390,14 +390,14 @@ Da lógica de programação a LLMs e agentes em 24 meses.
 
 </details>
 
-## 🗣️ Aprender idiomas
+## 🗣️ Learning languages
 
-### [Guias de francês](French%20language%20Guides%20by%20Athena/README.md)
+### [French guides](French%20language%20Guides%20by%20Athena/README.md)
 
-Francês do primeiro *bonjour* ao C2, com uma edição própria para falantes de cada idioma.
+French from the first *bonjour* to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (22)</summary>
+<summary>📖 Editions by language (22)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
@@ -424,12 +424,12 @@ Francês do primeiro *bonjour* ao C2, com uma edição própria para falantes de
 
 </details>
 
-### [Guias de português para estrangeiros](Portuguese%20language%20Guides%20by%20Athena/README.md)
+### [Portuguese guides for foreigners](Portuguese%20language%20Guides%20by%20Athena/README.md)
 
-Português do primeiro *oi* ao C2, com uma edição própria para falantes de cada idioma.
+Portuguese from the first *oi* to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (16)</summary>
+<summary>📖 Editions by language (16)</summary>
 
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="readmes/bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -450,12 +450,12 @@ Português do primeiro *oi* ao C2, com uma edição própria para falantes de ca
 
 </details>
 
-### [Guias de espanhol para estrangeiros](Spanish%20language%20Guides%20by%20Athena/README.md)
+### [Spanish guides for foreigners](Spanish%20language%20Guides%20by%20Athena/README.md)
 
-Espanhol do zero ao C2, com uma edição própria para falantes de cada idioma.
+Spanish from zero to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (15)</summary>
+<summary>📖 Editions by language (15)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -475,12 +475,12 @@ Espanhol do zero ao C2, com uma edição própria para falantes de cada idioma.
 
 </details>
 
-### [Guias de russo para estrangeiros](Russian%20language%20Guides%20by%20Athena/README.md)
+### [Russian guides for foreigners](Russian%20language%20Guides%20by%20Athena/README.md)
 
-Russo do zero ao C2, com uma edição própria para falantes de cada idioma.
+Russian from zero to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (19)</summary>
+<summary>📖 Editions by language (19)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -504,12 +504,12 @@ Russo do zero ao C2, com uma edição própria para falantes de cada idioma.
 
 </details>
 
-### [Guias de grego para estrangeiros](Greek%20language%20Guides%20by%20Athena/README.md)
+### [Greek guides for foreigners](Greek%20language%20Guides%20by%20Athena/README.md)
 
-Grego do zero ao C2, com uma edição própria para falantes de cada idioma.
+Greek from zero to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (24)</summary>
+<summary>📖 Editions by language (24)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
@@ -538,12 +538,12 @@ Grego do zero ao C2, com uma edição própria para falantes de cada idioma.
 
 </details>
 
-### [Guias de latim](Latin%20language%20Guides%20by%20Athena/README.md)
+### [Latin guides](Latin%20language%20Guides%20by%20Athena/README.md)
 
-Latim clássico do zero a Virgílio, com uma edição própria para falantes de cada idioma.
+Classical Latin from zero to Virgil, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (26)</summary>
+<summary>📖 Editions by language (26)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
@@ -574,12 +574,12 @@ Latim clássico do zero a Virgílio, com uma edição própria para falantes de 
 
 </details>
 
-### [Guias de africâner para estrangeiros](Afrikaans%20language%20Guides%20by%20Athena/README.md)
+### [Afrikaans guides for foreigners](Afrikaans%20language%20Guides%20by%20Athena/README.md)
 
-Africâner do primeiro *goeiemôre* ao último *ja-nee*, com uma edição própria para falantes de cada idioma.
+Afrikaans from the first *goeiemôre* to the last *ja-nee*, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (26)</summary>
+<summary>📖 Editions by language (26)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Não Sei Não, Mas Vou Aprender](Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: I Don’t Know Nothing (Yet)](Afrikaans%20language%20Guides%20by%20Athena/I%20Don%27t%20Know%20Nothing%20%28Yet%29%20%28en%29.pdf)
@@ -610,12 +610,12 @@ Africâner do primeiro *goeiemôre* ao último *ja-nee*, com uma edição própr
 
 </details>
 
-### [Guias de aramaico](Aramaic%20language%20Guides%20by%20Athena/README.md)
+### [Aramaic guides](Aramaic%20language%20Guides%20by%20Athena/README.md)
 
-Siríaco clássico da primeira letra às páginas inteiras, depois o aramaico de Daniel e Esdras, com uma edição própria para falantes de cada idioma. Gratuito, só para uso sem fins lucrativos.
+Classical Syriac from the first letter to whole pages, then the Aramaic of Daniel and Ezra, with its own edition for speakers of each language. Free, for non-profit use only.
 
 <details>
-<summary>📖 Edições por idioma (16)</summary>
+<summary>📖 Editions by language (16)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Edessa, e Quem Tem Garganta Chega Antes](Aramaic%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Edessa%2C%20e%20Quem%20Tem%20Garganta%20Chega%20Antes%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: The Writing on the Wall, and How to Actually Read It](Aramaic%20language%20Guides%20by%20Athena/The%20Writing%20on%20the%20Wall%2C%20and%20How%20to%20Actually%20Read%20It%20%28en%29.pdf)
@@ -636,12 +636,12 @@ Siríaco clássico da primeira letra às páginas inteiras, depois o aramaico de
 
 </details>
 
-### [Guias de catalão para estrangeiros](Catalan%20language%20Guides%20by%20Athena/README.md)
+### [Catalan guides for foreigners](Catalan%20language%20Guides%20by%20Athena/README.md)
 
-Catalão do primeiro *bon dia* ao último *Déu n’hi do*, com uma edição própria para falantes de cada idioma.
+Catalan from the first *bon dia* to the last *Déu n’hi do*, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (22)</summary>
+<summary>📖 Editions by language (22)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Nem Espanhol, Nem Francês, Muito Pelo Contrário](Catalan%20language%20Guides%20by%20Athena/Nem%20Espanhol%2C%20Nem%20Franc%C3%AAs%2C%20Muito%20Pelo%20Contr%C3%A1rio%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Going, Going, Went](Catalan%20language%20Guides%20by%20Athena/Going%2C%20Going%2C%20Went%20%28en%29.pdf)
@@ -668,12 +668,12 @@ Catalão do primeiro *bon dia* ao último *Déu n’hi do*, com uma edição pr�
 
 </details>
 
-### [Guias de manchu](Manchu%20language%20Guides%20by%20Athena/README.md)
+### [Manchu guides](Manchu%20language%20Guides%20by%20Athena/README.md)
 
-Manchu do primeiro traço vertical a um relatório de 1779 para o imperador, com uma edição própria para falantes de cada idioma.
+Manchu from the first vertical stroke to a 1779 report to the emperor, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (24)</summary>
+<summary>📖 Editions by language (24)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Leia-me de Cima a Baixo](Manchu%20language%20Guides%20by%20Athena/Leia-me%20de%20Cima%20a%20Baixo%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Mind Your Ps and Qings](Manchu%20language%20Guides%20by%20Athena/Mind%20Your%20Ps%20and%20Qings%20%28en%29.pdf)
@@ -702,12 +702,12 @@ Manchu do primeiro traço vertical a um relatório de 1779 para o imperador, com
 
 </details>
 
-### [Guias de holandês para estrangeiros](Dutch%20language%20Guides%20by%20Athena/README.md)
+### [Dutch guides for foreigners](Dutch%20language%20Guides%20by%20Athena/README.md)
 
-Holandês do primeiro *goedemorgen* ao último *gezellig*, com uma edição própria para falantes de cada idioma.
+Dutch from the first *goedemorgen* to the last *gezellig*, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (38)</summary>
+<summary>📖 Editions by language (38)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: O Holandês Voador e o Aluno Pedalante](Dutch%20language%20Guides%20by%20Athena/O%20Holand%C3%AAs%20Voador%20e%20o%20Aluno%20Pedalante%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: It’s All Double Dutch (Until Chapter 9)](Dutch%20language%20Guides%20by%20Athena/It%E2%80%99s%20All%20Double%20Dutch%20%28Until%20Chapter%209%29%20%28en%29.pdf)
@@ -750,12 +750,12 @@ Holandês do primeiro *goedemorgen* ao último *gezellig*, com uma edição pró
 
 </details>
 
-### [Guias de italiano para estrangeiros](Italian%20language%20Guides%20by%20Athena/README.md)
+### [Italian guides for foreigners](Italian%20language%20Guides%20by%20Athena/README.md)
 
-Italiano do primeiro *buongiorno* ao último *magari*, com uma edição própria para falantes de cada idioma.
+Italian from the first *buongiorno* to the last *magari*, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (38)</summary>
+<summary>📖 Editions by language (38)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Esquisito É Elogio](Italian%20language%20Guides%20by%20Athena/Esquisito%20%C3%89%20Elogio%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Pepperoni Is a Vegetable](Italian%20language%20Guides%20by%20Athena/Pepperoni%20Is%20a%20Vegetable%20%28en%29.pdf)
@@ -798,12 +798,12 @@ Italiano do primeiro *buongiorno* ao último *magari*, com uma edição própria
 
 </details>
 
-### [Guias de chinês simplificado para estrangeiros](Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md)
+### [Simplified Chinese guides for foreigners](Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md)
 
-Chinês (mandarim, em caracteres simplificados) do primeiro *nǐ hǎo* ao último *màn zǒu*, com uma edição própria para falantes de cada idioma.
+Chinese (Mandarin, in simplified characters) from the first *nǐ hǎo* to the last *màn zǒu*, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (37)</summary>
+<summary>📖 Editions by language (37)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Perdi o Tom e Chamei Minha Mãe de Cavalo](Simplified%20Chinese%20language%20Guides%20by%20Athena/Perdi%20o%20Tom%20e%20Chamei%20Minha%20M%C3%A3e%20de%20Cavalo%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: I Called My Mom a Horse](Simplified%20Chinese%20language%20Guides%20by%20Athena/I%20Called%20My%20Mom%20a%20Horse%20%28en%29.pdf)
@@ -845,12 +845,12 @@ Chinês (mandarim, em caracteres simplificados) do primeiro *nǐ hǎo* ao últim
 
 </details>
 
-### [Guias de alemão para estrangeiros](German%20language%20Guides%20by%20Athena/README.md)
+### [German guides for foreigners](German%20language%20Guides%20by%20Athena/README.md)
 
-Alemão do primeiro *guten Tag* ao último *doch*, com uma edição própria para falantes de cada idioma.
+German from the first *guten Tag* to the last *doch*, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (22)</summary>
+<summary>📖 Editions by language (22)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Calma, que o Verbo Já Vem](German%20language%20Guides%20by%20Athena/Calma%2C%20que%20o%20Verbo%20J%C3%A1%20Vem%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Please Remain Seated Until the Verb Arrives](German%20language%20Guides%20by%20Athena/Please%20Remain%20Seated%20Until%20the%20Verb%20Arrives%20%28en%29.pdf)
@@ -877,12 +877,12 @@ Alemão do primeiro *guten Tag* ao último *doch*, com uma edição própria par
 
 </details>
 
-### [Guias de inglês britânico para estrangeiros](British%20English%20language%20Guides%20by%20Athena/README.md)
+### [British English guides for foreigners](British%20English%20language%20Guides%20by%20Athena/README.md)
 
-Inglês britânico do primeiro *good morning* ao último *sorry*, com uma edição própria para falantes de cada idioma.
+British English from the first *good morning* to the last *sorry*, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (22)</summary>
+<summary>📖 Editions by language (22)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Inglês de Mindinho em Pé](British%20English%20language%20Guides%20by%20Athena/Ingl%C3%AAs%20de%20Mindinho%20em%20P%C3%A9%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: You Were Doing So Well Until 1776](British%20English%20language%20Guides%20by%20Athena/You%20Were%20Doing%20So%20Well%20Until%201776%20%28en%29.pdf)
@@ -909,12 +909,12 @@ Inglês britânico do primeiro *good morning* ao último *sorry*, com uma ediç�
 
 </details>
 
-### [Guias de hebraico](Hebrew%20language%20Guides%20by%20Athena/README.md)
+### [Hebrew guides](Hebrew%20language%20Guides%20by%20Athena/README.md)
 
-Hebraico moderno da letra álefe à manchete do jornal e, de lá, de volta à Bíblia no original, com uma edição própria para falantes de cada idioma.
+Modern Hebrew from the letter alef to the newspaper headline, and back to the Bible in the original, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Edições por idioma (18)</summary>
+<summary>📖 Editions by language (18)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Quarenta Anos no Deserto e Nenhum Dicionário](Hebrew%20language%20Guides%20by%20Athena/Quarenta%20Anos%20no%20Deserto%20e%20Nenhum%20Dicion%C3%A1rio%20%28pt-BR%29.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Even Moses Stuttered](Hebrew%20language%20Guides%20by%20Athena/Even%20Moses%20Stuttered%20%28en%29.pdf)
@@ -937,8 +937,8 @@ Hebraico moderno da letra álefe à manchete do jornal e, de lá, de volta à B�
 
 </details>
 
-## Licença
+## License
 
-Distribuído sob a licença [Apache-2.0](LICENSE).
+Distributed under the [Apache-2.0](LICENSE) license.
 
 Athena Ergane
