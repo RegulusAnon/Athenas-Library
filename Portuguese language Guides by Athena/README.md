@@ -23,6 +23,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [这串葡萄不酸](%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf) | 189 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [呢抽葡萄唔酸](%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf) | 171 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf) |
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [「パン」だけは知っている](Pan-dake-wa-shitte-iru.pdf) | 243 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf) |
+| 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [빵에서 사우다지까지](%EB%B9%B5%EC%97%90%EC%84%9C%20%EC%82%AC%EC%9A%B0%EB%8B%A4%EC%A7%80%EA%B9%8C%EC%A7%80%20%28ko%29.pdf) | 174 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/%EB%B9%B5%EC%97%90%EC%84%9C%20%EC%82%AC%EC%9A%B0%EB%8B%A4%EC%A7%80%EA%B9%8C%EC%A7%80%20%28ko%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
