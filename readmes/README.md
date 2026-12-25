@@ -23,7 +23,7 @@
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">](README.az.md)
 - [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">](README.id.md)
-- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">](README.vi.md)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">](README.vi.md)
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">](README.sw.md)
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)

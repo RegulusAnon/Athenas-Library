@@ -26,7 +26,7 @@
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">](README.az.md)
 - [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">](README.id.md)
-- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">](README.vi.md)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">](README.vi.md)
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">](README.sw.md)
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
@@ -100,7 +100,7 @@
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">](README.tr.md)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">](README.az.md)
 - [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">](README.id.md)
-- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">](README.vi.md)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">](README.vi.md)
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">](README.sw.md)
 - [العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">](README.ar.md)
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
@@ -349,7 +349,7 @@
 ২৪ মাসে প্রোগ্রামিংয়ের যুক্তি থেকে LLM ও এজেন্ট পর্যন্ত।
 
 <details>
-<summary>📖 ভাষা অনুযায়ী সংস্করণ (24)</summary>
+<summary>📖 ভাষা অনুযায়ী সংস্করণ (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
@@ -367,6 +367,7 @@
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Гид господина Клода для юных программистов](../O%20Guia%20do%20Claud%C3%A3o/%D0%93%D0%B8%D0%B4%20%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%20%D0%9A%D0%BB%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%BE%D0%B2%20%28ru%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Claude Bey’in Genç Programcılar İçin Rehberi](../O%20Guia%20do%20Claud%C3%A3o/Claude%20Bey%E2%80%99in%20Gen%C3%A7%20Programc%C4%B1lar%20%C4%B0%C3%A7in%20Rehberi%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Klod müəllimin bələdçisi](../O%20Guia%20do%20Claud%C3%A3o/Klod%20m%C3%BC%C9%99llimin%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Cẩm nang của bác Claude dành cho lập trình viên trẻ](../O%20Guia%20do%20Claud%C3%A3o/C%E1%BA%A9m%20nang%20c%E1%BB%A7a%20b%C3%A1c%20Claude%20d%C3%A0nh%20cho%20l%E1%BA%ADp%20tr%C3%ACnh%20vi%C3%AAn%20tr%E1%BA%BB%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: راهنمای شاه کلود برای برنامه‌نویسان جوان⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B4%D8%A7%D9%87%20%DA%A9%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86%20%D8%AC%D9%88%D8%A7%D9%86%20%28fa%29.pdf)
@@ -538,7 +539,7 @@
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Roma Bir Günde Çekilmedi](../Latin%20language%20Guides%20by%20Athena/Roma%20Bir%20G%C3%BCnde%20%C3%87ekilmedi%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Bütün yollar Romaya aparır, bu yol isə altı haldan keçir](../Latin%20language%20Guides%20by%20Athena/B%C3%BCt%C3%BCn%20yollar%20Romaya%20apar%C4%B1r%2C%20bu%20yol%20is%C9%99%20alt%C4%B1%20haldan%20ke%C3%A7ir%20%28az%29.pdf)
 - [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Banyak Jalan Menuju Roma, Semuanya Lewat Deklinasi](../Latin%20language%20Guides%20by%20Athena/Banyak%20Jalan%20Menuju%20Roma%2C%20Semuanya%20Lewat%20Deklinasi%20%28id%29.pdf)
-- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">: Đường nào cũng về La Mã, mà đường này có tới sáu cách](../Latin%20language%20Guides%20by%20Athena/%C4%90%C6%B0%E1%BB%9Dng%20n%C3%A0o%20c%C5%A9ng%20v%E1%BB%81%20La%20M%C3%A3%2C%20m%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20n%C3%A0y%20c%C3%B3%20t%E1%BB%9Bi%20s%C3%A1u%20c%C3%A1ch%20%28vi%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Đường nào cũng về La Mã, mà đường này có tới sáu cách](../Latin%20language%20Guides%20by%20Athena/%C4%90%C6%B0%E1%BB%9Dng%20n%C3%A0o%20c%C5%A9ng%20v%E1%BB%81%20La%20M%C3%A3%2C%20m%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20n%C3%A0y%20c%C3%B3%20t%E1%BB%9Bi%20s%C3%A1u%20c%C3%A1ch%20%28vi%29.pdf)
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Njia Zote Huelekea Roma, Hii Ina Ngeli Tano](../Latin%20language%20Guides%20by%20Athena/Njia%20Zote%20Huelekea%20Roma%2C%20Hii%20Ina%20Ngeli%20Tano%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: كل الطرق تؤدي إلى روما، إلا الممنوع من الصرف⁩](../Latin%20language%20Guides%20by%20Athena/%D9%83%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%AA%D8%A4%D8%AF%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%B1%D9%88%D9%85%D8%A7%D8%8C%20%D8%A5%D9%84%D8%A7%20%D8%A7%D9%84%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D8%B1%D9%81%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: همهٔ راه‌ها به روم ختم می‌شود، بعد از صرف فعل⁩](../Latin%20language%20Guides%20by%20Athena/%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20%D8%B1%D9%88%D9%85%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%D8%8C%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D8%B5%D8%B1%D9%81%20%D9%81%D8%B9%D9%84%20%28fa%29.pdf)
@@ -573,7 +574,7 @@
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Bir Nie’nin Nesi Var, İki Nie’nin Sesi Var](../Afrikaans%20language%20Guides%20by%20Athena/Bir%20Nie%E2%80%99nin%20Nesi%20Var%2C%20%C4%B0ki%20Nie%E2%80%99nin%20Sesi%20Var%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Tək Nie-dən Səs Çıxmaz](../Afrikaans%20language%20Guides%20by%20Athena/T%C9%99k%20Nie-d%C9%99n%20S%C9%99s%20%C3%87%C4%B1xmaz%20%28az%29.pdf)
 - [Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Dari Pisang ke Piesang](../Afrikaans%20language%20Guides%20by%20Athena/Dari%20Pisang%20ke%20Piesang%20%28id%29.pdf)
-- [Tiếng Việt <img src="bandeiras/vn.svg" width="20" alt="">: Đã Nie Thì Nie Cho Trót](../Afrikaans%20language%20Guides%20by%20Athena/%C4%90%C3%A3%20Nie%20Th%C3%AC%20Nie%20Cho%20Tr%C3%B3t%20%28vi%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Đã Nie Thì Nie Cho Trót](../Afrikaans%20language%20Guides%20by%20Athena/%C4%90%C3%A3%20Nie%20Th%C3%AC%20Nie%20Cho%20Tr%C3%B3t%20%28vi%29.pdf)
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Haba na Haba, Nie na Nie](../Afrikaans%20language%20Guides%20by%20Athena/Haba%20na%20Haba%2C%20Nie%20na%20Nie%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: لا مرّتين، وأهلًا ألف مرّة⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D9%84%D8%A7%20%D9%85%D8%B1%D9%91%D8%AA%D9%8A%D9%86%D8%8C%20%D9%88%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%A3%D9%84%D9%81%20%D9%85%D8%B1%D9%91%D8%A9%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: تا دو نشه، nie نشه⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D8%AA%D8%A7%20%D8%AF%D9%88%20%D9%86%D8%B4%D9%87%D8%8C%20nie%20%D9%86%D8%B4%D9%87%20%28fa%29.pdf)
