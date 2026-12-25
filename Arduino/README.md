@@ -23,6 +23,6 @@ Edições nesta pasta: 11
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [佢生勾勾呀！GND 駁咗未 - 兩年 Arduino 指南](%E4%BD%A2%E7%94%9F%E5%8B%BE%E5%8B%BE%E5%91%80%EF%BC%81GND%20%E9%A7%81%E5%92%97%E6%9C%AA%20-%20%E5%85%A9%E5%B9%B4%20Arduino%20%E6%8C%87%E5%8D%97%20%28yue%29.pdf) | 214 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Arduino/%E4%BD%A2%E7%94%9F%E5%8B%BE%E5%8B%BE%E5%91%80%EF%BC%81GND%20%E9%A7%81%E5%92%97%E6%9C%AA%20-%20%E5%85%A9%E5%B9%B4%20Arduino%20%E6%8C%87%E5%8D%97%20%28yue%29.pdf) |
 | 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [살아 있다! 근데 GND는 연결했어 - 2년 아두이노 안내서](%EC%82%B4%EC%95%84%20%EC%9E%88%EB%8B%A4%21%20%EA%B7%BC%EB%8D%B0%20GND%EB%8A%94%20%EC%97%B0%EA%B2%B0%ED%96%88%EC%96%B4%20-%202%EB%85%84%20%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8%20%EC%95%88%EB%82%B4%EC%84%9C%20%28ko%29.pdf) | 219 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Arduino/%EC%82%B4%EC%95%84%20%EC%9E%88%EB%8B%A4%21%20%EA%B7%BC%EB%8D%B0%20GND%EB%8A%94%20%EC%97%B0%EA%B2%B0%ED%96%88%EC%96%B4%20-%202%EB%85%84%20%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8%20%EC%95%88%EB%82%B4%EC%84%9C%20%28ko%29.pdf) |
 
-[Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
+[Voltar à biblioteca](../readmes/README.pt-BR.md) · Licença [Apache-2.0](../LICENSE)
 
 Athena Ergane
