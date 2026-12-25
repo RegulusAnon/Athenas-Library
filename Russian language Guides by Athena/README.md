@@ -26,6 +26,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [四聲換六格](Si-sheng-huan-liu-ge.pdf) | 217 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [九聲換六格](%E4%B9%9D%E8%81%B2%E6%8F%9B%E5%85%AD%E6%A0%BC%20%28yue%29.pdf) | 193 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/%E4%B9%9D%E8%81%B2%E6%8F%9B%E5%85%AD%E6%A0%BC%20%28yue%29.pdf) |
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [てにをは、ロシアへ行く](Te-ni-wo-ha-Roshia-e-iku.pdf) | 224 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/Te-ni-wo-ha-Roshia-e-iku.pdf) |
+| 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [격이 다르다, 그것도 여섯 번](%EA%B2%A9%EC%9D%B4%20%EB%8B%A4%EB%A5%B4%EB%8B%A4%2C%20%EA%B7%B8%EA%B2%83%EB%8F%84%20%EC%97%AC%EC%84%AF%20%EB%B2%88%20%28ko%29.pdf) | 203 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/%EA%B2%A9%EC%9D%B4%20%EB%8B%A4%EB%A5%B4%EB%8B%A4%2C%20%EA%B7%B8%EA%B2%83%EB%8F%84%20%EC%97%AC%EC%84%AF%20%EB%B2%88%20%28ko%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
