@@ -75,7 +75,7 @@
 افتح قائمة أي كتاب وانقر لغةً لتقرأ ملف PDF هنا مباشرة على GitHub. وفي مجلد الكتاب روابط التنزيل أيضًا.
 
 - ‏💻 **البرمجة:** ☕ [⁦Java⁩](../Java/README.md) · 🧱 [⁦HTML⁩](../HTML/README.md) · 🟨 [⁦JavaScript⁩](../JavaScript/README.md) · ⚙️ [⁦C⁩](../C/README.md) · 🚀 [⁦C++⁩](../C%2B%2B/README.md) · 🗄️ [⁦SQL⁩](../SQL/README.md) · 🔌 [⁦Arduino⁩](../Arduino/README.md) · 🐍 [⁦Python⁩](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [المنطق والنماذج اللغوية الكبيرة (LLM) والوكلاء (دليل الشيخ كلود للمبرمجين الشباب)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- ‏🗣️ **تعلّم اللغات:** 🥐 [الفرنسية <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [البرتغالية للأجانب <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [الإسبانية للأجانب <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [الروسية للأجانب <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [اليونانية للأجانب <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [اللاتينية <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [الأفريكانية للأجانب <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [الآرامية <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [الكتالانية للأجانب <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md)
+- ‏🗣️ **تعلّم اللغات:** 🥐 [الفرنسية <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [البرتغالية للأجانب <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [الإسبانية للأجانب <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [الروسية للأجانب <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [اليونانية للأجانب <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [اللاتينية <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [الأفريكانية للأجانب <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [الآرامية <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [الكتالانية للأجانب <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [المانشوية <img src="bandeiras/qing.svg" width="20" alt="">](../Manchu%20language%20Guides%20by%20Athena/README.md)
 
 <details>
 <summary>🌐 Read this page in other languages · اقرأ هذه الصفحة بلغات أخرى</summary>
@@ -667,6 +667,40 @@
 - ‏[⁦繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 加泰，不太難⁩](../Catalan%20language%20Guides%20by%20Athena/%E5%8A%A0%E6%B3%B0%EF%BC%8C%E4%B8%8D%E5%A4%AA%E9%9B%A3%20%28zh-Hant%29.pdf)
 - ‏[⁦日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 三時の四分の一は二時十五分⁩](../Catalan%20language%20Guides%20by%20Athena/%E4%B8%89%E6%99%82%E3%81%AE%E5%9B%9B%E5%88%86%E3%81%AE%E4%B8%80%E3%81%AF%E4%BA%8C%E6%99%82%E5%8D%81%E4%BA%94%E5%88%86%20%28ja%29.pdf)
 - ‏[⁦한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 몬세라트도 식후경⁩](../Catalan%20language%20Guides%20by%20Athena/%EB%AA%AC%EC%84%B8%EB%9D%BC%ED%8A%B8%EB%8F%84%20%EC%8B%9D%ED%9B%84%EA%B2%BD%20%28ko%29.pdf)
+
+</details>
+
+### ‏[أدلة المانشوية](../Manchu%20language%20Guides%20by%20Athena/README.md)
+
+المانشوية من أول خط عمودي إلى تقرير رُفع إلى الإمبراطور سنة 1779، مع طبعة خاصة بالناطقين بكل لغة.
+
+<details>
+<summary>📖 الطبعات حسب اللغة (24)</summary>
+
+- ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leia-me de Cima a Baixo⁩](../Manchu%20language%20Guides%20by%20Athena/Leia-me%20de%20Cima%20a%20Baixo%20%28pt-BR%29.pdf)
+- ‏[⁦English <img src="bandeiras/gb.svg" width="20" alt="">: Mind Your Ps and Qings⁩](../Manchu%20language%20Guides%20by%20Athena/Mind%20Your%20Ps%20and%20Qings%20%28en%29.pdf)
+- ‏[⁦Español <img src="bandeiras/es.svg" width="20" alt="">: Mírame de arriba abajo⁩](../Manchu%20language%20Guides%20by%20Athena/M%C3%ADrame%20de%20arriba%20abajo%20%28es%29.pdf)
+- ‏[⁦Français <img src="bandeiras/fr.svg" width="20" alt="">: Une langue à regarder de haut en bas⁩](../Manchu%20language%20Guides%20by%20Athena/Une%20langue%20%C3%A0%20regarder%20de%20haut%20en%20bas%20%28fr%29.pdf)
+- ‏[⁦Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Alles im Lot⁩](../Manchu%20language%20Guides%20by%20Athena/Alles%20im%20Lot%20%28de%29.pdf)
+- ‏[⁦Italiano <img src="bandeiras/it.svg" width="20" alt="">: Da cima a fondo, senza perdere il filo⁩](../Manchu%20language%20Guides%20by%20Athena/Da%20cima%20a%20fondo%2C%20senza%20perdere%20il%20filo%20%28it%29.pdf)
+- ‏[⁦Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Σε αυτό είμαι κάθετος⁩](../Manchu%20language%20Guides%20by%20Athena/%CE%A3%CE%B5%20%CE%B1%CF%85%CF%84%CF%8C%20%CE%B5%CE%AF%CE%BC%CE%B1%CE%B9%20%CE%BA%CE%AC%CE%B8%CE%B5%CF%84%CE%BF%CF%82%20%28el%29.pdf)
+- ‏[⁦ქართული <img src="bandeiras/ge.svg" width="20" alt="">: თავით ფეხებამდე მანჯურიული⁩](../Manchu%20language%20Guides%20by%20Athena/%E1%83%97%E1%83%90%E1%83%95%E1%83%98%E1%83%97%20%E1%83%A4%E1%83%94%E1%83%AE%E1%83%94%E1%83%91%E1%83%90%E1%83%9B%E1%83%93%E1%83%94%20%E1%83%9B%E1%83%90%E1%83%9C%E1%83%AF%E1%83%A3%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98%20%28ka%29.pdf)
+- ‏[⁦მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: დუდიშე კუჩხიშა⁩](../Manchu%20language%20Guides%20by%20Athena/%E1%83%93%E1%83%A3%E1%83%93%E1%83%98%E1%83%A8%E1%83%94%20%E1%83%99%E1%83%A3%E1%83%A9%E1%83%AE%E1%83%98%E1%83%A8%E1%83%90%20%28xmf%29.pdf)
+- ‏[⁦Русский <img src="bandeiras/ru.svg" width="20" alt="">: Сверху вниз, но не свысока⁩](../Manchu%20language%20Guides%20by%20Athena/%D0%A1%D0%B2%D0%B5%D1%80%D1%85%D1%83%20%D0%B2%D0%BD%D0%B8%D0%B7%2C%20%D0%BD%D0%BE%20%D0%BD%D0%B5%20%D1%81%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%B0%20%28ru%29.pdf)
+- ‏[⁦Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Bulmaca Değil: Yukarıdan Aşağıya⁩](../Manchu%20language%20Guides%20by%20Athena/Bulmaca%20De%C4%9Fil%2C%20Yukar%C4%B1dan%20A%C5%9Fa%C4%9F%C4%B1ya%20%28tr%29.pdf)
+- ‏[⁦Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Şaquli dil, üfüqi oxucu⁩](../Manchu%20language%20Guides%20by%20Athena/%C5%9Eaquli%20dil%2C%20%C3%BCf%C3%BCqi%20oxucu%20%28az%29.pdf)
+- ‏[⁦Bahasa Indonesia <img src="bandeiras/id.svg" width="20" alt="">: Menurun, Bukan Mendatar⁩](../Manchu%20language%20Guides%20by%20Athena/Menurun%2C%20Bukan%20Mendatar%20%28id%29.pdf)
+- ‏[⁦Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Đọc từ trên xuống, hiểu từ dưới lên⁩](../Manchu%20language%20Guides%20by%20Athena/%C4%90%E1%BB%8Dc%20t%E1%BB%AB%20tr%C3%AAn%20xu%E1%BB%91ng%2C%20hi%E1%BB%83u%20t%E1%BB%AB%20d%C6%B0%E1%BB%9Bi%20l%C3%AAn%20%28vi%29.pdf)
+- ‏[⁦Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Kusoma Kama Mvua Inavyonyesha⁩](../Manchu%20language%20Guides%20by%20Athena/Kusoma%20Kama%20Mvua%20Inavyonyesha%20%28sw%29.pdf)
+- ‏[⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من الأعلى إلى الأسفل، من غير دوار⁩](../Manchu%20language%20Guides%20by%20Athena/%D9%85%D9%86%20%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D8%B3%D9%81%D9%84%D8%8C%20%D9%85%D9%86%20%D8%BA%D9%8A%D8%B1%20%D8%AF%D9%88%D8%A7%D8%B1%20%28ar%29.pdf)
+- ‏[⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: سر تا پا منچو⁩](../Manchu%20language%20Guides%20by%20Athena/%D8%B3%D8%B1%20%D8%AA%D8%A7%20%D9%BE%D8%A7%20%D9%85%D9%86%DA%86%D9%88%20%28fa%29.pdf)
+- ‏[⁦हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: शिख से नख तक मांचू⁩](../Manchu%20language%20Guides%20by%20Athena/%E0%A4%B6%E0%A4%BF%E0%A4%96%20%E0%A4%B8%E0%A5%87%20%E0%A4%A8%E0%A4%96%20%E0%A4%A4%E0%A4%95%20%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A5%82%20%28hi%29.pdf)
+- ‏[⁦বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: মাথা থেকে পায়ে: আপাদমস্তক মাঞ্চু⁩](../Manchu%20language%20Guides%20by%20Athena/%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%2C%20%E0%A6%86%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%95%20%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%81%20%28bn%29.pdf)
+- ‏[⁦简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 满口满语⁩](../Manchu%20language%20Guides%20by%20Athena/%E6%BB%A1%E5%8F%A3%E6%BB%A1%E8%AF%AD%20%28zh-Hans%29.pdf)
+- ‏[⁦繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 滿口滿語⁩](../Manchu%20language%20Guides%20by%20Athena/%E6%BB%BF%E5%8F%A3%E6%BB%BF%E8%AA%9E%20%28zh-Hant%29.pdf)
+- ‏[⁦日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 縦書きなのに左から⁩](../Manchu%20language%20Guides%20by%20Athena/%E7%B8%A6%E6%9B%B8%E3%81%8D%E3%81%AA%E3%81%AE%E3%81%AB%E5%B7%A6%E3%81%8B%E3%82%89%20%28ja%29.pdf)
+- ‏[⁦한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 세로로 읽고 가로로 웃다⁩](../Manchu%20language%20Guides%20by%20Athena/%EC%84%B8%EB%A1%9C%EB%A1%9C%20%EC%9D%BD%EA%B3%A0%20%EA%B0%80%EB%A1%9C%EB%A1%9C%20%EC%9B%83%EB%8B%A4%20%28ko%29.pdf)
+- ‏[⁦Монгол <img src="bandeiras/mn.svg" width="20" alt="">: Бичгээ өгсөн, хэлийг нь авъя⁩](../Manchu%20language%20Guides%20by%20Athena/%D0%91%D0%B8%D1%87%D0%B3%D1%8D%D1%8D%20%D3%A9%D0%B3%D1%81%D3%A9%D0%BD%2C%20%D1%85%D1%8D%D0%BB%D0%B8%D0%B9%D0%B3%20%D0%BD%D1%8C%20%D0%B0%D0%B2%D1%8A%D1%8F%20%28mn%29.pdf)
 
 </details>
 
