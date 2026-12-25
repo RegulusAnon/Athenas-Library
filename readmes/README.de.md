@@ -382,7 +382,7 @@ Von der Programmierlogik zu LLMs und Agenten in 24 Monaten.
 Französisch vom ersten *bonjour* bis C2, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (19)</summary>
+<summary>📖 Ausgaben nach Sprache (20)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
@@ -402,6 +402,7 @@ Französisch vom ersten *bonjour* bis C2, mit einer eigenen Ausgabe für die Spr
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: مرسی را که بلد بودیم⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D8%B1%D8%B3%DB%8C%20%D8%B1%D8%A7%20%DA%A9%D9%87%20%D8%A8%D9%84%D8%AF%20%D8%A8%D9%88%D8%AF%DB%8C%D9%85%20%28fa%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 字都写了，就是不念](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%86%99%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%BF%B5%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 字都寫了，就是不唸](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%94%B8%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 字都寫咗，就係唔讀](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E5%92%97%EF%BC%8C%E5%B0%B1%E4%BF%82%E5%94%94%E8%AE%80%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「は」はどこへ？ 動詞が先に来ちゃった！](../French%20language%20Guides%20by%20Athena/Francais-pour-japonophones.pdf)
 
 </details>
