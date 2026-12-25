@@ -283,7 +283,7 @@ Kompletny podręcznik C++ na 24 miesiące, od pierwszego średnika do poziomu pr
 Dwuletni podręcznik SQL, od absolutnego zera do poziomu profesjonalnego.
 
 <details>
-<summary>📖 Wydania według języka (9)</summary>
+<summary>📖 Wydania według języka (10)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: DELETE ohne WHERE? Kommt nicht in die Tüte - SQL-Leitfaden für 2 Jahre](../SQL/DELETE%20ohne%20WHERE%2C%20kommt%20nicht%20in%20die%20T%C3%BCte%20-%20SQL-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -294,6 +294,7 @@ Dwuletni podręcznik SQL, od absolutnego zera do poziomu profesjonalnego.
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: WHERE-siz DELETE? Allah eləməsin! - İki illik SQL bələdçisi](../SQL/WHERE-siz%20DELETE%2C%20Allah%20el%C9%99m%C9%99sin%20-%20%C4%B0ki%20illik%20SQL%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: DELETE 不写 WHERE，想都别想 - 两年 SQL 指南](../SQL/DELETE%20%E4%B8%8D%E5%86%99%20WHERE%EF%BC%8C%E6%83%B3%E9%83%BD%E5%88%AB%E6%83%B3%20-%20%E4%B8%A4%E5%B9%B4%20SQL%20%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: DELETE 冇 WHERE，諗都唔好諗](../SQL/DELETE%20%E5%86%87%20WHERE%EF%BC%8C%E8%AB%97%E9%83%BD%E5%94%94%E5%A5%BD%E8%AB%97%20%28yue%29.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: WHERE 없는 DELETE, 꿈도 꾸지 마](../SQL/WHERE%20%EC%97%86%EB%8A%94%20DELETE%2C%20%EA%BF%88%EB%8F%84%20%EA%BE%B8%EC%A7%80%20%EB%A7%88%20%28ko%29.pdf)
 
 </details>
 
