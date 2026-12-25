@@ -480,7 +480,7 @@ Athena's Library существует, чтобы сделать знания н
 Русский с нуля до C2, с отдельным изданием для носителей каждого языка.
 
 <details>
-<summary>📖 Издания по языкам (18)</summary>
+<summary>📖 Издания по языкам (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -493,6 +493,7 @@ Athena's Library существует, чтобы сделать знания н
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ექვსი ბრუნვა და ერთი თავბრუ](../Russian%20language%20Guides%20by%20Athena/%E1%83%94%E1%83%A5%E1%83%95%E1%83%A1%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%90%20%E1%83%93%E1%83%90%20%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%97%E1%83%90%E1%83%95%E1%83%91%E1%83%A0%E1%83%A3%20%28ka%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ünlü Uyumu Yok, Hâlimiz Çok](../Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Altı Hal, Bir Əhval](../Russian%20language%20Guides%20by%20Athena/Alt%C4%B1%20Hal%2C%20Bir%20%C6%8Fhval%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Sáu thanh đổi sáu cách](../Russian%20language%20Guides%20by%20Athena/S%C3%A1u%20thanh%20%C4%91%E1%BB%95i%20s%C3%A1u%20c%C3%A1ch%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: ثلاث حالات لا تكفي⁩](../Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: چمدانت را ببند، شش حالت در راه است⁩](../Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 四声换六格](../Russian%20language%20Guides%20by%20Athena/%E5%9B%9B%E5%A3%B0%E6%8D%A2%E5%85%AD%E6%A0%BC%20%28zh-Hans%29.pdf)
