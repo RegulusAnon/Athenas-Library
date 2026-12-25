@@ -420,7 +420,7 @@ Athena's Library 的存在，是要以傳統、有趣又詳盡的方式，讓知
 葡萄牙語，從第一句 *oi* 到 C2，為每種語言的使用者各備一個專屬版本。
 
 <details>
-<summary>📖 各語言版本 (14)</summary>
+<summary>📖 各語言版本 (15)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](../Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](../Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -436,6 +436,7 @@ Athena's Library 的存在，是要以傳統、有趣又詳盡的方式，讓知
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 这串葡萄不酸](../Portuguese%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 呢抽葡萄唔酸](../Portuguese%20language%20Guides%20by%20Athena/%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](../Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
+- [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 빵에서 사우다지까지](../Portuguese%20language%20Guides%20by%20Athena/%EB%B9%B5%EC%97%90%EC%84%9C%20%EC%82%AC%EC%9A%B0%EB%8B%A4%EC%A7%80%EA%B9%8C%EC%A7%80%20%28ko%29.pdf)
 
 </details>
 
