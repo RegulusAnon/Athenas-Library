@@ -556,7 +556,7 @@ Kilatini cha kale kutoka sifuri hadi Vergilius, pamoja na toleo maalumu kwa wazu
 Kiafrikana kutoka *goeiemôre* ya kwanza hadi *ja-nee* ya mwisho, pamoja na toleo maalumu kwa wazungumzaji wa kila lugha.
 
 <details>
-<summary>📖 Matoleo kwa lugha (24)</summary>
+<summary>📖 Matoleo kwa lugha (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Sei Não, Mas Vou Aprender](../Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I Don’t Know Nothing (Yet)](../Afrikaans%20language%20Guides%20by%20Athena/I%20Don%27t%20Know%20Nothing%20%28Yet%29%20%28en%29.pdf)
@@ -580,6 +580,7 @@ Kiafrikana kutoka *goeiemôre* ya kwanza hadi *ja-nee* ya mwisho, pamoja na tole
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: একটা না-তে হয় না](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A7%87%20%E0%A6%B9%E0%A6%AF%E0%A6%BC%20%E0%A6%A8%E0%A6%BE%20%28bn%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 一不做，二不休](../Afrikaans%20language%20Guides%20by%20Athena/%E4%B8%80%E4%B8%8D%E5%81%9A%EF%BC%8C%E4%BA%8C%E4%B8%8D%E4%BC%91%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 一不做，二不休](../Afrikaans%20language%20Guides%20by%20Athena/%E4%B8%80%E4%B8%8D%E5%81%9A%EF%BC%8C%E4%BA%8C%E4%B8%8D%E4%BC%91%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 唔怕醜，唔怕錯](../Afrikaans%20language%20Guides%20by%20Athena/%E5%94%94%E6%80%95%E9%86%9C%EF%BC%8C%E5%94%94%E6%80%95%E9%8C%AF%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ないないづくしのアフリカーンス語](../Afrikaans%20language%20Guides%20by%20Athena/%E3%81%AA%E3%81%84%E3%81%AA%E3%81%84%E3%81%A5%E3%81%8F%E3%81%97%E3%81%AE%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%BC%E3%83%B3%E3%82%B9%E8%AA%9E%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 가는 nie가 고와야 오는 nie가 곱다](../Afrikaans%20language%20Guides%20by%20Athena/%EA%B0%80%EB%8A%94%20nie%EA%B0%80%20%EA%B3%A0%EC%99%80%EC%95%BC%20%EC%98%A4%EB%8A%94%20nie%EA%B0%80%20%EA%B3%B1%EB%8B%A4%20%28ko%29.pdf)
 
