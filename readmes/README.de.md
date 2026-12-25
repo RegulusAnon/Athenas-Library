@@ -559,7 +559,7 @@ Klassisches Latein von null bis Vergil, mit einer eigenen Ausgabe für die Sprec
 Afrikaans vom ersten *goeiemôre* bis zum letzten *ja-nee*, mit einer eigenen Ausgabe für die Sprecher jeder Sprache.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (25)</summary>
+<summary>📖 Ausgaben nach Sprache (26)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Sei Não, Mas Vou Aprender](../Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I Don’t Know Nothing (Yet)](../Afrikaans%20language%20Guides%20by%20Athena/I%20Don%27t%20Know%20Nothing%20%28Yet%29%20%28en%29.pdf)
@@ -569,6 +569,7 @@ Afrikaans vom ersten *goeiemôre* bis zum letzten *ja-nee*, mit einer eigenen Au
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Nooit niet geschoten is altijd mis](../Afrikaans%20language%20Guides%20by%20Athena/Nooit%20niet%20geschoten%20is%20altijd%20mis%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Non C’è Nie Senza Nie](../Afrikaans%20language%20Guides%20by%20Athena/Non%20C%E2%80%99%C3%A8%20Nie%20Senza%20Nie%20%28it%29.pdf)
 - [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Ένα nie δεν φέρνει την άρνηση](../Afrikaans%20language%20Guides%20by%20Athena/%CE%88%CE%BD%CE%B1%20nie%20%CE%B4%CE%B5%CE%BD%20%CF%86%CE%AD%CF%81%CE%BD%CE%B5%CE%B9%20%CF%84%CE%B7%CE%BD%20%CE%AC%CF%81%CE%BD%CE%B7%CF%83%CE%B7%20%28el%29.pdf)
+- [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Մի nie-ով գարուն չի գա](../Afrikaans%20language%20Guides%20by%20Athena/%D5%84%D5%AB%20nie-%D5%B8%D5%BE%20%D5%A3%D5%A1%D6%80%D5%B8%D6%82%D5%B6%20%D5%B9%D5%AB%20%D5%A3%D5%A1%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ერთი არა არ კმარა](../Afrikaans%20language%20Guides%20by%20Athena/%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%90%E1%83%A0%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%99%E1%83%9B%E1%83%90%E1%83%A0%E1%83%90%20%28ka%29.pdf)
 - [მარგალური <img src="bandeiras/ge.svg" width="20" alt="">: ქო დო ვარ](../Afrikaans%20language%20Guides%20by%20Athena/%E1%83%A5%E1%83%9D%20%E1%83%93%E1%83%9D%20%E1%83%95%E1%83%90%E1%83%A0%20%28xmf%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Семь раз отмерь, два раза nie](../Afrikaans%20language%20Guides%20by%20Athena/%D0%A1%D0%B5%D0%BC%D1%8C%20%D1%80%D0%B0%D0%B7%20%D0%BE%D1%82%D0%BC%D0%B5%D1%80%D1%8C%2C%20%D0%B4%D0%B2%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B0%20nie%20%28ru%29.pdf)
