@@ -7,6 +7,8 @@ Da lógica de programação a LLMs e agentes em 24 meses.
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
+Edições nesta pasta: 25
+
 | Idioma | Ler no GitHub | Páginas | Arquivo |
 | --- | --- | ---: | --- |
 | Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [O Guia do Claudão para jovens programadores](O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf) | 31 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf) |
