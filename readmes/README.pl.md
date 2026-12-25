@@ -397,7 +397,7 @@ Od logiki programowania do LLM-ów i agentów w 24 miesiące.
 Francuski od pierwszego *bonjour* do C2, z osobnym wydaniem dla użytkowników każdego języka.
 
 <details>
-<summary>📖 Wydania według języka (21)</summary>
+<summary>📖 Wydania według języka (22)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
@@ -411,6 +411,7 @@ Francuski od pierwszego *bonjour* do C2, z osobnym wydaniem dla użytkowników k
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Куда делись падежи и кто пустил артикли?](../French%20language%20Guides%20by%20Athena/Francais-pour-russophones.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Şoför, Kuaför, Asansör: Meğer Fransızca Biliyormuşuz](../French%20language%20Guides%20by%20Athena/%C5%9Eof%C3%B6r%2C%20Kuaf%C3%B6r%2C%20Asans%C3%B6r%2C%20Me%C4%9Fer%20Frans%C4%B1zca%20Biliyormu%C5%9Fuz%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Doxsan doqquz? Əvvəlcə dördü iyirmiyə vur](../French%20language%20Guides%20by%20Athena/Doxsan%20doqquz.%20%C6%8Fvv%C9%99lc%C9%99%20d%C3%B6rd%C3%BC%20iyirmiy%C9%99%20vur%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Ai cũng thuyết Pháp được](../French%20language%20Guides%20by%20Athena/Ai%20c%C5%A9ng%20thuy%E1%BA%BFt%20Ph%C3%A1p%20%C4%91%C6%B0%E1%BB%A3c%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: نحن لا نكتب الحركات، وهم لا ينطقون الحروف⁩](../French%20language%20Guides%20by%20Athena/%D9%86%D8%AD%D9%86%20%D9%84%D8%A7%20%D9%86%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A7%D8%AA%D8%8C%20%D9%88%D9%87%D9%85%20%D9%84%D8%A7%20%D9%8A%D9%86%D8%B7%D9%82%D9%88%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%20%28ar%29.pdf)
 - [⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: بونجورين وميرسي كتير⁩](../French%20language%20Guides%20by%20Athena/%D8%A8%D9%88%D9%86%D8%AC%D9%88%D8%B1%D9%8A%D9%86%20%D9%88%D9%85%D9%8A%D8%B1%D8%B3%D9%8A%20%D9%83%D8%AA%D9%8A%D8%B1%20%28apc%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: مو كل حرف مكتوب ينقال⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D9%88%20%D9%83%D9%84%20%D8%AD%D8%B1%D9%81%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%20%D9%8A%D9%86%D9%82%D8%A7%D9%84%20%28afb%29.pdf)
