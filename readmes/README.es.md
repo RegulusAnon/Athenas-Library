@@ -509,7 +509,7 @@ Ruso de cero a C2, con una edición propia para hablantes de cada idioma.
 Griego de cero a C2, con una edición propia para hablantes de cada idioma.
 
 <details>
-<summary>📖 Ediciones por idioma (23)</summary>
+<summary>📖 Ediciones por idioma (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
@@ -527,6 +527,7 @@ Griego de cero a C2, con una edición propia para hablantes de cada idioma.
 - [Български <img src="bandeiras/bg.svg" width="20" alt="">: Кажи „не“ и кимни](../Greek%20language%20Guides%20by%20Athena/%D0%9A%D0%B0%D0%B6%D0%B8%20%D0%BD%D0%B5%20%D0%B8%20%D0%BA%D0%B8%D0%BC%D0%BD%D0%B8%20%28bg%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: “Ne” Demek? “Evet” Demek](../Greek%20language%20Guides%20by%20Athena/Ne%20Demek%20Evet%20Demek%20%28tr%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: “Nə” deyirlər, “hə” çıxır](../Greek%20language%20Guides%20by%20Athena/N%C9%99%20deyirl%C9%99r%2C%20h%C9%99%20%C3%A7%C4%B1x%C4%B1r%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Vịt nghe hiểu sấm](../Greek%20language%20Guides%20by%20Athena/V%E1%BB%8Bt%20nghe%20hi%E1%BB%83u%20s%E1%BA%A5m%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بين «ألف» و«ألفا» فنجان قهوة⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D9%8A%D9%86%20%D8%A3%D9%84%D9%81%20%D9%88%D8%A3%D9%84%D9%81%D8%A7%20%D9%81%D9%86%D8%AC%D8%A7%D9%86%20%D9%82%D9%87%D9%88%D8%A9%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بعد از ماراتن، بفرمایید قهوه⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 这不是天书，是希腊文](../Greek%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E4%B9%A6%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%85%8A%E6%96%87%20%28zh-Hans%29.pdf)
