@@ -73,7 +73,7 @@ Athena's Library は、伝統的で、笑えて、詳しい語り口で、知識
 本のリストを開いて言語をクリックすると、GitHub 上でそのまま PDF を読めます。本のフォルダーにはダウンロード用のリンクもあります。
 
 - 💻 **プログラミング:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [論理、LLM、エージェント (若きプログラマーのためのクロードさんのガイド)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
-- 🗣️ **語学:** 🥐 [フランス語 <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [外国人のためのポルトガル語 <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [外国人のためのスペイン語 <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [外国人のためのロシア語 <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [外国人のためのギリシャ語 <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [ラテン語 <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [外国人のためのアフリカーンス語 <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md)
+- 🗣️ **語学:** 🥐 [フランス語 <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [外国人のためのポルトガル語 <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [外国人のためのスペイン語 <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [外国人のためのロシア語 <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [外国人のためのギリシャ語 <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [ラテン語 <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [外国人のためのアフリカーンス語 <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [アラム語 <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md)
 
 <details>
 <summary>🌐 Read this page in other languages · このページをほかの言語で読む</summary>
@@ -603,6 +603,31 @@ Athena's Library は、伝統的で、笑えて、詳しい語り口で、知識
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 唔怕醜，唔怕錯](../Afrikaans%20language%20Guides%20by%20Athena/%E5%94%94%E6%80%95%E9%86%9C%EF%BC%8C%E5%94%94%E6%80%95%E9%8C%AF%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ないないづくしのアフリカーンス語](../Afrikaans%20language%20Guides%20by%20Athena/%E3%81%AA%E3%81%84%E3%81%AA%E3%81%84%E3%81%A5%E3%81%8F%E3%81%97%E3%81%AE%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%BC%E3%83%B3%E3%82%B9%E8%AA%9E%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 가는 nie가 고와야 오는 nie가 곱다](../Afrikaans%20language%20Guides%20by%20Athena/%EA%B0%80%EB%8A%94%20nie%EA%B0%80%20%EA%B3%A0%EC%99%80%EC%95%BC%20%EC%98%A4%EB%8A%94%20nie%EA%B0%80%20%EA%B3%B1%EB%8B%A4%20%28ko%29.pdf)
+
+</details>
+
+### [アラム語ガイド](../Aramaic%20language%20Guides%20by%20Athena/README.md)
+
+古典シリア語を最初の一文字から丸ごと一ページ読めるまで、そのあとダニエル書とエズラ記のアラム語へ。言語ごとに専用の版があります。無料、非営利での利用に限ります。
+
+<details>
+<summary>📖 言語別の版 (15)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Edessa, e Quem Tem Garganta Chega Antes](../Aramaic%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Edessa%2C%20e%20Quem%20Tem%20Garganta%20Chega%20Antes%20%28pt-BR%29.pdf)
+- [English <img src="bandeiras/gb.svg" width="20" alt="">: The Writing on the Wall, and How to Actually Read It](../Aramaic%20language%20Guides%20by%20Athena/The%20Writing%20on%20the%20Wall%2C%20and%20How%20to%20Actually%20Read%20It%20%28en%29.pdf)
+- [Español <img src="bandeiras/es.svg" width="20" alt="">: En cristiano, por favor (pero en versión original)](../Aramaic%20language%20Guides%20by%20Athena/En%20cristiano%2C%20por%20favor%20%28pero%20en%20versi%C3%B3n%20original%29%20%28es%29.pdf)
+- [Français <img src="bandeiras/fr.svg" width="20" alt="">: Y perdre son latin, y gagner l’araméen](../Aramaic%20language%20Guides%20by%20Athena/Y%20perdre%20son%20latin%2C%20y%20gagner%20l%E2%80%99aram%C3%A9en%20%28fr%29.pdf)
+- [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Menetekel für Anfänger](../Aramaic%20language%20Guides%20by%20Athena/Menetekel%20f%C3%BCr%20Anf%C3%A4nger%20%28de%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Το άλφα ήταν κάποτε βόδι](../Aramaic%20language%20Guides%20by%20Athena/%CE%A4%CE%BF%20%CE%AC%CE%BB%CF%86%CE%B1%20%CE%AE%CF%84%CE%B1%CE%BD%20%CE%BA%CE%AC%CF%80%CE%BF%CF%84%CE%B5%20%CE%B2%CF%8C%CE%B4%CE%B9%20%28el%29.pdf)
+- [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Не китайская грамота, а арамейская](../Aramaic%20language%20Guides%20by%20Athena/%D0%9D%D0%B5%20%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%B0%2C%20%D0%B0%20%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%28ru%29.pdf)
+- [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ekleme, İçini Değiştir](../Aramaic%20language%20Guides%20by%20Athena/Ekleme%2C%20%C4%B0%C3%A7ini%20De%C4%9Fi%C5%9Ftir%20%28tr%29.pdf)
+- [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Şəkilçi bitdi, kök qaldı](../Aramaic%20language%20Guides%20by%20Athena/%C5%9E%C9%99kil%C3%A7i%20bitdi%2C%20k%C3%B6k%20qald%C4%B1%20%28az%29.pdf)
+- [⁧עברית <img src="bandeiras/il.svg" width="20" alt="">: אבא, אמא ועוד ארמית שכבר ידעתם⁩](../Aramaic%20language%20Guides%20by%20Athena/%D7%90%D7%91%D7%90%2C%20%D7%90%D7%9E%D7%90%20%D7%95%D7%A2%D7%95%D7%93%20%D7%90%D7%A8%D7%9E%D7%99%D7%AA%20%D7%A9%D7%9B%D7%91%D7%A8%20%D7%99%D7%93%D7%A2%D7%AA%D7%9D%20%28he%29.pdf)
+- [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: يا ابن عمّي، لماذا تكتب السين شيناً؟⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%8A%D8%A7%20%D8%A7%D8%A8%D9%86%20%D8%B9%D9%85%D9%91%D9%8A%D8%8C%20%D9%84%D9%85%D8%A7%D8%B0%D8%A7%20%D8%AA%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D9%86%20%D8%B4%D9%8A%D9%86%D8%A7%D9%8B%D8%9F%20%28ar%29.pdf)
+- [⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: نصّ حكيك سرياني⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%86%D8%B5%D9%91%20%D8%AD%D9%83%D9%8A%D9%83%20%D8%B3%D8%B1%D9%8A%D8%A7%D9%86%D9%8A%20%28apc%29.pdf)
+- [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: می‌نوشتند مَلکا، می‌خواندند شاه⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%85%DB%8C%20%D9%86%D9%88%D8%B4%D8%AA%D9%86%D8%AF%20%D9%85%D9%8E%D9%84%DA%A9%D8%A7%D8%8C%20%D9%85%DB%8C%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%D8%AF%20%D8%B4%D8%A7%D9%87%20%28fa%29.pdf)
+- [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 三個子音走天下](../Aramaic%20language%20Guides%20by%20Athena/%E4%B8%89%E5%80%8B%E5%AD%90%E9%9F%B3%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hant%29.pdf)
+- [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 子音だけで生きていく](../Aramaic%20language%20Guides%20by%20Athena/%E5%AD%90%E9%9F%B3%E3%81%A0%E3%81%91%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%8F%20%28ja%29.pdf)
 
 </details>
 
