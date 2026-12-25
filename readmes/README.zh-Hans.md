@@ -283,7 +283,7 @@ Athena's Library 的存在，是要以传统、有趣又详尽的方式，让知
 从绝对零基础到专业水准，为期两年的 SQL 指南。
 
 <details>
-<summary>📖 各语言版本 (10)</summary>
+<summary>📖 各语言版本 (11)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: DELETE ohne WHERE? Kommt nicht in die Tüte - SQL-Leitfaden für 2 Jahre](../SQL/DELETE%20ohne%20WHERE%2C%20kommt%20nicht%20in%20die%20T%C3%BCte%20-%20SQL-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -292,6 +292,7 @@ Athena's Library 的存在，是要以传统、有趣又详尽的方式，让知
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: DELETE առանց WHERE-ի՞։ Մտքովդ էլ չանցնի - SQL-ի երկամյա ուղեցույց](../SQL/DELETE%20%D5%A1%D5%BC%D5%A1%D5%B6%D6%81%20WHERE-%D5%AB%2C%20%D5%B4%D5%BF%D6%84%D5%B8%D5%BE%D5%A4%20%D5%A7%D5%AC%20%D5%B9%D5%A1%D5%B6%D6%81%D5%B6%D5%AB%20-%20SQL-%D5%AB%20%D5%A5%D6%80%D5%AF%D5%A1%D5%B4%D5%B5%D5%A1%20%D5%B8%D6%82%D5%B2%D5%A5%D6%81%D5%B8%D6%82%D5%B5%D6%81%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: DELETE WHERE-ის გარეშე? არამც და არამც! - SQL-ის ორწლიანი სახელმძღვანელო](../SQL/DELETE%20WHERE-%E1%83%98%E1%83%A1%20%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%A8%E1%83%94%2C%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%AA%20%E1%83%93%E1%83%90%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%AA%20-%20SQL-%E1%83%98%E1%83%A1%20%E1%83%9D%E1%83%A0%E1%83%AC%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%20%28ka%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: WHERE-siz DELETE? Allah eləməsin! - İki illik SQL bələdçisi](../SQL/WHERE-siz%20DELETE%2C%20Allah%20el%C9%99m%C9%99sin%20-%20%C4%B0ki%20illik%20SQL%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: DELETE thiếu WHERE? Đừng hòng! - Cẩm nang SQL trong hai năm](../SQL/DELETE%20thi%E1%BA%BFu%20WHERE%2C%20%C4%91%E1%BB%ABng%20h%C3%B2ng%20-%20C%E1%BA%A9m%20nang%20SQL%20trong%20hai%20n%C4%83m%20%28vi%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: DELETE 不写 WHERE，想都别想 - 两年 SQL 指南](../SQL/DELETE%20%E4%B8%8D%E5%86%99%20WHERE%EF%BC%8C%E6%83%B3%E9%83%BD%E5%88%AB%E6%83%B3%20-%20%E4%B8%A4%E5%B9%B4%20SQL%20%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: DELETE 冇 WHERE，諗都唔好諗](../SQL/DELETE%20%E5%86%87%20WHERE%EF%BC%8C%E8%AB%97%E9%83%BD%E5%94%94%E5%A5%BD%E8%AB%97%20%28yue%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: WHERE 없는 DELETE, 꿈도 꾸지 마](../SQL/WHERE%20%EC%97%86%EB%8A%94%20DELETE%2C%20%EA%BF%88%EB%8F%84%20%EA%BE%B8%EC%A7%80%20%EB%A7%88%20%28ko%29.pdf)
