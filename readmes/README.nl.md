@@ -521,7 +521,7 @@ Grieks van nul tot C2, met een eigen editie voor sprekers van elke taal.
 Klassiek Latijn van nul tot Vergilius, met een eigen editie voor sprekers van elke taal.
 
 <details>
-<summary>📖 Edities per taal (24)</summary>
+<summary>📖 Edities per taal (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](../Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](../Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
@@ -545,6 +545,7 @@ Klassiek Latijn van nul tot Vergilius, met een eigen editie voor sprekers van el
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: রোমের নামে রোমাঞ্চ](../Latin%20language%20Guides%20by%20Athena/%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%20%28bn%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 条条大路通罗马，这条要变格](../Latin%20language%20Guides%20by%20Athena/%E6%9D%A1%E6%9D%A1%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BD%97%E9%A9%AC%EF%BC%8C%E8%BF%99%E6%9D%A1%E8%A6%81%E5%8F%98%E6%A0%BC%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 條條大路通羅馬，這條要變格](../Latin%20language%20Guides%20by%20Athena/%E6%A2%9D%E6%A2%9D%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BE%85%E9%A6%AC%EF%BC%8C%E9%80%99%E6%A2%9D%E8%A6%81%E8%AE%8A%E6%A0%BC%20%28zh-Hant%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 條條大路通羅馬，呢條要變格](../Latin%20language%20Guides%20by%20Athena/%E6%A2%9D%E6%A2%9D%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BE%85%E9%A6%AC%EF%BC%8C%E5%91%A2%E6%A2%9D%E8%A6%81%E8%AE%8A%E6%A0%BC%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: ローマは一日にして活用せず](../Latin%20language%20Guides%20by%20Athena/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AF%E4%B8%80%E6%97%A5%E3%81%AB%E3%81%97%E3%81%A6%E6%B4%BB%E7%94%A8%E3%81%9B%E3%81%9A%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 모든 길은 로마로 통한다, 조사 없이도](../Latin%20language%20Guides%20by%20Athena/%EB%AA%A8%EB%93%A0%20%EA%B8%B8%EC%9D%80%20%EB%A1%9C%EB%A7%88%EB%A1%9C%20%ED%86%B5%ED%95%9C%EB%8B%A4%2C%20%EC%A1%B0%EC%82%AC%20%EC%97%86%EC%9D%B4%EB%8F%84%20%28ko%29.pdf)
 
