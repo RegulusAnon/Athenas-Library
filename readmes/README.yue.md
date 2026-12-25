@@ -434,7 +434,7 @@ Athena's Library 存在，係為咗用傳統、搞笑又詳細嘅方式，令知
 西班牙文，由零到 C2，每種語言嘅人都有自己專用嘅版本。
 
 <details>
-<summary>📖 各種語言版本 (12)</summary>
+<summary>📖 各種語言版本 (13)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -447,6 +447,7 @@ Athena's Library 存在，係為咗用傳統、搞笑又詳細嘅方式，令知
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Ana mənim bacımdır](../Spanish%20language%20Guides%20by%20Athena/Ana%20m%C9%99nim%20bac%C4%B1md%C4%B1r%20%28az%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 大舌头不是病](../Spanish%20language%20Guides%20by%20Athena/%E5%A4%A7%E8%88%8C%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%97%85%20%28zh-Hans%29.pdf)
+- [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 黐脷唔係病](../Spanish%20language%20Guides%20by%20Athena/%E9%BB%90%E8%84%B7%E5%94%94%E4%BF%82%E7%97%85%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
 
 </details>
