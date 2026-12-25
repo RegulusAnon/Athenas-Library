@@ -37,6 +37,6 @@ Edições nesta pasta: 25
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [セグメンテーションフォールトは性格の欠陥ではない](%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AF%E6%80%A7%E6%A0%BC%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%20%28ja%29.pdf) | 227 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AF%E6%80%A7%E6%A0%BC%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%20%28ja%29.pdf) |
 | 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [세그멘테이션 오류는 성격의 결함이 아니다](%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%98%A4%EB%A5%98%EB%8A%94%20%EC%84%B1%EA%B2%A9%EC%9D%98%20%EA%B2%B0%ED%95%A8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf) | 224 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/C/%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%98%A4%EB%A5%98%EB%8A%94%20%EC%84%B1%EA%B2%A9%EC%9D%98%20%EA%B2%B0%ED%95%A8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf) |
 
-[Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
+[Voltar à biblioteca](../readmes/README.pt-BR.md) · Licença [Apache-2.0](../LICENSE)
 
 Athena Ergane
