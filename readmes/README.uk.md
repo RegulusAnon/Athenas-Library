@@ -454,7 +454,7 @@ Athena's Library існує, щоб зробити знання якомога �
 Іспанська з нуля до C2, з окремим виданням для носіїв кожної мови.
 
 <details>
-<summary>📖 Видання за мовами (14)</summary>
+<summary>📖 Видання за мовами (15)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -466,6 +466,7 @@ Athena's Library існує, щоб зробити знання якомога �
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: Mamá მამა არ არის](../Spanish%20language%20Guides%20by%20Athena/Mam%C3%A1%20%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%28ka%29.pdf)
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Ana mənim bacımdır](../Spanish%20language%20Guides%20by%20Athena/Ana%20m%C9%99nim%20bac%C4%B1md%C4%B1r%20%28az%29.pdf)
+- [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Nói tiếng Tây Ban, nha!](../Spanish%20language%20Guides%20by%20Athena/N%C3%B3i%20ti%E1%BA%BFng%20T%C3%A2y%20Ban%2C%20nha%21%20%28vi%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 大舌头不是病](../Spanish%20language%20Guides%20by%20Athena/%E5%A4%A7%E8%88%8C%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%97%85%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 黐脷唔係病](../Spanish%20language%20Guides%20by%20Athena/%E9%BB%90%E8%84%B7%E5%94%94%E4%BF%82%E7%97%85%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
