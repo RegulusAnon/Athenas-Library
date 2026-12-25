@@ -22,6 +22,7 @@ Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o vis
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [大舌头不是病](%E5%A4%A7%E8%88%8C%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%97%85%20%28zh-Hans%29.pdf) | 246 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Spanish%20language%20Guides%20by%20Athena/%E5%A4%A7%E8%88%8C%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%97%85%20%28zh-Hans%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [黐脷唔係病](%E9%BB%90%E8%84%B7%E5%94%94%E4%BF%82%E7%97%85%20%28yue%29.pdf) | 240 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Spanish%20language%20Guides%20by%20Athena/%E9%BB%90%E8%84%B7%E5%94%94%E4%BF%82%E7%97%85%20%28yue%29.pdf) |
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [空気を読むな、動詞を読め！](Kuuki-wo-yomu-na-doushi-wo-yome.pdf) | 233 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf) |
+| 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [변비 아니고 감기입니다](%EB%B3%80%EB%B9%84%20%EC%95%84%EB%8B%88%EA%B3%A0%20%EA%B0%90%EA%B8%B0%EC%9E%85%EB%8B%88%EB%8B%A4%20%28ko%29.pdf) | 254 | [Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Spanish%20language%20Guides%20by%20Athena/%EB%B3%80%EB%B9%84%20%EC%95%84%EB%8B%88%EA%B3%A0%20%EA%B0%90%EA%B8%B0%EC%9E%85%EB%8B%88%EB%8B%A4%20%28ko%29.pdf) |
 
 [Voltar à biblioteca](../README.md) · Licença [Apache-2.0](../LICENSE)
 
