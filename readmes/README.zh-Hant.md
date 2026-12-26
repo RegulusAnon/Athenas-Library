@@ -159,12 +159,13 @@ Athena's Library 的存在，是要以傳統、有趣又詳盡的方式，讓知
 從絕對零基礎到專業水準，為期兩年的 HTML 指南。
 
 <details>
-<summary>📖 各語言版本 (11)</summary>
+<summary>📖 各語言版本 (12)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Nem Tudo na Vida É `<div>`](../HTML/Nem%20Tudo%20na%20Vida%20%C3%89%20uma%20div%20-%20Guia%20de%20HTML%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Das Leben ist kein `<div>` - HTML-Leitfaden für 2 Jahre](../HTML/Das%20Leben%20ist%20kein%20div%20-%20HTML-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Niet alles in het leven is een `<div>` - Gids voor HTML in 2 jaar](../HTML/Niet%20alles%20in%20het%20leven%20is%20een%20div%20-%20Gids%20voor%20HTML%20in%202%20jaar%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Non tutto nella vita è un `<div>` - Guida all’HTML in 2 anni](../HTML/Non%20tutto%20nella%20vita%20%C3%A8%20un%20div%20-%20Guida%20all%27HTML%20in%202%20anni%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Δεν είναι όλα στη ζωή div - Οδηγός HTML σε 2 χρόνια](../HTML/%CE%94%CE%B5%CE%BD%20%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%20%CF%8C%CE%BB%CE%B1%20%CF%83%CF%84%CE%B7%20%CE%B6%CF%89%CE%AE%20div%20-%20%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82%20HTML%20%CF%83%CE%B5%202%20%CF%87%CF%81%CF%8C%CE%BD%CE%B9%CE%B1%20%28el%29.pdf)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Ամեն տուփ `<div>` չէ - HTML-ի երկամյա ուղեցույց](../HTML/%D4%B1%D5%B4%D5%A5%D5%B6%20%D5%BF%D5%B8%D6%82%D6%83%20div%20%D5%B9%D5%A7%20-%20HTML-%D5%AB%20%D5%A5%D6%80%D5%AF%D5%A1%D5%B4%D5%B5%D5%A1%20%D5%B8%D6%82%D5%B2%D5%A5%D6%81%D5%B8%D6%82%D5%B5%D6%81%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ყველაფერი `<div>` არ არის, რაც ყუთია - HTML-ის ორწლიანი სახელმძღვანელო](../HTML/%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98%20div%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%2C%20%E1%83%A0%E1%83%90%E1%83%AA%20%E1%83%A7%E1%83%A3%E1%83%97%E1%83%98%E1%83%90%20-%20HTML-%E1%83%98%E1%83%A1%20%E1%83%9D%E1%83%A0%E1%83%AC%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%20%28ka%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Hər qutudan `<div>` çıxmaz - İki illik HTML bələdçisi](../HTML/H%C9%99r%20qutudan%20div%20%C3%A7%C4%B1xmaz%20-%20%C4%B0ki%20illik%20HTML%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
