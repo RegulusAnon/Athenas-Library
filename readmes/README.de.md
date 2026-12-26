@@ -286,12 +286,13 @@ Der vollständige C++-Leitfaden für 24 Monate, vom ersten Semikolon bis zum pro
 Ein SQL-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum professionellen Niveau.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (11)</summary>
+<summary>📖 Ausgaben nach Sprache (12)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: DELETE ohne WHERE? Kommt nicht in die Tüte - SQL-Leitfaden für 2 Jahre](../SQL/DELETE%20ohne%20WHERE%2C%20kommt%20nicht%20in%20die%20T%C3%BCte%20-%20SQL-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: DELETE zonder WHERE? Geen denken aan - Gids voor SQL in 2 jaar](../SQL/DELETE%20zonder%20WHERE%2C%20geen%20denken%20aan%20-%20Gids%20voor%20SQL%20in%202%20jaar%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: DELETE senza WHERE? Neanche per sogno - Guida all’SQL in 2 anni](../SQL/DELETE%20senza%20WHERE%2C%20neanche%20per%20sogno%20-%20Guida%20all%27SQL%20in%202%20anni%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: DELETE χωρίς WHERE, ούτε να το σκέφτεσαι - Οδηγός SQL σε 2 χρόνια](../SQL/DELETE%20%CF%87%CF%89%CF%81%CE%AF%CF%82%20WHERE%2C%20%CE%BF%CF%8D%CF%84%CE%B5%20%CE%BD%CE%B1%20%CF%84%CE%BF%20%CF%83%CE%BA%CE%AD%CF%86%CF%84%CE%B5%CF%83%CE%B1%CE%B9%20-%20%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82%20SQL%20%CF%83%CE%B5%202%20%CF%87%CF%81%CF%8C%CE%BD%CE%B9%CE%B1%20%28el%29.pdf)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: DELETE առանց WHERE-ի՞։ Մտքովդ էլ չանցնի - SQL-ի երկամյա ուղեցույց](../SQL/DELETE%20%D5%A1%D5%BC%D5%A1%D5%B6%D6%81%20WHERE-%D5%AB%2C%20%D5%B4%D5%BF%D6%84%D5%B8%D5%BE%D5%A4%20%D5%A7%D5%AC%20%D5%B9%D5%A1%D5%B6%D6%81%D5%B6%D5%AB%20-%20SQL-%D5%AB%20%D5%A5%D6%80%D5%AF%D5%A1%D5%B4%D5%B5%D5%A1%20%D5%B8%D6%82%D5%B2%D5%A5%D6%81%D5%B8%D6%82%D5%B5%D6%81%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: DELETE WHERE-ის გარეშე? არამც და არამც! - SQL-ის ორწლიანი სახელმძღვანელო](../SQL/DELETE%20WHERE-%E1%83%98%E1%83%A1%20%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%A8%E1%83%94%2C%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%AA%20%E1%83%93%E1%83%90%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%AA%20-%20SQL-%E1%83%98%E1%83%A1%20%E1%83%9D%E1%83%A0%E1%83%AC%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%20%28ka%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: WHERE-siz DELETE? Allah eləməsin! - İki illik SQL bələdçisi](../SQL/WHERE-siz%20DELETE%2C%20Allah%20el%C9%99m%C9%99sin%20-%20%C4%B0ki%20illik%20SQL%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
