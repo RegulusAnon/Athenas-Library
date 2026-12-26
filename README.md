@@ -458,7 +458,7 @@ Portuguese from the first *oi* to C2, with its own edition for speakers of each 
 Spanish from zero to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Editions by language (15)</summary>
+<summary>📖 Editions by language (16)</summary>
 
 - [Português (Brasil) <img src="readmes/bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -466,6 +466,7 @@ Spanish from zero to C2, with its own edition for speakers of each language.
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">: Das kommt mir nicht mehr spanisch vor](Spanish%20language%20Guides%20by%20Athena/Das%20kommt%20mir%20nicht%20mehr%20spanisch%20vor%20%28de%29.pdf)
 - [Nederlands <img src="readmes/bandeiras/nl.svg" width="20" alt="">: Nooit meer Spaans benauwd](Spanish%20language%20Guides%20by%20Athena/Nooit%20meer%20Spaans%20benauwd%20%28nl%29.pdf)
 - [Italiano <img src="readmes/bandeiras/it.svg" width="20" alt="">: Gambas, nessun ferito](Spanish%20language%20Guides%20by%20Athena/Gambas%2C%20nessun%20ferito%20%28it%29.pdf)
+- [Ελληνικά <img src="readmes/bandeiras/gr.svg" width="20" alt="">: Vale δεν θα πει βάλε](Spanish%20language%20Guides%20by%20Athena/Vale%20%CE%B4%CE%B5%CE%BD%20%CE%B8%CE%B1%20%CF%80%CE%B5%CE%B9%20%CE%B2%CE%AC%CE%BB%CE%B5%20%28el%29.pdf)
 - [Հայերեն <img src="readmes/bandeiras/am.svg" width="20" alt="">: Hay-ը հայ չէ](Spanish%20language%20Guides%20by%20Athena/Hay-%D5%A8%20%D5%B0%D5%A1%D5%B5%20%D5%B9%D5%A7%20%28hy%29.pdf)
 - [ქართული <img src="readmes/bandeiras/ge.svg" width="20" alt="">: Mamá მამა არ არის](Spanish%20language%20Guides%20by%20Athena/Mam%C3%A1%20%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%28ka%29.pdf)
 - [Русский <img src="readmes/bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
