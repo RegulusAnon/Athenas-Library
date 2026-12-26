@@ -431,7 +431,7 @@ French from the first *bonjour* to C2, with its own edition for speakers of each
 Portuguese from the first *oi* to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Editions by language (16)</summary>
+<summary>📖 Editions by language (17)</summary>
 
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="readmes/bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -439,6 +439,7 @@ Portuguese from the first *oi* to C2, with its own edition for speakers of each 
 - [Deutsch <img src="readmes/bandeiras/de.svg" width="20" alt="">: Die Nase voll Portugiesisch](Portuguese%20language%20Guides%20by%20Athena/Die%20Nase%20voll%20Portugiesisch%20%28de%29.pdf)
 - [Nederlands <img src="readmes/bandeiras/nl.svg" width="20" alt="">: Een neus voor Portugees](Portuguese%20language%20Guides%20by%20Athena/Een%20neus%20voor%20Portugees%20%28nl%29.pdf)
 - [Italiano <img src="readmes/bandeiras/it.svg" width="20" alt="">: Il burro non si spalma](Portuguese%20language%20Guides%20by%20Athena/Il%20burro%20non%20si%20spalma%20%28it%29.pdf)
+- [Ελληνικά <img src="readmes/bandeiras/gr.svg" width="20" alt="">: Πάω για pão](Portuguese%20language%20Guides%20by%20Athena/%CE%A0%CE%AC%CF%89%20%CE%B3%CE%B9%CE%B1%20p%C3%A3o%20%28el%29.pdf)
 - [Հայերեն <img src="readmes/bandeiras/am.svg" width="20" alt="">: Saudade, այսինքն՝ կարոտ](Portuguese%20language%20Guides%20by%20Athena/Saudade%2C%20%D5%A1%D5%B5%D5%BD%D5%AB%D5%B6%D6%84%D5%B6%D5%9D%20%D5%AF%D5%A1%D6%80%D5%B8%D5%BF%20%28hy%29.pdf)
 - [ქართული <img src="readmes/bandeiras/ge.svg" width="20" alt="">: Quê? — კი!](Portuguese%20language%20Guides%20by%20Athena/Qu%C3%AA%2C%20%E1%83%99%E1%83%98%20%28ka%29.pdf)
 - [Русский <img src="readmes/bandeiras/ru.svg" width="20" alt="">: Падежей нет. Зато есть всё остальное](Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf)
