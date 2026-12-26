@@ -7,7 +7,7 @@ Portuguese from the first *oi* to C2, with its own edition for speakers of each 
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 16
+Editions in this folder: 17
 
 ## Guias de português para estrangeiros <img src="../readmes/bandeiras/br.svg" width="20" alt="">
 
@@ -17,7 +17,7 @@ Português do primeiro *oi* ao C2, com uma edição própria para falantes de ca
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
-Edições nesta pasta: 16
+Edições nesta pasta: 17
 
 | Language · Idioma | Read on GitHub · Ler no GitHub | Pages · Páginas | File · Arquivo |
 | --- | --- | ---: | --- |
@@ -27,6 +27,7 @@ Edições nesta pasta: 16
 | Deutsch <img src="../readmes/bandeiras/de.svg" width="20" alt=""> | [Die Nase voll Portugiesisch](Die%20Nase%20voll%20Portugiesisch%20%28de%29.pdf) | 197 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Die%20Nase%20voll%20Portugiesisch%20%28de%29.pdf) |
 | Nederlands <img src="../readmes/bandeiras/nl.svg" width="20" alt=""> | [Een neus voor Portugees](Een%20neus%20voor%20Portugees%20%28nl%29.pdf) | 190 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Een%20neus%20voor%20Portugees%20%28nl%29.pdf) |
 | Italiano <img src="../readmes/bandeiras/it.svg" width="20" alt=""> | [Il burro non si spalma](Il%20burro%20non%20si%20spalma%20%28it%29.pdf) | 189 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Il%20burro%20non%20si%20spalma%20%28it%29.pdf) |
+| Ελληνικά <img src="../readmes/bandeiras/gr.svg" width="20" alt=""> | [Πάω για pão](%CE%A0%CE%AC%CF%89%20%CE%B3%CE%B9%CE%B1%20p%C3%A3o%20%28el%29.pdf) | 169 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/%CE%A0%CE%AC%CF%89%20%CE%B3%CE%B9%CE%B1%20p%C3%A3o%20%28el%29.pdf) |
 | Հայերեն <img src="../readmes/bandeiras/am.svg" width="20" alt=""> | [Saudade, այսինքն՝ կարոտ](Saudade%2C%20%D5%A1%D5%B5%D5%BD%D5%AB%D5%B6%D6%84%D5%B6%D5%9D%20%D5%AF%D5%A1%D6%80%D5%B8%D5%BF%20%28hy%29.pdf) | 187 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Saudade%2C%20%D5%A1%D5%B5%D5%BD%D5%AB%D5%B6%D6%84%D5%B6%D5%9D%20%D5%AF%D5%A1%D6%80%D5%B8%D5%BF%20%28hy%29.pdf) |
 | ქართული <img src="../readmes/bandeiras/ge.svg" width="20" alt=""> | [Quê? — კი!](Qu%C3%AA%2C%20%E1%83%99%E1%83%98%20%28ka%29.pdf) | 189 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Qu%C3%AA%2C%20%E1%83%99%E1%83%98%20%28ka%29.pdf) |
 | Русский <img src="../readmes/bandeiras/ru.svg" width="20" alt=""> | [Падежей нет. Зато есть всё остальное](Padezhey-net.pdf) | 218 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Padezhey-net.pdf) |
