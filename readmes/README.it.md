@@ -483,7 +483,7 @@ Spagnolo da zero al C2, con un’edizione apposita per i parlanti di ogni lingua
 Russo da zero al C2, con un’edizione apposita per i parlanti di ogni lingua.
 
 <details>
-<summary>📖 Edizioni per lingua (19)</summary>
+<summary>📖 Edizioni per lingua (20)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: É um Caso Sério. Aliás, Seis.](../Russian%20language%20Guides%20by%20Athena/E-um-Caso-Serio-Alias-Seis.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: From Russia with Cases](../Russian%20language%20Guides%20by%20Athena/From-Russia-with-Cases.pdf)
@@ -492,6 +492,7 @@ Russo da zero al C2, con un’edizione apposita per i parlanti di ogni lingua.
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: Vier Fälle waren nur zum Aufwärmen](../Russian%20language%20Guides%20by%20Athena/Vier-Faelle-waren-nur-zum-Aufwaermen.pdf)
 - [Nederlands <img src="bandeiras/nl.svg" width="20" alt="">: Met naamvallen en opstaan](../Russian%20language%20Guides%20by%20Athena/Met%20naamvallen%20en%20opstaan%20%28nl%29.pdf)
 - [Italiano <img src="bandeiras/it.svg" width="20" alt="">: Guarda caso, sono sei](../Russian%20language%20Guides%20by%20Athena/Guarda%20caso%2C%20sono%20sei%20%28it%29.pdf)
+- [Ελληνικά <img src="bandeiras/gr.svg" width="20" alt="">: Έξι πτώσεις, κανένα κάταγμα](../Russian%20language%20Guides%20by%20Athena/%CE%88%CE%BE%CE%B9%20%CF%80%CF%84%CF%8E%CF%83%CE%B5%CE%B9%CF%82%2C%20%CE%BA%CE%B1%CE%BD%CE%AD%CE%BD%CE%B1%20%CE%BA%CE%AC%CF%84%CE%B1%CE%B3%CE%BC%CE%B1%20%28el%29.pdf)
 - [Հայերեն <img src="bandeiras/am.svg" width="20" alt="">: Պտտվի՛ր, հոլ, վեց հոլով](../Russian%20language%20Guides%20by%20Athena/%D5%8A%D5%BF%D5%BF%D5%BE%D5%AB%D5%9B%D6%80%2C%20%D5%B0%D5%B8%D5%AC%2C%20%D5%BE%D5%A5%D6%81%20%D5%B0%D5%B8%D5%AC%D5%B8%D5%BE%20%28hy%29.pdf)
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ექვსი ბრუნვა და ერთი თავბრუ](../Russian%20language%20Guides%20by%20Athena/%E1%83%94%E1%83%A5%E1%83%95%E1%83%A1%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%90%20%E1%83%93%E1%83%90%20%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%97%E1%83%90%E1%83%95%E1%83%91%E1%83%A0%E1%83%A3%20%28ka%29.pdf)
 - [Türkçe <img src="bandeiras/tr.svg" width="20" alt="">: Ünlü Uyumu Yok, Hâlimiz Çok](../Russian%20language%20Guides%20by%20Athena/Unlu-Uyumu-Yok-Halimiz-Cok.pdf)
