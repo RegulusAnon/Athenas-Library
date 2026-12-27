@@ -1,0 +1,52 @@
+<!-- Athena Ergane · Dedicated to Pantheon Corp -->
+# Ukrainian guides for foreigners
+
+Ukrainian from zero to C2, with its own edition for speakers of each language.
+
+<img src="../readmes/bandeiras/ua.svg" width="36" alt="Flag of Ukraine"> *A Pantheon Corp contribution to the Ukrainian People*
+
+Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
+
+Editions in this folder: 23
+
+## Посібники з української для іноземців <img src="../readmes/bandeiras/ua.svg" width="20" alt="">
+
+Українська з нуля до C2, з окремим виданням для носіїв кожної мови.
+
+Натисніть на назву, щоб читати PDF просто тут, у переглядачі GitHub. Якщо він довго завантажується або не відкривається, скористайтеся посиланням для завантаження.
+
+Видань у цій теці: 23
+
+| Language · Мова | Read on GitHub · Читати на GitHub | Pages · Сторінки | File · Файл |
+| --- | --- | ---: | --- |
+| Português (Brasil) <img src="../readmes/bandeiras/br.svg" width="20" alt=""> | [Sete Casos e um Borche](Sete%20Casos%20e%20um%20Borche%20%28pt-BR%29.pdf) | 211 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Sete%20Casos%20e%20um%20Borche%20%28pt-BR%29.pdf) |
+| English <img src="../readmes/bandeiras/gb.svg" width="20" alt=""> | [Seven Cases and a Borscht](Seven%20Cases%20and%20a%20Borscht%20%28en%29.pdf) | 212 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Seven%20Cases%20and%20a%20Borscht%20%28en%29.pdf) |
+| Español <img src="../readmes/bandeiras/es.svg" width="20" alt=""> | [Siete casos y un borsch](Siete%20casos%20y%20un%20borsch%20%28es%29.pdf) | 209 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Siete%20casos%20y%20un%20borsch%20%28es%29.pdf) |
+| Français <img src="../readmes/bandeiras/fr.svg" width="20" alt=""> | [Sept cas et un bortsch](Sept%20cas%20et%20un%20bortsch%20%28fr%29.pdf) | 210 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Sept%20cas%20et%20un%20bortsch%20%28fr%29.pdf) |
+| Deutsch <img src="../readmes/bandeiras/de.svg" width="20" alt=""> | [Sieben Fälle und ein Borschtsch](Sieben%20F%C3%A4lle%20und%20ein%20Borschtsch%20%28de%29.pdf) | 213 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Sieben%20F%C3%A4lle%20und%20ein%20Borschtsch%20%28de%29.pdf) |
+| Nederlands <img src="../readmes/bandeiras/nl.svg" width="20" alt=""> | [Zeven naamvallen en een borsjt](Zeven%20naamvallen%20en%20een%20borsjt%20%28nl%29.pdf) | 211 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Zeven%20naamvallen%20en%20een%20borsjt%20%28nl%29.pdf) |
+| Italiano <img src="../readmes/bandeiras/it.svg" width="20" alt=""> | [Sette casi e un borsch](Sette%20casi%20e%20un%20borsch%20%28it%29.pdf) | 208 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Sette%20casi%20e%20un%20borsch%20%28it%29.pdf) |
+| Ελληνικά <img src="../readmes/bandeiras/gr.svg" width="20" alt=""> | [Εφτά πτώσεις κι ένα μπορς](%CE%95%CF%86%CF%84%CE%AC%20%CF%80%CF%84%CF%8E%CF%83%CE%B5%CE%B9%CF%82%20%CE%BA%CE%B9%20%CE%AD%CE%BD%CE%B1%20%CE%BC%CF%80%CE%BF%CF%81%CF%82%20%28el%29.pdf) | 211 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%CE%95%CF%86%CF%84%CE%AC%20%CF%80%CF%84%CF%8E%CF%83%CE%B5%CE%B9%CF%82%20%CE%BA%CE%B9%20%CE%AD%CE%BD%CE%B1%20%CE%BC%CF%80%CE%BF%CF%81%CF%82%20%28el%29.pdf) |
+| Հայերեն <img src="../readmes/bandeiras/am.svg" width="20" alt=""> | [Յոթ հոլով, մեկ բորշ](%D5%85%D5%B8%D5%A9%20%D5%B0%D5%B8%D5%AC%D5%B8%D5%BE%2C%20%D5%B4%D5%A5%D5%AF%20%D5%A2%D5%B8%D6%80%D5%B7%20%28hy%29.pdf) | 217 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D5%85%D5%B8%D5%A9%20%D5%B0%D5%B8%D5%AC%D5%B8%D5%BE%2C%20%D5%B4%D5%A5%D5%AF%20%D5%A2%D5%B8%D6%80%D5%B7%20%28hy%29.pdf) |
+| ქართული <img src="../readmes/bandeiras/ge.svg" width="20" alt=""> | [შვიდი ბრუნვა და ერთი ბორში](%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%90%20%E1%83%93%E1%83%90%20%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%91%E1%83%9D%E1%83%A0%E1%83%A8%E1%83%98%20%28ka%29.pdf) | 218 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%E1%83%98%20%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9C%E1%83%95%E1%83%90%20%E1%83%93%E1%83%90%20%E1%83%94%E1%83%A0%E1%83%97%E1%83%98%20%E1%83%91%E1%83%9D%E1%83%A0%E1%83%A8%E1%83%98%20%28ka%29.pdf) |
+| Türkçe <img src="../readmes/bandeiras/tr.svg" width="20" alt=""> | [Yedi Hâl, Bir Borş](Yedi%20H%C3%A2l%2C%20Bir%20Bor%C5%9F%20%28tr%29.pdf) | 205 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Yedi%20H%C3%A2l%2C%20Bir%20Bor%C5%9F%20%28tr%29.pdf) |
+| Azərbaycan dili <img src="../readmes/bandeiras/az.svg" width="20" alt=""> | [Yeddi Hal, Bir Borş](Yeddi%20Hal%2C%20Bir%20Bor%C5%9F%20%28az%29.pdf) | 205 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Yeddi%20Hal%2C%20Bir%20Bor%C5%9F%20%28az%29.pdf) |
+| Qırımtatar tili <img src="../readmes/bandeiras/crh.svg" width="20" alt=""> | [Yedi Keliş, Bir Borş](Yedi%20Keli%C5%9F%2C%20Bir%20Bor%C5%9F%20%28crh%29.pdf) | 203 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Yedi%20Keli%C5%9F%2C%20Bir%20Bor%C5%9F%20%28crh%29.pdf) |
+| Tiếng Việt <img src="../readmes/bandeiras/vn-sul.svg" width="20" alt=""> | [Bảy cách nấu một nồi borsch](B%E1%BA%A3y%20c%C3%A1ch%20n%E1%BA%A5u%20m%E1%BB%99t%20n%E1%BB%93i%20borsch%20%28vi%29.pdf) | 214 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/B%E1%BA%A3y%20c%C3%A1ch%20n%E1%BA%A5u%20m%E1%BB%99t%20n%E1%BB%93i%20borsch%20%28vi%29.pdf) |
+| עברית <img src="../readmes/bandeiras/il.svg" width="20" alt=""> | [שבע יחסות ובורשט אחד](%D7%A9%D7%91%D7%A2%20%D7%99%D7%97%D7%A1%D7%95%D7%AA%20%D7%95%D7%91%D7%95%D7%A8%D7%A9%D7%98%20%D7%90%D7%97%D7%93%20%28he%29.pdf) | 218 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D7%A9%D7%91%D7%A2%20%D7%99%D7%97%D7%A1%D7%95%D7%AA%20%D7%95%D7%91%D7%95%D7%A8%D7%A9%D7%98%20%D7%90%D7%97%D7%93%20%28he%29.pdf) |
+| ייִדיש <img src="../readmes/bandeiras/il.svg" width="20" alt=""> | [זיבן פֿאַלן און איין באָרשטש](%D7%96%D7%99%D7%91%D7%9F%20%D7%A4%D6%BF%D7%90%D6%B7%D7%9C%D7%9F%20%D7%90%D7%95%D7%9F%20%D7%90%D7%99%D7%99%D7%9F%20%D7%91%D7%90%D6%B8%D7%A8%D7%A9%D7%98%D7%A9%20%28yi%29.pdf) | 226 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D7%96%D7%99%D7%91%D7%9F%20%D7%A4%D6%BF%D7%90%D6%B7%D7%9C%D7%9F%20%D7%90%D7%95%D7%9F%20%D7%90%D7%99%D7%99%D7%9F%20%D7%91%D7%90%D6%B8%D7%A8%D7%A9%D7%98%D7%A9%20%28yi%29.pdf) |
+| العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [سبع حالات وصحن بورش](%D8%B3%D8%A8%D8%B9%20%D8%AD%D8%A7%D9%84%D8%A7%D8%AA%20%D9%88%D8%B5%D8%AD%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28ar%29.pdf) | 232 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D8%B3%D8%A8%D8%B9%20%D8%AD%D8%A7%D9%84%D8%A7%D8%AA%20%D9%88%D8%B5%D8%AD%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28ar%29.pdf) |
+| فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [هفت‌خانِ بورش](%D9%87%D9%81%D8%AA%20%D8%AE%D8%A7%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28fa%29.pdf) | 242 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D9%87%D9%81%D8%AA%20%D8%AE%D8%A7%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28fa%29.pdf) |
+| 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [七格一汤](%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B1%A4%20%28zh-Hans%29.pdf) | 212 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B1%A4%20%28zh-Hans%29.pdf) |
+| 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [七格一湯](%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28zh-Hant%29.pdf) | 213 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28zh-Hant%29.pdf) |
+| 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [七格一湯](%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28yue%29.pdf) | 214 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28yue%29.pdf) |
+| 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [七つの格とボルシチ一杯](%E4%B8%83%E3%81%A4%E3%81%AE%E6%A0%BC%E3%81%A8%E3%83%9C%E3%83%AB%E3%82%B7%E3%83%81%E4%B8%80%E6%9D%AF%20%28ja%29.pdf) | 224 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E3%81%A4%E3%81%AE%E6%A0%BC%E3%81%A8%E3%83%9C%E3%83%AB%E3%82%B7%E3%83%81%E4%B8%80%E6%9D%AF%20%28ja%29.pdf) |
+| 한국어 <img src="../readmes/bandeiras/kr.svg" width="20" alt=""> | [일곱 격과 보르시 한 그릇](%EC%9D%BC%EA%B3%B1%20%EA%B2%A9%EA%B3%BC%20%EB%B3%B4%EB%A5%B4%EC%8B%9C%20%ED%95%9C%20%EA%B7%B8%EB%A6%87%20%28ko%29.pdf) | 210 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%EC%9D%BC%EA%B3%B1%20%EA%B2%A9%EA%B3%BC%20%EB%B3%B4%EB%A5%B4%EC%8B%9C%20%ED%95%9C%20%EA%B7%B8%EB%A6%87%20%28ko%29.pdf) |
+
+Guides made by Athena's model. · Посібники створила модель Athena.
+
+[Back to the library · Повернутися до бібліотеки](../README.md)
+
+License · Ліцензія [Apache-2.0](../LICENSE)
+
+Athena Ergane
