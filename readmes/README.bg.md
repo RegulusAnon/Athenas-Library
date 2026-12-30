@@ -74,7 +74,7 @@ Athena's Library съществува, за да направи знанието
 
 Отворете списъка на някоя книга и щракнете върху език, за да четете PDF файла направо тук, в GitHub. В папката на книгата има и връзки за изтегляне.
 
-- 💻 **Програмиране:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Роботика](../Robotics/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Логика, LLM и агенти (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Програмиране:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Роботика](../Robotics/README.md) · 🦀 [Rust](../Rust/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Логика, LLM и агенти (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Изучаване на езици:** 🥐 [Френски <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Португалски за чужденци <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Испански за чужденци <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Руски за чужденци <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Гръцки за чужденци <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Латински <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Африкаанс за чужденци <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Арамейски <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [Каталонски за чужденци <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [Манджурски <img src="bandeiras/qing.svg" width="20" alt="">](../Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [Нидерландски за чужденци <img src="bandeiras/nl.svg" width="20" alt="">](../Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [Италиански за чужденци <img src="bandeiras/it.svg" width="20" alt="">](../Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [Опростен китайски за чужденци <img src="bandeiras/cn.svg" width="20" alt="">](../Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🧋 [Традиционен китайски за чужденци <img src="bandeiras/tw.svg" width="20" alt="">](../Traditional%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [Немски за чужденци <img src="bandeiras/de.svg" width="20" alt="">](../German%20language%20Guides%20by%20Athena/README.md) · 🫖 [Британски английски за чужденци <img src="bandeiras/gb.svg" width="20" alt="">](../British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [Иврит <img src="bandeiras/il.svg" width="20" alt="">](../Hebrew%20language%20Guides%20by%20Athena/README.md) · 🪔 [Коптски <img src="bandeiras/cruz-copta.png" width="20" alt="">](../Coptic%20language%20Guides%20by%20Athena/README.md) · 🌻 [Украински за чужденци <img src="bandeiras/ua.svg" width="20" alt="">](../Ukrainian%20language%20Guides%20by%20Athena/README.md) · 🥟 [Полски за чужденци <img src="bandeiras/pl.svg" width="20" alt="">](../Polish%20language%20Guides%20by%20Athena/README.md) · 🐆 [Киконго и китуба за чужденци <img src="bandeiras/kongo.svg" width="20" alt="">](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -355,6 +355,17 @@ Athena's Library съществува, за да направи знанието
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 它動了！現在教它停下來](../Robotics/%E5%AE%83%E5%8B%95%E4%BA%86%EF%BC%81%E7%8F%BE%E5%9C%A8%E6%95%99%E5%AE%83%E5%81%9C%E4%B8%8B%E4%BE%86%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 動いた！次は止まり方を教えよう](../Robotics/%E5%8B%95%E3%81%84%E3%81%9F%EF%BC%81%E6%AC%A1%E3%81%AF%E6%AD%A2%E3%81%BE%E3%82%8A%E6%96%B9%E3%82%92%E6%95%99%E3%81%88%E3%82%88%E3%81%86%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 움직였다! 이제 멈추는 법을 가르치자](../Robotics/%EC%9B%80%EC%A7%81%EC%98%80%EB%8B%A4%21%20%EC%9D%B4%EC%A0%9C%20%EB%A9%88%EC%B6%94%EB%8A%94%20%EB%B2%95%EC%9D%84%20%EA%B0%80%EB%A5%B4%EC%B9%98%EC%9E%90%20%28ko%29.pdf)
+
+</details>
+
+### [Rust](../Rust/README.md)
+
+Двугодишен учебник по Rust, от абсолютната нула до професионално ниво.
+
+<details>
+<summary>📖 Издания по езици (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Borrow Checker Só Quer o Seu Bem](../Rust/O%20Borrow%20Checker%20S%C3%B3%20Quer%20o%20Seu%20Bem%20-%20Guia%20de%20Rust%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 

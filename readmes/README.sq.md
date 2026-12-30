@@ -74,7 +74,7 @@ Dhe bëhet më e mirë me përdorimin. Nëse gjeni një gabim ose një përkthim
 
 Hapni listën e një libri dhe klikoni mbi një gjuhë për ta lexuar PDF-në pikërisht këtu, në GitHub. Dosja e librit ka edhe lidhjet për shkarkim.
 
-- 💻 **Programim:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Robotikë](../Robotics/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logjikë, LLM dhe agjentë (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Programim:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Robotikë](../Robotics/README.md) · 🦀 [Rust](../Rust/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Logjikë, LLM dhe agjentë (Mr. Claude's Guide for Young Programmers)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Mësimi i gjuhëve:** 🥐 [Frëngjisht <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Portugalisht për të huaj <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Spanjisht për të huaj <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Rusisht për të huaj <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Greqisht për të huaj <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latinisht <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Afrikanisht për të huaj <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Aramaisht <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [Katalanisht për të huaj <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [Mançurisht <img src="bandeiras/qing.svg" width="20" alt="">](../Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [Holandisht për të huaj <img src="bandeiras/nl.svg" width="20" alt="">](../Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [Italisht për të huaj <img src="bandeiras/it.svg" width="20" alt="">](../Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [Kinezisht e thjeshtuar për të huaj <img src="bandeiras/cn.svg" width="20" alt="">](../Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🧋 [Kinezisht tradicionale për të huaj <img src="bandeiras/tw.svg" width="20" alt="">](../Traditional%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [Gjermanisht për të huaj <img src="bandeiras/de.svg" width="20" alt="">](../German%20language%20Guides%20by%20Athena/README.md) · 🫖 [Anglishte britanike për të huaj <img src="bandeiras/gb.svg" width="20" alt="">](../British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [Hebraisht <img src="bandeiras/il.svg" width="20" alt="">](../Hebrew%20language%20Guides%20by%20Athena/README.md) · 🪔 [Koptisht <img src="bandeiras/cruz-copta.png" width="20" alt="">](../Coptic%20language%20Guides%20by%20Athena/README.md) · 🌻 [Ukrainisht për të huaj <img src="bandeiras/ua.svg" width="20" alt="">](../Ukrainian%20language%20Guides%20by%20Athena/README.md) · 🥟 [Polonisht për të huaj <img src="bandeiras/pl.svg" width="20" alt="">](../Polish%20language%20Guides%20by%20Athena/README.md) · 🐆 [Kikongo dhe kituba për të huaj <img src="bandeiras/kongo.svg" width="20" alt="">](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -355,6 +355,17 @@ Udhëzues i plotë për robotikën dhe mekatronikën, nga LED-i i parë te robot
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 它動了！現在教它停下來](../Robotics/%E5%AE%83%E5%8B%95%E4%BA%86%EF%BC%81%E7%8F%BE%E5%9C%A8%E6%95%99%E5%AE%83%E5%81%9C%E4%B8%8B%E4%BE%86%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 動いた！次は止まり方を教えよう](../Robotics/%E5%8B%95%E3%81%84%E3%81%9F%EF%BC%81%E6%AC%A1%E3%81%AF%E6%AD%A2%E3%81%BE%E3%82%8A%E6%96%B9%E3%82%92%E6%95%99%E3%81%88%E3%82%88%E3%81%86%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 움직였다! 이제 멈추는 법을 가르치자](../Robotics/%EC%9B%80%EC%A7%81%EC%98%80%EB%8B%A4%21%20%EC%9D%B4%EC%A0%9C%20%EB%A9%88%EC%B6%94%EB%8A%94%20%EB%B2%95%EC%9D%84%20%EA%B0%80%EB%A5%B4%EC%B9%98%EC%9E%90%20%28ko%29.pdf)
+
+</details>
+
+### [Rust](../Rust/README.md)
+
+Udhëzues dyvjeçar për Rust, nga zeroja absolute deri në nivel profesional.
+
+<details>
+<summary>📖 Botimet sipas gjuhës (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Borrow Checker Só Quer o Seu Bem](../Rust/O%20Borrow%20Checker%20S%C3%B3%20Quer%20o%20Seu%20Bem%20-%20Guia%20de%20Rust%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 

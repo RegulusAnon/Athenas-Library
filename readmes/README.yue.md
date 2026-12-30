@@ -74,7 +74,7 @@ Athena's Library 存在，係為咗用傳統、搞笑又詳細嘅方式，令知
 
 打開本書嘅清單，撳一種語言，就可以直接喺 GitHub 睇 PDF。本書嘅資料夾入面仲有下載連結。
 
-- 💻 **編程:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [機械人](../Robotics/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [邏輯、LLM 同 agent (Claude Sir 畀後生程式員嘅天書)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **編程:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [機械人](../Robotics/README.md) · 🦀 [Rust](../Rust/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [邏輯、LLM 同 agent (Claude Sir 畀後生程式員嘅天書)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **學語言:** 🥐 [法文 <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [葡萄牙文（寫畀外國人） <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [西班牙文（寫畀外國人） <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [俄文（寫畀外國人） <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [希臘文（寫畀外國人） <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [拉丁文 <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [南非語（寫畀外國人） <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [亞蘭文 <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [加泰隆尼亞文（寫畀外國人） <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [滿文 <img src="bandeiras/qing.svg" width="20" alt="">](../Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [荷蘭文（寫畀外國人） <img src="bandeiras/nl.svg" width="20" alt="">](../Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [意大利文（寫畀外國人） <img src="bandeiras/it.svg" width="20" alt="">](../Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [普通話同簡體字（寫畀外國人） <img src="bandeiras/cn.svg" width="20" alt="">](../Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🧋 [國語同繁體字（寫畀外國人） <img src="bandeiras/tw.svg" width="20" alt="">](../Traditional%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [德文（寫畀外國人） <img src="bandeiras/de.svg" width="20" alt="">](../German%20language%20Guides%20by%20Athena/README.md) · 🫖 [英式英文（寫畀外國人） <img src="bandeiras/gb.svg" width="20" alt="">](../British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [希伯來文 <img src="bandeiras/il.svg" width="20" alt="">](../Hebrew%20language%20Guides%20by%20Athena/README.md) · 🪔 [科普特文 <img src="bandeiras/cruz-copta.png" width="20" alt="">](../Coptic%20language%20Guides%20by%20Athena/README.md) · 🌻 [烏克蘭文（寫畀外國人） <img src="bandeiras/ua.svg" width="20" alt="">](../Ukrainian%20language%20Guides%20by%20Athena/README.md) · 🥟 [波蘭文（寫畀外國人） <img src="bandeiras/pl.svg" width="20" alt="">](../Polish%20language%20Guides%20by%20Athena/README.md) · 🐆 [剛果語同吉土巴語（寫畀外國人） <img src="bandeiras/kongo.svg" width="20" alt="">](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -355,6 +355,17 @@ Athena's Library 存在，係為咗用傳統、搞笑又詳細嘅方式，令知
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 它動了！現在教它停下來](../Robotics/%E5%AE%83%E5%8B%95%E4%BA%86%EF%BC%81%E7%8F%BE%E5%9C%A8%E6%95%99%E5%AE%83%E5%81%9C%E4%B8%8B%E4%BE%86%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 動いた！次は止まり方を教えよう](../Robotics/%E5%8B%95%E3%81%84%E3%81%9F%EF%BC%81%E6%AC%A1%E3%81%AF%E6%AD%A2%E3%81%BE%E3%82%8A%E6%96%B9%E3%82%92%E6%95%99%E3%81%88%E3%82%88%E3%81%86%20%28ja%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 움직였다! 이제 멈추는 법을 가르치자](../Robotics/%EC%9B%80%EC%A7%81%EC%98%80%EB%8B%A4%21%20%EC%9D%B4%EC%A0%9C%20%EB%A9%88%EC%B6%94%EB%8A%94%20%EB%B2%95%EC%9D%84%20%EA%B0%80%EB%A5%B4%EC%B9%98%EC%9E%90%20%28ko%29.pdf)
+
+</details>
+
+### [Rust](../Rust/README.md)
+
+由第一句 `cargo new` 到系統程式設計，為期兩年嘅 Rust 指南。
+
+<details>
+<summary>📖 各種語言版本 (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Borrow Checker Só Quer o Seu Bem](../Rust/O%20Borrow%20Checker%20S%C3%B3%20Quer%20o%20Seu%20Bem%20-%20Guia%20de%20Rust%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 
