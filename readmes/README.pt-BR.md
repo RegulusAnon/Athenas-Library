@@ -74,7 +74,7 @@ E ele melhora com o uso. Se você encontrar um erro ou uma tradução que soe es
 
 Abra a lista de um livro e clique num idioma para ler o PDF aqui mesmo, no GitHub. A pasta do livro tem também os links de download.
 
-- 💻 **Programação:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Robótica](../Robotics/README.md) · 🦀 [Rust](../Rust/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Lógica, LLMs e agentes (Guia do Claudão)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Programação:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Robótica](../Robotics/README.md) · 🦀 [Rust](../Rust/README.md) · 🐘 [PHP](../PHP/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Lógica, LLMs e agentes (Guia do Claudão)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Aprender idiomas:** 🥐 [Francês <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Português para estrangeiros <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Espanhol para estrangeiros <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Russo para estrangeiros <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Grego para estrangeiros <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Latim <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Africâner para estrangeiros <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Aramaico <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [Catalão para estrangeiros <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [Manchu <img src="bandeiras/qing.svg" width="20" alt="">](../Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [Holandês para estrangeiros <img src="bandeiras/nl.svg" width="20" alt="">](../Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [Italiano para estrangeiros <img src="bandeiras/it.svg" width="20" alt="">](../Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [Chinês simplificado para estrangeiros <img src="bandeiras/cn.svg" width="20" alt="">](../Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🧋 [Chinês tradicional para estrangeiros <img src="bandeiras/tw.svg" width="20" alt="">](../Traditional%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [Alemão para estrangeiros <img src="bandeiras/de.svg" width="20" alt="">](../German%20language%20Guides%20by%20Athena/README.md) · 🫖 [Inglês britânico para estrangeiros <img src="bandeiras/gb.svg" width="20" alt="">](../British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [Hebraico <img src="bandeiras/il.svg" width="20" alt="">](../Hebrew%20language%20Guides%20by%20Athena/README.md) · 🪔 [Copta <img src="bandeiras/cruz-copta.png" width="20" alt="">](../Coptic%20language%20Guides%20by%20Athena/README.md) · 🌻 [Ucraniano para estrangeiros <img src="bandeiras/ua.svg" width="20" alt="">](../Ukrainian%20language%20Guides%20by%20Athena/README.md) · 🥟 [Polonês para estrangeiros <img src="bandeiras/pl.svg" width="20" alt="">](../Polish%20language%20Guides%20by%20Athena/README.md) · 🐆 [Kikongo e kituba para estrangeiros <img src="bandeiras/kongo.svg" width="20" alt="">](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -366,6 +366,17 @@ Guia de Rust em dois anos, do primeiro `cargo new` à programação de sistemas.
 <summary>📖 Edições por idioma (1)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Borrow Checker Só Quer o Seu Bem](../Rust/O%20Borrow%20Checker%20S%C3%B3%20Quer%20o%20Seu%20Bem%20-%20Guia%20de%20Rust%20em%202%20anos%20%28pt-BR%29.pdf)
+
+</details>
+
+### [Não Aceite `$_GET` de Estranhos](../PHP/README.md)
+
+Guia de PHP em dois anos, do primeiro `echo` ao trabalho profissional com Laravel.
+
+<details>
+<summary>📖 Edições por idioma (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Aceite `$_GET` de Estranhos](../PHP/N%C3%A3o%20Aceite%20%24_GET%20de%20Estranhos%20-%20Guia%20de%20PHP%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 

@@ -76,7 +76,7 @@
 
 افتح قائمة أي كتاب وانقر لغةً لتقرأ ملف PDF هنا مباشرة على GitHub. وفي مجلد الكتاب روابط التنزيل أيضًا.
 
-- ‏💻 **البرمجة:** ☕ [⁦Java⁩](../Java/README.md) · 🧱 [⁦HTML⁩](../HTML/README.md) · 🟨 [⁦JavaScript⁩](../JavaScript/README.md) · ⚙️ [⁦C⁩](../C/README.md) · 🚀 [⁦C++⁩](../C%2B%2B/README.md) · 🗄️ [⁦SQL⁩](../SQL/README.md) · 🔌 [⁦Arduino⁩](../Arduino/README.md) · 🦾 [الروبوتات](../Robotics/README.md) · 🦀 [⁦Rust⁩](../Rust/README.md) · 🐍 [⁦Python⁩](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [المنطق والنماذج اللغوية الكبيرة (LLM) والوكلاء (دليل الشيخ كلود للمبرمجين الشباب)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- ‏💻 **البرمجة:** ☕ [⁦Java⁩](../Java/README.md) · 🧱 [⁦HTML⁩](../HTML/README.md) · 🟨 [⁦JavaScript⁩](../JavaScript/README.md) · ⚙️ [⁦C⁩](../C/README.md) · 🚀 [⁦C++⁩](../C%2B%2B/README.md) · 🗄️ [⁦SQL⁩](../SQL/README.md) · 🔌 [⁦Arduino⁩](../Arduino/README.md) · 🦾 [الروبوتات](../Robotics/README.md) · 🦀 [⁦Rust⁩](../Rust/README.md) · 🐘 [⁦PHP⁩](../PHP/README.md) · 🐍 [⁦Python⁩](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [المنطق والنماذج اللغوية الكبيرة (LLM) والوكلاء (دليل الشيخ كلود للمبرمجين الشباب)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - ‏🗣️ **تعلّم اللغات:** 🥐 [الفرنسية <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [البرتغالية للأجانب <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [الإسبانية للأجانب <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [الروسية للأجانب <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [اليونانية للأجانب <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [اللاتينية <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [الأفريكانية للأجانب <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [الآرامية <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [الكتالانية للأجانب <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [المانشوية <img src="bandeiras/qing.svg" width="20" alt="">](../Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [الهولندية للأجانب <img src="bandeiras/nl.svg" width="20" alt="">](../Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [الإيطالية للأجانب <img src="bandeiras/it.svg" width="20" alt="">](../Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [الصينية المبسطة للأجانب <img src="bandeiras/cn.svg" width="20" alt="">](../Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🧋 [الصينية التقليدية للأجانب <img src="bandeiras/tw.svg" width="20" alt="">](../Traditional%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [الألمانية للأجانب <img src="bandeiras/de.svg" width="20" alt="">](../German%20language%20Guides%20by%20Athena/README.md) · 🫖 [الإنجليزية البريطانية للأجانب <img src="bandeiras/gb.svg" width="20" alt="">](../British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [العبرية <img src="bandeiras/il.svg" width="20" alt="">](../Hebrew%20language%20Guides%20by%20Athena/README.md) · 🪔 [القبطية <img src="bandeiras/cruz-copta.png" width="20" alt="">](../Coptic%20language%20Guides%20by%20Athena/README.md) · 🌻 [الأوكرانية للأجانب <img src="bandeiras/ua.svg" width="20" alt="">](../Ukrainian%20language%20Guides%20by%20Athena/README.md) · 🥟 [البولندية للأجانب <img src="bandeiras/pl.svg" width="20" alt="">](../Polish%20language%20Guides%20by%20Athena/README.md) · 🐆 [الكيكونغو والكيتوبا للأجانب <img src="bandeiras/kongo.svg" width="20" alt="">](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -368,6 +368,17 @@
 <summary>📖 الطبعات حسب اللغة (1)</summary>
 
 - ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Borrow Checker Só Quer o Seu Bem⁩](../Rust/O%20Borrow%20Checker%20S%C3%B3%20Quer%20o%20Seu%20Bem%20-%20Guia%20de%20Rust%20em%202%20anos%20%28pt-BR%29.pdf)
+
+</details>
+
+### ‏[PHP](../PHP/README.md)
+
+دليل PHP في سنتين، من الصفر المطلق إلى المستوى المهني.
+
+<details>
+<summary>📖 الطبعات حسب اللغة (1)</summary>
+
+- ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Aceite `$_GET` de Estranhos⁩](../PHP/N%C3%A3o%20Aceite%20%24_GET%20de%20Estranhos%20-%20Guia%20de%20PHP%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 

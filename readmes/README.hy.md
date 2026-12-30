@@ -74,7 +74,7 @@ Athena's Library-ն ստեղծվել է, որպեսզի գիտելիքը դար�
 
 Բացեք գրքի ցանկը և սեղմեք լեզվի վրա՝ PDF-ը հենց այստեղ՝ GitHub-ում կարդալու համար։ Գրքի պանակում կան նաև ներբեռնման հղումները։
 
-- 💻 **Ծրագրավորում:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Ռոբոտաշինություն](../Robotics/README.md) · 🦀 [Rust](../Rust/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Տրամաբանություն, LLM-ներ և գործակալներ (Ընկեր Կլոդի ուղեցույցը)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
+- 💻 **Ծրագրավորում:** ☕ [Java](../Java/README.md) · 🧱 [HTML](../HTML/README.md) · 🟨 [JavaScript](../JavaScript/README.md) · ⚙️ [C](../C/README.md) · 🚀 [C++](../C%2B%2B/README.md) · 🗄️ [SQL](../SQL/README.md) · 🔌 [Arduino](../Arduino/README.md) · 🦾 [Ռոբոտաշինություն](../Robotics/README.md) · 🦀 [Rust](../Rust/README.md) · 🐘 [PHP](../PHP/README.md) · 🐍 [Python](../Python%20do%20Zero%20Absoluto/README.md) · 🤖 [Տրամաբանություն, LLM-ներ և գործակալներ (Ընկեր Կլոդի ուղեցույցը)](../O%20Guia%20do%20Claud%C3%A3o/README.md)
 - 🗣️ **Լեզուների ուսուցում:** 🥐 [Ֆրանսերեն <img src="bandeiras/fr.svg" width="20" alt="">](../French%20language%20Guides%20by%20Athena/README.md) · 🦜 [Պորտուգալերեն օտարերկրացիների համար <img src="bandeiras/br.svg" width="20" alt="">](../Portuguese%20language%20Guides%20by%20Athena/README.md) · 🥘 [Իսպաներեն օտարերկրացիների համար <img src="bandeiras/es.svg" width="20" alt="">](../Spanish%20language%20Guides%20by%20Athena/README.md) · 🪆 [Ռուսերեն օտարերկրացիների համար <img src="bandeiras/ru.svg" width="20" alt="">](../Russian%20language%20Guides%20by%20Athena/README.md) · 🏺 [Հունարեն օտարերկրացիների համար <img src="bandeiras/gr.svg" width="20" alt="">](../Greek%20language%20Guides%20by%20Athena/README.md) · 🏛️ [Լատիներեն <img src="bandeiras/va.svg" width="20" alt="">](../Latin%20language%20Guides%20by%20Athena/README.md) · 🦓 [Աֆրիկաանս օտարերկրացիների համար <img src="bandeiras/af-vryheidsvlag.png" width="20" alt="">](../Afrikaans%20language%20Guides%20by%20Athena/README.md) · 🪶 [Արամեերեն <img src="bandeiras/arameu-siriaca.svg" width="20" alt="">](../Aramaic%20language%20Guides%20by%20Athena/README.md) · 🐉 [Կատալաներեն օտարերկրացիների համար <img src="bandeiras/es-ct.svg" width="20" alt="">](../Catalan%20language%20Guides%20by%20Athena/README.md) · 🏹 [Մանջուրերեն <img src="bandeiras/qing.svg" width="20" alt="">](../Manchu%20language%20Guides%20by%20Athena/README.md) · 🌷 [Նիդերլանդերեն օտարերկրացիների համար <img src="bandeiras/nl.svg" width="20" alt="">](../Dutch%20language%20Guides%20by%20Athena/README.md) · 🍝 [Իտալերեն օտարերկրացիների համար <img src="bandeiras/it.svg" width="20" alt="">](../Italian%20language%20Guides%20by%20Athena/README.md) · 🐼 [Պարզեցված չինարեն օտարերկրացիների համար <img src="bandeiras/cn.svg" width="20" alt="">](../Simplified%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🧋 [Ավանդական չինարեն օտարերկրացիների համար <img src="bandeiras/tw.svg" width="20" alt="">](../Traditional%20Chinese%20language%20Guides%20by%20Athena/README.md) · 🥨 [Գերմաներեն օտարերկրացիների համար <img src="bandeiras/de.svg" width="20" alt="">](../German%20language%20Guides%20by%20Athena/README.md) · 🫖 [Բրիտանական անգլերեն օտարերկրացիների համար <img src="bandeiras/gb.svg" width="20" alt="">](../British%20English%20language%20Guides%20by%20Athena/README.md) · 🕎 [Եբրայերեն <img src="bandeiras/il.svg" width="20" alt="">](../Hebrew%20language%20Guides%20by%20Athena/README.md) · 🪔 [Ղպտերեն <img src="bandeiras/cruz-copta.png" width="20" alt="">](../Coptic%20language%20Guides%20by%20Athena/README.md) · 🌻 [Ուկրաիներեն օտարերկրացիների համար <img src="bandeiras/ua.svg" width="20" alt="">](../Ukrainian%20language%20Guides%20by%20Athena/README.md) · 🥟 [Լեհերեն օտարերկրացիների համար <img src="bandeiras/pl.svg" width="20" alt="">](../Polish%20language%20Guides%20by%20Athena/README.md) · 🐆 [Կիկոնգո և կիտուբա օտարերկրացիների համար <img src="bandeiras/kongo.svg" width="20" alt="">](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/README.md)
 
 <details>
@@ -366,6 +366,17 @@ Rust-ի երկամյա ձեռնարկ՝ բացարձակ զրոյից մինչև
 <summary>📖 Հրատարակություններն ըստ լեզվի (1)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Borrow Checker Só Quer o Seu Bem](../Rust/O%20Borrow%20Checker%20S%C3%B3%20Quer%20o%20Seu%20Bem%20-%20Guia%20de%20Rust%20em%202%20anos%20%28pt-BR%29.pdf)
+
+</details>
+
+### [PHP](../PHP/README.md)
+
+PHP-ի երկամյա ձեռնարկ՝ բացարձակ զրոյից մինչև մասնագիտական մակարդակ։
+
+<details>
+<summary>📖 Հրատարակություններն ըստ լեզվի (1)</summary>
+
+- [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Aceite `$_GET` de Estranhos](../PHP/N%C3%A3o%20Aceite%20%24_GET%20de%20Estranhos%20-%20Guia%20de%20PHP%20em%202%20anos%20%28pt-BR%29.pdf)
 
 </details>
 
