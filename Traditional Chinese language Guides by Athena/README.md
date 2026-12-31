@@ -7,7 +7,7 @@ Chinese (Mandarin, in traditional characters) from the first *nǐ hǎo* to the l
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 20
+Editions in this folder: 21
 
 ## 給外國人的繁體中文指南 <img src="../readmes/bandeiras/tw.svg" width="20" alt="">
 
@@ -15,7 +15,7 @@ Editions in this folder: 20
 
 點選書名，即可在這裡用 GitHub 的閱讀器閱讀 PDF。如果閱讀器載入緩慢或打不開，請使用下載連結。
 
-本資料夾中的版本數：20
+本資料夾中的版本數：21
 
 | Language · 語言 | Read on GitHub · 在 GitHub 上閱讀 | Pages · 頁數 | File · 檔案 |
 | --- | --- | ---: | --- |
@@ -35,6 +35,7 @@ Editions in this folder: 20
 | עברית <img src="../readmes/bandeiras/il.svg" width="20" alt=""> | [לדרקון יש שישה־עשר קווים](%D7%9C%D7%93%D7%A8%D7%A7%D7%95%D7%9F%20%D7%99%D7%A9%20%D7%A9%D7%99%D7%A9%D7%94%D6%BE%D7%A2%D7%A9%D7%A8%20%D7%A7%D7%95%D7%95%D7%99%D7%9D%20%28he%29.pdf) | 269 | [Download · 下載](https://github.com/RegulusAnon/Athenas-Library/raw/main/Traditional%20Chinese%20language%20Guides%20by%20Athena/%D7%9C%D7%93%D7%A8%D7%A7%D7%95%D7%9F%20%D7%99%D7%A9%20%D7%A9%D7%99%D7%A9%D7%94%D6%BE%D7%A2%D7%A9%D7%A8%20%D7%A7%D7%95%D7%95%D7%99%D7%9D%20%28he%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [للتنّين ستة عشر خطًّا](%D9%84%D9%84%D8%AA%D9%86%D9%91%D9%8A%D9%86%20%D8%B3%D8%AA%D8%A9%20%D8%B9%D8%B4%D8%B1%20%D8%AE%D8%B7%D9%8B%D9%91%D8%A7%20%28ar%29.pdf) | 265 | [Download · 下載](https://github.com/RegulusAnon/Athenas-Library/raw/main/Traditional%20Chinese%20language%20Guides%20by%20Athena/%D9%84%D9%84%D8%AA%D9%86%D9%91%D9%8A%D9%86%20%D8%B3%D8%AA%D8%A9%20%D8%B9%D8%B4%D8%B1%20%D8%AE%D8%B7%D9%8B%D9%91%D8%A7%20%28ar%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [اژدها شانزده خط دارد](%D8%A7%DA%98%D8%AF%D9%87%D8%A7%20%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%20%D8%AE%D8%B7%20%D8%AF%D8%A7%D8%B1%D8%AF%20%28fa%29.pdf) | 271 | [Download · 下載](https://github.com/RegulusAnon/Athenas-Library/raw/main/Traditional%20Chinese%20language%20Guides%20by%20Athena/%D8%A7%DA%98%D8%AF%D9%87%D8%A7%20%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%20%D8%AE%D8%B7%20%D8%AF%D8%A7%D8%B1%D8%AF%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Diya Min Ne Hesp e](Diya%20Min%20Ne%20Hesp%20e%20%28ku%29.pdf) | 253 | [Download · 下載](https://github.com/RegulusAnon/Athenas-Library/raw/main/Traditional%20Chinese%20language%20Guides%20by%20Athena/Diya%20Min%20Ne%20Hesp%20e%20%28ku%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [龙五画，龍十六画](%E9%BE%99%E4%BA%94%E7%94%BB%EF%BC%8C%E9%BE%8D%E5%8D%81%E5%85%AD%E7%94%BB%20%28zh-Hans%29.pdf) | 280 | [Download · 下載](https://github.com/RegulusAnon/Athenas-Library/raw/main/Traditional%20Chinese%20language%20Guides%20by%20Athena/%E9%BE%99%E4%BA%94%E7%94%BB%EF%BC%8C%E9%BE%8D%E5%8D%81%E5%85%AD%E7%94%BB%20%28zh-Hans%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [條龍有十六畫](%E6%A2%9D%E9%BE%8D%E6%9C%89%E5%8D%81%E5%85%AD%E7%95%AB%20%28yue%29.pdf) | 259 | [Download · 下載](https://github.com/RegulusAnon/Athenas-Library/raw/main/Traditional%20Chinese%20language%20Guides%20by%20Athena/%E6%A2%9D%E9%BE%8D%E6%9C%89%E5%8D%81%E5%85%AD%E7%95%AB%20%28yue%29.pdf) |
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [「龍」は十六画](%E3%80%8C%E9%BE%8D%E3%80%8D%E3%81%AF%E5%8D%81%E5%85%AD%E7%94%BB%20%28ja%29.pdf) | 265 | [Download · 下載](https://github.com/RegulusAnon/Athenas-Library/raw/main/Traditional%20Chinese%20language%20Guides%20by%20Athena/%E3%80%8C%E9%BE%8D%E3%80%8D%E3%81%AF%E5%8D%81%E5%85%AD%E7%94%BB%20%28ja%29.pdf) |
