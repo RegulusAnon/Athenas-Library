@@ -724,7 +724,7 @@
 کاتالان از نخستین *bon dia* تا آخرین *Déu n’hi do*، با ویرایشی جداگانه برای گویشوران هر زبان.
 
 <details>
-<summary>📖 ویرایش‌ها به تفکیک زبان (22)</summary>
+<summary>📖 ویرایش‌ها به تفکیک زبان (23)</summary>
 
 - ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Nem Espanhol, Nem Francês, Muito Pelo Contrário⁩](../Catalan%20language%20Guides%20by%20Athena/Nem%20Espanhol%2C%20Nem%20Franc%C3%AAs%2C%20Muito%20Pelo%20Contr%C3%A1rio%20%28pt-BR%29.pdf)
 - ‏[⁦English <img src="bandeiras/gb.svg" width="20" alt="">: Going, Going, Went⁩](../Catalan%20language%20Guides%20by%20Athena/Going%2C%20Going%2C%20Went%20%28en%29.pdf)
@@ -743,6 +743,7 @@
 - ‏[⁦Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Mahakimu Kumi na Sita na Ini Moja⁩](../Catalan%20language%20Guides%20by%20Athena/Mahakimu%20Kumi%20na%20Sita%20na%20Ini%20Moja%20%28sw%29.pdf)
 - ‏[⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: أعيدوا إلينا الباذنجان⁩](../Catalan%20language%20Guides%20by%20Athena/%D8%A3%D8%B9%D9%8A%D8%AF%D9%88%D8%A7%20%D8%A5%D9%84%D9%8A%D9%86%D8%A7%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86%20%28ar%29.pdf)
 - ‏[⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بادمجان بم در بارسلون⁩](../Catalan%20language%20Guides%20by%20Athena/%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86%20%D8%A8%D9%85%20%D8%AF%D8%B1%20%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%20%28fa%29.pdf)
+- ‏[⁦Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Ez Diçim Bixwim, Min Xwar!⁩](../Catalan%20language%20Guides%20by%20Athena/Ez%20Di%C3%A7im%20Bixwim%2C%20Min%20Xwar%21%20%28ku%29.pdf)
 - ‏[⁦हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: सोलह आने कातालान⁩](../Catalan%20language%20Guides%20by%20Athena/%E0%A4%B8%E0%A5%8B%E0%A4%B2%E0%A4%B9%20%E0%A4%86%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%28hi%29.pdf)
 - ‏[⁦বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: ষোলো বিচারক, ষোলো আনা কাতালান⁩](../Catalan%20language%20Guides%20by%20Athena/%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%2C%20%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%86%E0%A6%A8%E0%A6%BE%20%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%20%28bn%29.pdf)
 - ‏[⁦繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 加泰，不太難⁩](../Catalan%20language%20Guides%20by%20Athena/%E5%8A%A0%E6%B3%B0%EF%BC%8C%E4%B8%8D%E5%A4%AA%E9%9B%A3%20%28zh-Hant%29.pdf)
