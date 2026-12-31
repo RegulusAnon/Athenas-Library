@@ -656,7 +656,7 @@ Klassik latın dili: sıfırdan Vergiliyə qədər, hər dildə danışanlar ü�
 Afrikaans dili: ilk *goeiemôre* sözündən son *ja-nee* sözünə qədər, hər dildə danışanlar üçün ayrıca nəşrlə.
 
 <details>
-<summary>📖 Dillər üzrə nəşrlər (26)</summary>
+<summary>📖 Dillər üzrə nəşrlər (27)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Não Sei Não, Mas Vou Aprender](../Afrikaans%20language%20Guides%20by%20Athena/N%C3%A3o%20Sei%20N%C3%A3o%2C%20Mas%20Vou%20Aprender%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I Don’t Know Nothing (Yet)](../Afrikaans%20language%20Guides%20by%20Athena/I%20Don%27t%20Know%20Nothing%20%28Yet%29%20%28en%29.pdf)
@@ -677,6 +677,7 @@ Afrikaans dili: ilk *goeiemôre* sözündən son *ja-nee* sözünə qədər, hə
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Haba na Haba, Nie na Nie](../Afrikaans%20language%20Guides%20by%20Athena/Haba%20na%20Haba%2C%20Nie%20na%20Nie%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: لا مرّتين، وأهلًا ألف مرّة⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D9%84%D8%A7%20%D9%85%D8%B1%D9%91%D8%AA%D9%8A%D9%86%D8%8C%20%D9%88%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%A3%D9%84%D9%81%20%D9%85%D8%B1%D9%91%D8%A9%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: تا دو نشه، nie نشه⁩](../Afrikaans%20language%20Guides%20by%20Athena/%D8%AA%D8%A7%20%D8%AF%D9%88%20%D9%86%D8%B4%D9%87%D8%8C%20nie%20%D9%86%D8%B4%D9%87%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Kar Erebe Ye, Mal Dîn e](../Afrikaans%20language%20Guides%20by%20Athena/Kar%20Erebe%20Ye%2C%20Mal%20D%C3%AEn%20e%20%28ku%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: एक nie से भले दो](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A4%8F%E0%A4%95%20nie%20%E0%A4%B8%E0%A5%87%20%E0%A4%AD%E0%A4%B2%E0%A5%87%20%E0%A4%A6%E0%A5%8B%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: একটা না-তে হয় না](../Afrikaans%20language%20Guides%20by%20Athena/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A7%87%20%E0%A6%B9%E0%A6%AF%E0%A6%BC%20%E0%A6%A8%E0%A6%BE%20%28bn%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 一不做，二不休](../Afrikaans%20language%20Guides%20by%20Athena/%E4%B8%80%E4%B8%8D%E5%81%9A%EF%BC%8C%E4%BA%8C%E4%B8%8D%E4%BC%91%20%28zh-Hans%29.pdf)
