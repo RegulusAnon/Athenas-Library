@@ -7,7 +7,7 @@ A complete two-year guide to Java, from your first “Hello, world!” to profes
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 25
+Editions in this folder: 26
 
 | Language | Read on GitHub | Pages | File |
 | --- | --- | ---: | --- |
@@ -31,6 +31,7 @@ Editions in this folder: 25
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [خذ معطفك، ولا تنسَ try-catch](%D8%AE%D8%B0%20%D9%85%D8%B9%D8%B7%D9%81%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%8E%20try-catch%20%28ar%29.pdf) | 246 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%D8%AE%D8%B0%20%D9%85%D8%B9%D8%B7%D9%81%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%8E%20try-catch%20%28ar%29.pdf) |
 | العربية الخليجية <img src="../readmes/bandeiras/ae.svg" width="20" alt=""> | [خذ جاكيتك، ولا تنسى try-catch](%D8%AE%D8%B0%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%89%20try-catch%20%28afb%29.pdf) | 247 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%D8%AE%D8%B0%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%D9%83%D8%8C%20%D9%88%D9%84%D8%A7%20%D8%AA%D9%86%D8%B3%D9%89%20try-catch%20%28afb%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [پالتویت را بردار، همراه با try-catch](%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf) | 255 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%D9%BE%D8%A7%D9%84%D8%AA%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%8C%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A8%D8%A7%20try-catch%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Sako û try-catch ji bîr neke](Sako%20%C3%BB%20try-catch%20ji%20b%C3%AEr%20neke%20%28ku%29.pdf) | 251 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/Sako%20%C3%BB%20try-catch%20ji%20b%C3%AEr%20neke%20%28ku%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [带上外套，还有 try-catch](%E5%B8%A6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E8%BF%98%E6%9C%89%20try-catch%20%28zh-Hans%29.pdf) | 247 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%E5%B8%A6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E8%BF%98%E6%9C%89%20try-catch%20%28zh-Hans%29.pdf) |
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [帶上外套，還有 try-catch](%E5%B8%B6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E9%82%84%E6%9C%89%20try-catch%20%28zh-Hant%29.pdf) | 247 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%E5%B8%B6%E4%B8%8A%E5%A4%96%E5%A5%97%EF%BC%8C%E9%82%84%E6%9C%89%20try-catch%20%28zh-Hant%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [着返件褸，包返個 try-catch](%E7%9D%80%E8%BF%94%E4%BB%B6%E8%A4%B8%EF%BC%8C%E5%8C%85%E8%BF%94%E5%80%8B%20try-catch%20%28yue%29.pdf) | 245 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Java/%E7%9D%80%E8%BF%94%E4%BB%B6%E8%A4%B8%EF%BC%8C%E5%8C%85%E8%BF%94%E5%80%8B%20try-catch%20%28yue%29.pdf) |
