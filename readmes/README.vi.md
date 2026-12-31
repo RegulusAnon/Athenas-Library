@@ -935,7 +935,7 @@ Tiếng Trung (phổ thông, chữ giản thể) từ câu *nǐ hǎo* đầu ti�
 Tiếng Trung (phổ thông, chữ phồn thể) từ câu *nǐ hǎo* đầu tiên đến câu *màn zǒu* cuối cùng, với ấn bản riêng cho người nói từng ngôn ngữ.
 
 <details>
-<summary>📖 Ấn bản theo ngôn ngữ (20)</summary>
+<summary>📖 Ấn bản theo ngôn ngữ (21)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Dragão Tem Dezesseis Traços](../Traditional%20Chinese%20language%20Guides%20by%20Athena/O%20Drag%C3%A3o%20Tem%20Dezesseis%20Tra%C3%A7os%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: The Dragon Has Sixteen Strokes](../Traditional%20Chinese%20language%20Guides%20by%20Athena/The%20Dragon%20Has%20Sixteen%20Strokes%20%28en%29.pdf)
@@ -953,6 +953,7 @@ Tiếng Trung (phổ thông, chữ phồn thể) từ câu *nǐ hǎo* đầu ti�
 - [⁧עברית <img src="bandeiras/il.svg" width="20" alt="">: לדרקון יש שישה־עשר קווים⁩](../Traditional%20Chinese%20language%20Guides%20by%20Athena/%D7%9C%D7%93%D7%A8%D7%A7%D7%95%D7%9F%20%D7%99%D7%A9%20%D7%A9%D7%99%D7%A9%D7%94%D6%BE%D7%A2%D7%A9%D7%A8%20%D7%A7%D7%95%D7%95%D7%99%D7%9D%20%28he%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: للتنّين ستة عشر خطًّا⁩](../Traditional%20Chinese%20language%20Guides%20by%20Athena/%D9%84%D9%84%D8%AA%D9%86%D9%91%D9%8A%D9%86%20%D8%B3%D8%AA%D8%A9%20%D8%B9%D8%B4%D8%B1%20%D8%AE%D8%B7%D9%8B%D9%91%D8%A7%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: اژدها شانزده خط دارد⁩](../Traditional%20Chinese%20language%20Guides%20by%20Athena/%D8%A7%DA%98%D8%AF%D9%87%D8%A7%20%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%20%D8%AE%D8%B7%20%D8%AF%D8%A7%D8%B1%D8%AF%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Diya Min Ne Hesp e](../Traditional%20Chinese%20language%20Guides%20by%20Athena/Diya%20Min%20Ne%20Hesp%20e%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 龙五画，龍十六画](../Traditional%20Chinese%20language%20Guides%20by%20Athena/%E9%BE%99%E4%BA%94%E7%94%BB%EF%BC%8C%E9%BE%8D%E5%8D%81%E5%85%AD%E7%94%BB%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 條龍有十六畫](../Traditional%20Chinese%20language%20Guides%20by%20Athena/%E6%A2%9D%E9%BE%8D%E6%9C%89%E5%8D%81%E5%85%AD%E7%95%AB%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 「龍」は十六画](../Traditional%20Chinese%20language%20Guides%20by%20Athena/%E3%80%8C%E9%BE%8D%E3%80%8D%E3%81%AF%E5%8D%81%E5%85%AD%E7%94%BB%20%28ja%29.pdf)
