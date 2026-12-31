@@ -1108,7 +1108,7 @@ Bahasa Ukraina dari nol sampai C2, dengan edisi tersendiri untuk penutur setiap 
 Bahasa Polandia dari nol sampai C2, dengan edisi tersendiri untuk penutur setiap bahasa.
 
 <details>
-<summary>📖 Edisi menurut bahasa (22)</summary>
+<summary>📖 Edisi menurut bahasa (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Vogais Não Inclusas](../Polish%20language%20Guides%20by%20Athena/Vogais%20N%C3%A3o%20Inclusas%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: May Contain Consonants](../Polish%20language%20Guides%20by%20Athena/May%20Contain%20Consonants%20%28en%29.pdf)
@@ -1127,6 +1127,7 @@ Bahasa Polandia dari nol sampai C2, dengan edisi tersendiri untuk penutur setiap
 - [⁧ייִדיש <img src="bandeiras/il.svg" width="20" alt="">: שאַ, נישט שטיל!⁩](../Polish%20language%20Guides%20by%20Athena/%D7%A9%D7%90%D6%B7%2C%20%D7%A0%D7%99%D7%A9%D7%98%20%D7%A9%D7%98%D7%99%D7%9C%21%20%28yi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: ممنوع الحركة⁩](../Polish%20language%20Guides%20by%20Athena/%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: حروف بی‌صدا به صدا درآمدند⁩](../Polish%20language%20Guides%20by%20Athena/%D8%AD%D8%B1%D9%88%D9%81%20%D8%A8%DB%8C%20%D8%B5%D8%AF%D8%A7%20%D8%A8%D9%87%20%D8%B5%D8%AF%D8%A7%20%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%D9%86%D8%AF%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Baran Ne Baran e, Beran e](../Polish%20language%20Guides%20by%20Athena/Baran%20Ne%20Baran%20e%2C%20Beran%20e%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 元音请假了](../Polish%20language%20Guides%20by%20Athena/%E5%85%83%E9%9F%B3%E8%AF%B7%E5%81%87%E4%BA%86%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 母音請自備](../Polish%20language%20Guides%20by%20Athena/%E6%AF%8D%E9%9F%B3%E8%AB%8B%E8%87%AA%E5%82%99%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 輔音爆棚](../Polish%20language%20Guides%20by%20Athena/%E8%BC%94%E9%9F%B3%E7%88%86%E6%A3%9A%20%28yue%29.pdf)
