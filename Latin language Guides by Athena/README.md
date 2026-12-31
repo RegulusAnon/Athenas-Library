@@ -7,7 +7,7 @@ Classical Latin from zero to Virgil, with its own edition for speakers of each l
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 26
+Editions in this folder: 27
 
 ## Libri linguae Latinae <img src="../readmes/bandeiras/va.svg" width="20" alt="">
 
@@ -17,7 +17,7 @@ Lingua Latina classica a nihilo ad Vergilium, cum editione propria pro cuiusque 
 
 Titulum preme, ut librum hic ipse in GitHub legas. Si pagina tarde aut omnino non aperitur, nexu ad deponendum utere.
 
-Editiones in hac plica: 26
+Editiones in hac plica: 27
 
 | Language · Lingua | Read on GitHub · Lege in GitHub | Pages · Paginae | File · Liber |
 | --- | --- | ---: | --- |
@@ -40,6 +40,7 @@ Editiones in hac plica: 26
 | Kiswahili <img src="../readmes/bandeiras/tz.svg" width="20" alt=""> | [Njia Zote Huelekea Roma, Hii Ina Ngeli Tano](Njia%20Zote%20Huelekea%20Roma%2C%20Hii%20Ina%20Ngeli%20Tano%20%28sw%29.pdf) | 187 | [Download · Depone](https://github.com/RegulusAnon/Athenas-Library/raw/main/Latin%20language%20Guides%20by%20Athena/Njia%20Zote%20Huelekea%20Roma%2C%20Hii%20Ina%20Ngeli%20Tano%20%28sw%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [كل الطرق تؤدي إلى روما، إلا الممنوع من الصرف](%D9%83%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%AA%D8%A4%D8%AF%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%B1%D9%88%D9%85%D8%A7%D8%8C%20%D8%A5%D9%84%D8%A7%20%D8%A7%D9%84%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D8%B1%D9%81%20%28ar%29.pdf) | 198 | [Download · Depone](https://github.com/RegulusAnon/Athenas-Library/raw/main/Latin%20language%20Guides%20by%20Athena/%D9%83%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%AA%D8%A4%D8%AF%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%B1%D9%88%D9%85%D8%A7%D8%8C%20%D8%A5%D9%84%D8%A7%20%D8%A7%D9%84%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D8%B1%D9%81%20%28ar%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [همهٔ راه‌ها به روم ختم می‌شود، بعد از صرف فعل](%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20%D8%B1%D9%88%D9%85%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%D8%8C%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D8%B5%D8%B1%D9%81%20%D9%81%D8%B9%D9%84%20%28fa%29.pdf) | 199 | [Download · Depone](https://github.com/RegulusAnon/Athenas-Library/raw/main/Latin%20language%20Guides%20by%20Athena/%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20%D8%B1%D9%88%D9%85%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%D8%8C%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D8%B5%D8%B1%D9%81%20%D9%81%D8%B9%D9%84%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Hemû Rê Diçin Romayê, Hemû Nav Diçin Genîtîfê](Hem%C3%BB%20R%C3%AA%20Di%C3%A7in%20Romay%C3%AA%2C%20Hem%C3%BB%20Nav%20Di%C3%A7in%20Gen%C3%AEt%C3%AEf%C3%AA%20%28ku%29.pdf) | 188 | [Download · Depone](https://github.com/RegulusAnon/Athenas-Library/raw/main/Latin%20language%20Guides%20by%20Athena/Hem%C3%BB%20R%C3%AA%20Di%C3%A7in%20Romay%C3%AA%2C%20Hem%C3%BB%20Nav%20Di%C3%A7in%20Gen%C3%AEt%C3%AEf%C3%AA%20%28ku%29.pdf) |
 | हिन्दी <img src="../readmes/bandeiras/in.svg" width="20" alt=""> | [रोम-रोम में रोम](%E0%A4%B0%E0%A5%8B%E0%A4%AE-%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%28hi%29.pdf) | 181 | [Download · Depone](https://github.com/RegulusAnon/Athenas-Library/raw/main/Latin%20language%20Guides%20by%20Athena/%E0%A4%B0%E0%A5%8B%E0%A4%AE-%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%28hi%29.pdf) |
 | বাংলা <img src="../readmes/bandeiras/bd.svg" width="20" alt=""> | [রোমের নামে রোমাঞ্চ](%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%20%28bn%29.pdf) | 185 | [Download · Depone](https://github.com/RegulusAnon/Athenas-Library/raw/main/Latin%20language%20Guides%20by%20Athena/%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%20%28bn%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [条条大路通罗马，这条要变格](%E6%9D%A1%E6%9D%A1%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BD%97%E9%A9%AC%EF%BC%8C%E8%BF%99%E6%9D%A1%E8%A6%81%E5%8F%98%E6%A0%BC%20%28zh-Hans%29.pdf) | 184 | [Download · Depone](https://github.com/RegulusAnon/Athenas-Library/raw/main/Latin%20language%20Guides%20by%20Athena/%E6%9D%A1%E6%9D%A1%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BD%97%E9%A9%AC%EF%BC%8C%E8%BF%99%E6%9D%A1%E8%A6%81%E5%8F%98%E6%A0%BC%20%28zh-Hans%29.pdf) |
