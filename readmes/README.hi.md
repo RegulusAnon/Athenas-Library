@@ -373,9 +373,10 @@ Athena's Library इसलिए है कि ज्ञान जितना �
 दो साल की Rust गाइड, बिल्कुल शून्य से पेशेवर स्तर तक।
 
 <details>
-<summary>📖 भाषा के अनुसार संस्करण (1)</summary>
+<summary>📖 भाषा के अनुसार संस्करण (2)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Borrow Checker Só Quer o Seu Bem](../Rust/O%20Borrow%20Checker%20S%C3%B3%20Quer%20o%20Seu%20Bem%20-%20Guia%20de%20Rust%20em%202%20anos%20%28pt-BR%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Borrow Checker Tenê Qenciya We Dixwaze - Rêbera Rustê ya du salan](../Rust/Borrow%20Checker%20Ten%C3%AA%20Qenciya%20We%20Dixwaze%20-%20R%C3%AAbera%20Rust%C3%AA%20ya%20du%20salan%20%28ku%29.pdf)
 
 </details>
 
