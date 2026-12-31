@@ -504,7 +504,7 @@ French from the first *bonjour* to C2, with its own edition for speakers of each
 Portuguese from the first *oi* to C2, with its own edition for speakers of each language.
 
 <details>
-<summary>📖 Editions by language (17)</summary>
+<summary>📖 Editions by language (18)</summary>
 
 - [English <img src="readmes/bandeiras/gb.svg" width="20" alt="">: Puxe Means Pull](Portuguese%20language%20Guides%20by%20Athena/Puxe-Means-Pull.pdf)
 - [Español <img src="readmes/bandeiras/es.svg" width="20" alt="">: Esquisito no es exquisito](Portuguese%20language%20Guides%20by%20Athena/Esquisito-no-es-exquisito.pdf)
@@ -519,6 +519,7 @@ Portuguese from the first *oi* to C2, with its own edition for speakers of each 
 - [Azərbaycan dili <img src="readmes/bandeiras/az.svg" width="20" alt="">: Quem kimdir?](Portuguese%20language%20Guides%20by%20Athena/Quem%20kimdir%20%28az%29.pdf)
 - [Tiếng Việt <img src="readmes/bandeiras/vn-sul.svg" width="20" alt="">: Cưa đổ tiếng Bồ](Portuguese%20language%20Guides%20by%20Athena/C%C6%B0a%20%C4%91%E1%BB%95%20ti%E1%BA%BFng%20B%E1%BB%93%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="readmes/bandeiras/arab.svg" width="20" alt="">: من اليسار إلى اليمين، إن شاء الله⁩](Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf)
+- [Kurdî (Kurmancî) <img src="readmes/bandeiras/curdistao.svg" width="20" alt="">: Mala Min di Destê Min de ye](Portuguese%20language%20Guides%20by%20Athena/Mala%20Min%20di%20Dest%C3%AA%20Min%20de%20ye%20%28ku%29.pdf)
 - [简体中文 <img src="readmes/bandeiras/cn.svg" width="20" alt="">: 这串葡萄不酸](Portuguese%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="readmes/bandeiras/hk.svg" width="20" alt="">: 呢抽葡萄唔酸](Portuguese%20language%20Guides%20by%20Athena/%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf)
 - [日本語 <img src="readmes/bandeiras/jp.svg" width="20" alt="">: 「パン」だけは知っている](Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf)
