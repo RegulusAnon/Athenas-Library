@@ -696,7 +696,7 @@ Afrîkansî ji *goeiemôre*ya pêşîn heta *ja-nee*ya dawîn, bi çapeke taybet
 Suryaniya klasîk ji tîpa pêşîn heta rûpelên temam, paşê aramiya Danîel û Ezra, bi çapeke taybet ji bo axêverên her zimanî. Belaş, tenê ji bo bikaranîna bê qezenc.
 
 <details>
-<summary>📖 Çap li gorî zimanan (16)</summary>
+<summary>📖 Çap li gorî zimanan (17)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Edessa, e Quem Tem Garganta Chega Antes](../Aramaic%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Edessa%2C%20e%20Quem%20Tem%20Garganta%20Chega%20Antes%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: The Writing on the Wall, and How to Actually Read It](../Aramaic%20language%20Guides%20by%20Athena/The%20Writing%20on%20the%20Wall%2C%20and%20How%20to%20Actually%20Read%20It%20%28en%29.pdf)
@@ -712,6 +712,7 @@ Suryaniya klasîk ji tîpa pêşîn heta rûpelên temam, paşê aramiya Danîel
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: يا ابن عمّي، لماذا تكتب السين شيناً؟⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%8A%D8%A7%20%D8%A7%D8%A8%D9%86%20%D8%B9%D9%85%D9%91%D9%8A%D8%8C%20%D9%84%D9%85%D8%A7%D8%B0%D8%A7%20%D8%AA%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D9%86%20%D8%B4%D9%8A%D9%86%D8%A7%D9%8B%D8%9F%20%28ar%29.pdf)
 - [⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: نصّ حكيك سرياني⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%86%D8%B5%D9%91%20%D8%AD%D9%83%D9%8A%D9%83%20%D8%B3%D8%B1%D9%8A%D8%A7%D9%86%D9%8A%20%28apc%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: می‌نوشتند مَلکا، می‌خواندند شاه⁩](../Aramaic%20language%20Guides%20by%20Athena/%D9%85%DB%8C%20%D9%86%D9%88%D8%B4%D8%AA%D9%86%D8%AF%20%D9%85%D9%8E%D9%84%DA%A9%D8%A7%D8%8C%20%D9%85%DB%8C%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%D8%AF%20%D8%B4%D8%A7%D9%87%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Cîranê Me Sê Hezar Sal e Diaxive](../Aramaic%20language%20Guides%20by%20Athena/C%C3%AEran%C3%AA%20Me%20S%C3%AA%20Hezar%20Sal%20e%20Diaxive%20%28ku%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 三個子音走天下](../Aramaic%20language%20Guides%20by%20Athena/%E4%B8%89%E5%80%8B%E5%AD%90%E9%9F%B3%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 子音だけで生きていく](../Aramaic%20language%20Guides%20by%20Athena/%E5%AD%90%E9%9F%B3%E3%81%A0%E3%81%91%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%8F%20%28ja%29.pdf)
 
