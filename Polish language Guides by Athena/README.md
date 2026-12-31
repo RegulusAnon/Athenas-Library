@@ -7,7 +7,7 @@ Polish from zero to C2, with its own edition for speakers of each language.
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 22
+Editions in this folder: 23
 
 ## Podręczniki polskiego dla obcokrajowców <img src="../readmes/bandeiras/pl.svg" width="20" alt="">
 
@@ -15,7 +15,7 @@ Polski od zera do C2, z osobnym wydaniem dla użytkowników każdego języka.
 
 Kliknij tytuł, aby przeczytać PDF bezpośrednio tutaj, w przeglądarce plików GitHuba. Jeśli ładuje się zbyt długo albo się nie otwiera, skorzystaj z linku do pobrania.
 
-Liczba wydań w tym folderze: 22
+Liczba wydań w tym folderze: 23
 
 | Language · Język | Read on GitHub · Czytaj na GitHubie | Pages · Strony | File · Plik |
 | --- | --- | ---: | --- |
@@ -36,6 +36,7 @@ Liczba wydań w tym folderze: 22
 | ייִדיש <img src="../readmes/bandeiras/il.svg" width="20" alt=""> | [שאַ, נישט שטיל!](%D7%A9%D7%90%D6%B7%2C%20%D7%A0%D7%99%D7%A9%D7%98%20%D7%A9%D7%98%D7%99%D7%9C%21%20%28yi%29.pdf) | 235 | [Download · Pobierz](https://github.com/RegulusAnon/Athenas-Library/raw/main/Polish%20language%20Guides%20by%20Athena/%D7%A9%D7%90%D6%B7%2C%20%D7%A0%D7%99%D7%A9%D7%98%20%D7%A9%D7%98%D7%99%D7%9C%21%20%28yi%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [ممنوع الحركة](%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9%20%28ar%29.pdf) | 234 | [Download · Pobierz](https://github.com/RegulusAnon/Athenas-Library/raw/main/Polish%20language%20Guides%20by%20Athena/%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9%20%28ar%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [حروف بی‌صدا به صدا درآمدند](%D8%AD%D8%B1%D9%88%D9%81%20%D8%A8%DB%8C%20%D8%B5%D8%AF%D8%A7%20%D8%A8%D9%87%20%D8%B5%D8%AF%D8%A7%20%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%D9%86%D8%AF%20%28fa%29.pdf) | 236 | [Download · Pobierz](https://github.com/RegulusAnon/Athenas-Library/raw/main/Polish%20language%20Guides%20by%20Athena/%D8%AD%D8%B1%D9%88%D9%81%20%D8%A8%DB%8C%20%D8%B5%D8%AF%D8%A7%20%D8%A8%D9%87%20%D8%B5%D8%AF%D8%A7%20%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%D9%86%D8%AF%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Baran Ne Baran e, Beran e](Baran%20Ne%20Baran%20e%2C%20Beran%20e%20%28ku%29.pdf) | 220 | [Download · Pobierz](https://github.com/RegulusAnon/Athenas-Library/raw/main/Polish%20language%20Guides%20by%20Athena/Baran%20Ne%20Baran%20e%2C%20Beran%20e%20%28ku%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [元音请假了](%E5%85%83%E9%9F%B3%E8%AF%B7%E5%81%87%E4%BA%86%20%28zh-Hans%29.pdf) | 222 | [Download · Pobierz](https://github.com/RegulusAnon/Athenas-Library/raw/main/Polish%20language%20Guides%20by%20Athena/%E5%85%83%E9%9F%B3%E8%AF%B7%E5%81%87%E4%BA%86%20%28zh-Hans%29.pdf) |
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [母音請自備](%E6%AF%8D%E9%9F%B3%E8%AB%8B%E8%87%AA%E5%82%99%20%28zh-Hant%29.pdf) | 223 | [Download · Pobierz](https://github.com/RegulusAnon/Athenas-Library/raw/main/Polish%20language%20Guides%20by%20Athena/%E6%AF%8D%E9%9F%B3%E8%AB%8B%E8%87%AA%E5%82%99%20%28zh-Hant%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [輔音爆棚](%E8%BC%94%E9%9F%B3%E7%88%86%E6%A3%9A%20%28yue%29.pdf) | 223 | [Download · Pobierz](https://github.com/RegulusAnon/Athenas-Library/raw/main/Polish%20language%20Guides%20by%20Athena/%E8%BC%94%E9%9F%B3%E7%88%86%E6%A3%9A%20%28yue%29.pdf) |
