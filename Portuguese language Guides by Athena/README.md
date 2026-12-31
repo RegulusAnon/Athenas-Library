@@ -7,7 +7,7 @@ Portuguese from the first *oi* to C2, with its own edition for speakers of each 
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 17
+Editions in this folder: 18
 
 ## Guias de português para estrangeiros <img src="../readmes/bandeiras/br.svg" width="20" alt="">
 
@@ -17,7 +17,7 @@ Português do primeiro *oi* ao C2, com uma edição própria para falantes de ca
 
 Clique no título para ler o PDF aqui mesmo, no visualizador do GitHub. Se o visualizador demorar ou não abrir, use o link de download.
 
-Edições nesta pasta: 17
+Edições nesta pasta: 18
 
 | Language · Idioma | Read on GitHub · Ler no GitHub | Pages · Páginas | File · Arquivo |
 | --- | --- | ---: | --- |
@@ -34,6 +34,7 @@ Edições nesta pasta: 17
 | Azərbaycan dili <img src="../readmes/bandeiras/az.svg" width="20" alt=""> | [Quem kimdir?](Quem%20kimdir%20%28az%29.pdf) | 186 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Quem%20kimdir%20%28az%29.pdf) |
 | Tiếng Việt <img src="../readmes/bandeiras/vn-sul.svg" width="20" alt=""> | [Cưa đổ tiếng Bồ](C%C6%B0a%20%C4%91%E1%BB%95%20ti%E1%BA%BFng%20B%E1%BB%93%20%28vi%29.pdf) | 174 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/C%C6%B0a%20%C4%91%E1%BB%95%20ti%E1%BA%BFng%20B%E1%BB%93%20%28vi%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [من اليسار إلى اليمين، إن شاء الله](Min-al-yasar-ila-al-yamin.pdf) | 271 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Min-al-yasar-ila-al-yamin.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Mala Min di Destê Min de ye](Mala%20Min%20di%20Dest%C3%AA%20Min%20de%20ye%20%28ku%29.pdf) | 182 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Mala%20Min%20di%20Dest%C3%AA%20Min%20de%20ye%20%28ku%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [这串葡萄不酸](%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf) | 189 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%B2%E8%91%A1%E8%90%84%E4%B8%8D%E9%85%B8%20%28zh-Hans%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [呢抽葡萄唔酸](%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf) | 171 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/%E5%91%A2%E6%8A%BD%E8%91%A1%E8%90%84%E5%94%94%E9%85%B8%20%28yue%29.pdf) |
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [「パン」だけは知っている](Pan-dake-wa-shitte-iru.pdf) | 243 | [Download · Baixar](https://github.com/RegulusAnon/Athenas-Library/raw/main/Portuguese%20language%20Guides%20by%20Athena/Pan-dake-wa-shitte-iru.pdf) |
