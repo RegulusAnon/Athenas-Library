@@ -7,7 +7,7 @@ Ukrainian from zero to C2, with its own edition for speakers of each language.
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 23
+Editions in this folder: 24
 
 ## Посібники з української для іноземців <img src="../readmes/bandeiras/ua.svg" width="20" alt="">
 
@@ -15,7 +15,7 @@ Editions in this folder: 23
 
 Натисніть на назву, щоб читати PDF просто тут, у переглядачі GitHub. Якщо він довго завантажується або не відкривається, скористайтеся посиланням для завантаження.
 
-Видань у цій теці: 23
+Видань у цій теці: 24
 
 | Language · Мова | Read on GitHub · Читати на GitHub | Pages · Сторінки | File · Файл |
 | --- | --- | ---: | --- |
@@ -37,6 +37,7 @@ Editions in this folder: 23
 | ייִדיש <img src="../readmes/bandeiras/il.svg" width="20" alt=""> | [זיבן פֿאַלן און איין באָרשטש](%D7%96%D7%99%D7%91%D7%9F%20%D7%A4%D6%BF%D7%90%D6%B7%D7%9C%D7%9F%20%D7%90%D7%95%D7%9F%20%D7%90%D7%99%D7%99%D7%9F%20%D7%91%D7%90%D6%B8%D7%A8%D7%A9%D7%98%D7%A9%20%28yi%29.pdf) | 226 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D7%96%D7%99%D7%91%D7%9F%20%D7%A4%D6%BF%D7%90%D6%B7%D7%9C%D7%9F%20%D7%90%D7%95%D7%9F%20%D7%90%D7%99%D7%99%D7%9F%20%D7%91%D7%90%D6%B8%D7%A8%D7%A9%D7%98%D7%A9%20%28yi%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [سبع حالات وصحن بورش](%D8%B3%D8%A8%D8%B9%20%D8%AD%D8%A7%D9%84%D8%A7%D8%AA%20%D9%88%D8%B5%D8%AD%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28ar%29.pdf) | 232 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D8%B3%D8%A8%D8%B9%20%D8%AD%D8%A7%D9%84%D8%A7%D8%AA%20%D9%88%D8%B5%D8%AD%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28ar%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [هفت‌خانِ بورش](%D9%87%D9%81%D8%AA%20%D8%AE%D8%A7%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28fa%29.pdf) | 242 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%D9%87%D9%81%D8%AA%20%D8%AE%D8%A7%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Kundirek ji bo Zavê](Kundirek%20ji%20bo%20Zav%C3%AA%20%28ku%29.pdf) | 211 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/Kundirek%20ji%20bo%20Zav%C3%AA%20%28ku%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [七格一汤](%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B1%A4%20%28zh-Hans%29.pdf) | 212 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B1%A4%20%28zh-Hans%29.pdf) |
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [七格一湯](%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28zh-Hant%29.pdf) | 213 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28zh-Hant%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [七格一湯](%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28yue%29.pdf) | 214 | [Download · Завантажити](https://github.com/RegulusAnon/Athenas-Library/raw/main/Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28yue%29.pdf) |
