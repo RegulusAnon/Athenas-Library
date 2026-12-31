@@ -1060,7 +1060,7 @@ Ebraico moderno dalla lettera alef al titolo di giornale e, da lì, di nuovo all
 Copto parlato in casa, per le famiglie della diaspora, dal primo saluto a un’intera serata di conversazione, con un’edizione apposita per i parlanti di ogni lingua.
 
 <details>
-<summary>📖 Edizioni per lingua (7)</summary>
+<summary>📖 Edizioni per lingua (8)</summary>
 
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: One Lamp Lights Another](../Coptic%20language%20Guides%20by%20Athena/One%20Lamp%20Lights%20Another%20%28en%29.pdf)
 - [Español <img src="bandeiras/es.svg" width="20" alt="">: Una lámpara enciende otra](../Coptic%20language%20Guides%20by%20Athena/Una%20l%C3%A1mpara%20enciende%20otra%20%28es%29.pdf)
@@ -1069,6 +1069,7 @@ Copto parlato in casa, per le famiglie della diaspora, dal primo saluto a un’i
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Свеча от свечи](../Coptic%20language%20Guides%20by%20Athena/%D0%A1%D0%B2%D0%B5%D1%87%D0%B0%20%D0%BE%D1%82%20%D1%81%D0%B2%D0%B5%D1%87%D0%B8%20%28ru%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: سراج يوقد سراجًا⁩](../Coptic%20language%20Guides%20by%20Athena/%D8%B3%D8%B1%D8%A7%D8%AC%20%D9%8A%D9%88%D9%82%D8%AF%20%D8%B3%D8%B1%D8%A7%D8%AC%D9%8B%D8%A7%20%28ar%29.pdf)
 - [⁧العربية المصرية <img src="bandeiras/eg.svg" width="20" alt="">: شمعة بتنوّر شمعة⁩](../Coptic%20language%20Guides%20by%20Athena/%D8%B4%D9%85%D8%B9%D8%A9%20%D8%A8%D8%AA%D9%86%D9%88%D9%91%D8%B1%20%D8%B4%D9%85%D8%B9%D8%A9%20%28arz%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Çirayek Çirayekê Vêdixe](../Coptic%20language%20Guides%20by%20Athena/%C3%87irayek%20%C3%87irayek%C3%AA%20V%C3%AAdixe%20%28ku%29.pdf)
 
 </details>
 
