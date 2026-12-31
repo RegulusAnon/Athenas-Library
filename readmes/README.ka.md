@@ -752,7 +752,7 @@ PHP-ის ორწლიანი სახელმძღვანელო, 
 მანჯურიული პირველი შვეული ხაზიდან იმპერატორისთვის გაგზავნილ 1779 წლის მოხსენებამდე, ცალკე გამოცემით თითოეულ ენაზე მოლაპარაკეთათვის.
 
 <details>
-<summary>📖 გამოცემები ენების მიხედვით (24)</summary>
+<summary>📖 გამოცემები ენების მიხედვით (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Leia-me de Cima a Baixo](../Manchu%20language%20Guides%20by%20Athena/Leia-me%20de%20Cima%20a%20Baixo%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Mind Your Ps and Qings](../Manchu%20language%20Guides%20by%20Athena/Mind%20Your%20Ps%20and%20Qings%20%28en%29.pdf)
@@ -771,6 +771,7 @@ PHP-ის ორწლიანი სახელმძღვანელო, 
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Kusoma Kama Mvua Inavyonyesha](../Manchu%20language%20Guides%20by%20Athena/Kusoma%20Kama%20Mvua%20Inavyonyesha%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: من الأعلى إلى الأسفل، من غير دوار⁩](../Manchu%20language%20Guides%20by%20Athena/%D9%85%D9%86%20%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D8%B3%D9%81%D9%84%D8%8C%20%D9%85%D9%86%20%D8%BA%D9%8A%D8%B1%20%D8%AF%D9%88%D8%A7%D8%B1%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: سر تا پا منچو⁩](../Manchu%20language%20Guides%20by%20Athena/%D8%B3%D8%B1%20%D8%AA%D8%A7%20%D9%BE%D8%A7%20%D9%85%D9%86%DA%86%D9%88%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Ma Mançû Çû? Na Welle!](../Manchu%20language%20Guides%20by%20Athena/Ma%20Man%C3%A7%C3%BB%20%C3%87%C3%BB%3F%20Na%20Welle%21%20%28ku%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: शिख से नख तक मांचू](../Manchu%20language%20Guides%20by%20Athena/%E0%A4%B6%E0%A4%BF%E0%A4%96%20%E0%A4%B8%E0%A5%87%20%E0%A4%A8%E0%A4%96%20%E0%A4%A4%E0%A4%95%20%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A5%82%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: মাথা থেকে পায়ে: আপাদমস্তক মাঞ্চু](../Manchu%20language%20Guides%20by%20Athena/%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%2C%20%E0%A6%86%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%95%20%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%81%20%28bn%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 满口满语](../Manchu%20language%20Guides%20by%20Athena/%E6%BB%A1%E5%8F%A3%E6%BB%A1%E8%AF%AD%20%28zh-Hans%29.pdf)
