@@ -186,7 +186,7 @@
 راهنمای دوسالهٔ JavaScript، از صفر مطلق تا سطح حرفه‌ای.
 
 <details>
-<summary>📖 ویرایش‌ها به تفکیک زبان (25)</summary>
+<summary>📖 ویرایش‌ها به تفکیک زبان (26)</summary>
 
 - ‏[⁦Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: undefined Não É Resposta⁩](../JavaScript/undefined%20N%C3%A3o%20%C3%89%20Resposta%20-%20Guia%20de%20JavaScript%20em%202%20anos%20%28pt-BR%29.pdf)
 - ‏[⁦English <img src="bandeiras/gb.svg" width="20" alt="">: undefined Is Not an Answer⁩](../JavaScript/undefined%20Is%20Not%20an%20Answer%20%28en%29.pdf)
@@ -208,6 +208,7 @@
 - ‏[⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: undefined ليس جوابًا⁩](../JavaScript/undefined%20%D9%84%D9%8A%D8%B3%20%D8%AC%D9%88%D8%A7%D8%A8%D9%8B%D8%A7%20%28ar%29.pdf)
 - ‏[⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: undefined مو جواب⁩](../JavaScript/undefined%20%D9%85%D9%88%20%D8%AC%D9%88%D8%A7%D8%A8%20%28afb%29.pdf)
 - ‏[⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: undefined جواب نیست⁩](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
+- ‏[⁦Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: undefined ne bersiv e - JavaScript di du salan de⁩](../JavaScript/undefined%20ne%20bersiv%20e%20-%20JavaScript%20di%20du%20salan%20de%20-%20ku.pdf)
 - ‏[⁦简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: undefined 不是答案⁩](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hans%29.pdf)
 - ‏[⁦繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: undefined 不是答案⁩](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf)
 - ‏[⁦粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: undefined 唔係答案⁩](../JavaScript/undefined%20%E5%94%94%E4%BF%82%E7%AD%94%E6%A1%88%20%28yue%29.pdf)
