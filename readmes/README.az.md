@@ -173,7 +173,7 @@ Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik HTML dərsliyi.
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: ყველაფერი `<div>` არ არის, რაც ყუთია - HTML-ის ორწლიანი სახელმძღვანელო](../HTML/%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98%20div%20%E1%83%90%E1%83%A0%20%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%2C%20%E1%83%A0%E1%83%90%E1%83%AA%20%E1%83%A7%E1%83%A3%E1%83%97%E1%83%98%E1%83%90%20-%20HTML-%E1%83%98%E1%83%A1%20%E1%83%9D%E1%83%A0%E1%83%AC%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%20%28ka%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Hər qutudan `<div>` çıxmaz - İki illik HTML bələdçisi](../HTML/H%C9%99r%20qutudan%20div%20%C3%A7%C4%B1xmaz%20-%20%C4%B0ki%20illik%20HTML%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
 - [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Đời không phải cái gì cũng là `<div>` - Cẩm nang HTML trong hai năm](../HTML/%C4%90%E1%BB%9Di%20kh%C3%B4ng%20ph%E1%BA%A3i%20c%C3%A1i%20g%C3%AC%20c%C5%A9ng%20l%C3%A0%20div%20-%20C%E1%BA%A9m%20nang%20HTML%20trong%20hai%20n%C4%83m%20%28vi%29.pdf)
-- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Ne her qutî div e - Rêbera HTMLê ya du salan](../HTML/Ne%20her%20qut%C3%AE%20div%20e%20-%20R%C3%AAbera%20HTML%C3%AA%20ya%20du%20salan%20-%20ku.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Ne her qutî div e - Rêbera HTMLê ya du salan](../HTML/Ne%20her%20qut%C3%AE%20div%20e%20-%20R%C3%AAbera%20HTML%C3%AA%20ya%20du%20salan%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 人生不只是一个 div - 两年 HTML 学习指南](../HTML/%E4%BA%BA%E7%94%9F%E4%B8%8D%E5%8F%AA%E6%98%AF%E4%B8%80%E4%B8%AA%20div%20-%20%E4%B8%A4%E5%B9%B4%20HTML%20%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 人生唔止 div](../HTML/%E4%BA%BA%E7%94%9F%E5%94%94%E6%AD%A2%20div%20%28yue%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: 인생은 div만이 아니다](../HTML/%EC%9D%B8%EC%83%9D%EC%9D%80%20div%EB%A7%8C%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4%20%28ko%29.pdf)
@@ -207,7 +207,7 @@ Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik JavaScript dərsli
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: undefined ليس جوابًا⁩](../JavaScript/undefined%20%D9%84%D9%8A%D8%B3%20%D8%AC%D9%88%D8%A7%D8%A8%D9%8B%D8%A7%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: undefined مو جواب⁩](../JavaScript/undefined%20%D9%85%D9%88%20%D8%AC%D9%88%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: undefined جواب نیست⁩](../JavaScript/undefined%20%D8%AC%D9%88%D8%A7%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
-- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: undefined ne bersiv e - JavaScript di du salan de](../JavaScript/undefined%20ne%20bersiv%20e%20-%20JavaScript%20di%20du%20salan%20de%20-%20ku.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: undefined ne bersiv e - JavaScript di du salan de](../JavaScript/undefined%20ne%20bersiv%20e%20-%20JavaScript%20di%20du%20salan%20de%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: undefined 不是答案](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: undefined 不是答案](../JavaScript/undefined%20%E4%B8%8D%E6%98%AF%E7%AD%94%E6%A1%88%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: undefined 唔係答案](../JavaScript/undefined%20%E5%94%94%E4%BF%82%E7%AD%94%E6%A1%88%20%28yue%29.pdf)
@@ -293,7 +293,7 @@ Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik JavaScript dərsli
 Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik SQL dərsliyi.
 
 <details>
-<summary>📖 Dillər üzrə nəşrlər (12)</summary>
+<summary>📖 Dillər üzrə nəşrlər (13)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: DELETE Sem WHERE, Nem Pensar](../SQL/DELETE%20Sem%20WHERE%2C%20Nem%20Pensar%20-%20Guia%20de%20SQL%20em%202%20anos%20%28pt-BR%29.pdf)
 - [Deutsch <img src="bandeiras/de.svg" width="20" alt="">: DELETE ohne WHERE? Kommt nicht in die Tüte - SQL-Leitfaden für 2 Jahre](../SQL/DELETE%20ohne%20WHERE%2C%20kommt%20nicht%20in%20die%20T%C3%BCte%20-%20SQL-Leitfaden%20f%C3%BCr%202%20Jahre%20%28de%29.pdf)
@@ -304,6 +304,7 @@ Mütləq sıfırdan peşəkar səviyyəyə qədər, iki illik SQL dərsliyi.
 - [ქართული <img src="bandeiras/ge.svg" width="20" alt="">: DELETE WHERE-ის გარეშე? არამც და არამც! - SQL-ის ორწლიანი სახელმძღვანელო](../SQL/DELETE%20WHERE-%E1%83%98%E1%83%A1%20%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%A8%E1%83%94%2C%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%AA%20%E1%83%93%E1%83%90%20%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%AA%20-%20SQL-%E1%83%98%E1%83%A1%20%E1%83%9D%E1%83%A0%E1%83%AC%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%20%28ka%29.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: WHERE-siz DELETE? Allah eləməsin! - İki illik SQL bələdçisi](../SQL/WHERE-siz%20DELETE%2C%20Allah%20el%C9%99m%C9%99sin%20-%20%C4%B0ki%20illik%20SQL%20b%C9%99l%C9%99d%C3%A7isi%20%28az%29.pdf)
 - [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: DELETE thiếu WHERE? Đừng hòng! - Cẩm nang SQL trong hai năm](../SQL/DELETE%20thi%E1%BA%BFu%20WHERE%2C%20%C4%91%E1%BB%ABng%20h%C3%B2ng%20-%20C%E1%BA%A9m%20nang%20SQL%20trong%20hai%20n%C4%83m%20%28vi%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: DELETE bê WHERE, Xwedê neke - Rêbera SQLê ya du salan](../SQL/DELETE%20b%C3%AA%20WHERE%2C%20Xwed%C3%AA%20neke%20-%20R%C3%AAbera%20SQL%C3%AA%20ya%20du%20salan%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: DELETE 不写 WHERE，想都别想 - 两年 SQL 指南](../SQL/DELETE%20%E4%B8%8D%E5%86%99%20WHERE%EF%BC%8C%E6%83%B3%E9%83%BD%E5%88%AB%E6%83%B3%20-%20%E4%B8%A4%E5%B9%B4%20SQL%20%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: DELETE 冇 WHERE，諗都唔好諗](../SQL/DELETE%20%E5%86%87%20WHERE%EF%BC%8C%E8%AB%97%E9%83%BD%E5%94%94%E5%A5%BD%E8%AB%97%20%28yue%29.pdf)
 - [한국어 <img src="bandeiras/kr.svg" width="20" alt="">: WHERE 없는 DELETE, 꿈도 꾸지 마](../SQL/WHERE%20%EC%97%86%EB%8A%94%20DELETE%2C%20%EA%BF%88%EB%8F%84%20%EA%BE%B8%EC%A7%80%20%EB%A7%88%20%28ko%29.pdf)
