@@ -7,7 +7,7 @@ Catalan from the first *bon dia* to the last *Déu n’hi do*, with its own edit
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 22
+Editions in this folder: 23
 
 ## Guies de català per a estrangers <img src="../readmes/bandeiras/es-ct.svg" width="20" alt="">
 
@@ -15,7 +15,7 @@ Català del primer *bon dia* a l’últim *Déu n’hi do*, amb una edició prò
 
 Fes clic en un títol per llegir el PDF aquí mateix, al visor de GitHub. Si el visor triga o no s’obre, fes servir l’enllaç de descàrrega.
 
-Edicions en aquesta carpeta: 22
+Edicions en aquesta carpeta: 23
 
 | Language · Idioma | Read on GitHub · Llegir a GitHub | Pages · Pàgines | File · Fitxer |
 | --- | --- | ---: | --- |
@@ -36,6 +36,7 @@ Edicions en aquesta carpeta: 22
 | Kiswahili <img src="../readmes/bandeiras/tz.svg" width="20" alt=""> | [Mahakimu Kumi na Sita na Ini Moja](Mahakimu%20Kumi%20na%20Sita%20na%20Ini%20Moja%20%28sw%29.pdf) | 212 | [Download · Descarrega](https://github.com/RegulusAnon/Athenas-Library/raw/main/Catalan%20language%20Guides%20by%20Athena/Mahakimu%20Kumi%20na%20Sita%20na%20Ini%20Moja%20%28sw%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [أعيدوا إلينا الباذنجان](%D8%A3%D8%B9%D9%8A%D8%AF%D9%88%D8%A7%20%D8%A5%D9%84%D9%8A%D9%86%D8%A7%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86%20%28ar%29.pdf) | 223 | [Download · Descarrega](https://github.com/RegulusAnon/Athenas-Library/raw/main/Catalan%20language%20Guides%20by%20Athena/%D8%A3%D8%B9%D9%8A%D8%AF%D9%88%D8%A7%20%D8%A5%D9%84%D9%8A%D9%86%D8%A7%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86%20%28ar%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [بادمجان بم در بارسلون](%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86%20%D8%A8%D9%85%20%D8%AF%D8%B1%20%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%20%28fa%29.pdf) | 233 | [Download · Descarrega](https://github.com/RegulusAnon/Athenas-Library/raw/main/Catalan%20language%20Guides%20by%20Athena/%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86%20%D8%A8%D9%85%20%D8%AF%D8%B1%20%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Ez Diçim Bixwim, Min Xwar!](Ez%20Di%C3%A7im%20Bixwim%2C%20Min%20Xwar%21%20%28ku%29.pdf) | 208 | [Download · Descarrega](https://github.com/RegulusAnon/Athenas-Library/raw/main/Catalan%20language%20Guides%20by%20Athena/Ez%20Di%C3%A7im%20Bixwim%2C%20Min%20Xwar%21%20%28ku%29.pdf) |
 | हिन्दी <img src="../readmes/bandeiras/in.svg" width="20" alt=""> | [सोलह आने कातालान](%E0%A4%B8%E0%A5%8B%E0%A4%B2%E0%A4%B9%20%E0%A4%86%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%28hi%29.pdf) | 203 | [Download · Descarrega](https://github.com/RegulusAnon/Athenas-Library/raw/main/Catalan%20language%20Guides%20by%20Athena/%E0%A4%B8%E0%A5%8B%E0%A4%B2%E0%A4%B9%20%E0%A4%86%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%28hi%29.pdf) |
 | বাংলা <img src="../readmes/bandeiras/bd.svg" width="20" alt=""> | [ষোলো বিচারক, ষোলো আনা কাতালান](%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%2C%20%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%86%E0%A6%A8%E0%A6%BE%20%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%20%28bn%29.pdf) | 205 | [Download · Descarrega](https://github.com/RegulusAnon/Athenas-Library/raw/main/Catalan%20language%20Guides%20by%20Athena/%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%2C%20%E0%A6%B7%E0%A7%8B%E0%A6%B2%E0%A7%8B%20%E0%A6%86%E0%A6%A8%E0%A6%BE%20%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%20%28bn%29.pdf) |
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [加泰，不太難](%E5%8A%A0%E6%B3%B0%EF%BC%8C%E4%B8%8D%E5%A4%AA%E9%9B%A3%20%28zh-Hant%29.pdf) | 204 | [Download · Descarrega](https://github.com/RegulusAnon/Athenas-Library/raw/main/Catalan%20language%20Guides%20by%20Athena/%E5%8A%A0%E6%B3%B0%EF%BC%8C%E4%B8%8D%E5%A4%AA%E9%9B%A3%20%28zh-Hant%29.pdf) |
