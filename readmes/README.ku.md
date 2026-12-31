@@ -1001,7 +1001,7 @@ Almanî ji *guten Tag*a pêşîn heta *doch*a dawîn, bi çapeke taybet ji bo ax
 Îngilîziya brîtanî ji *good morning*a pêşîn heta *sorry*ya dawîn, bi çapeke taybet ji bo axêverên her zimanî.
 
 <details>
-<summary>📖 Çap li gorî zimanan (22)</summary>
+<summary>📖 Çap li gorî zimanan (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Inglês de Mindinho em Pé](../British%20English%20language%20Guides%20by%20Athena/Ingl%C3%AAs%20de%20Mindinho%20em%20P%C3%A9%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: You Were Doing So Well Until 1776](../British%20English%20language%20Guides%20by%20Athena/You%20Were%20Doing%20So%20Well%20Until%201776%20%28en%29.pdf)
@@ -1020,6 +1020,7 @@ Almanî ji *guten Tag*a pêşîn heta *doch*a dawîn, bi çapeke taybet ji bo ax
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Kiingereza cha Mfalme na Chai ya Saa Kumi](../British%20English%20language%20Guides%20by%20Athena/Kiingereza%20cha%20Mfalme%20na%20Chai%20ya%20Saa%20Kumi%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: الشيخ زبير يعلّمكم الإنجليزية⁩](../British%20English%20language%20Guides%20by%20Athena/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B2%D8%A8%D9%8A%D8%B1%20%D9%8A%D8%B9%D9%84%D9%91%D9%85%D9%83%D9%85%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: کار، کارِ انگلیسی‌هاست⁩](../British%20English%20language%20Guides%20by%20Athena/%DA%A9%D8%A7%D8%B1%D8%8C%20%DA%A9%D8%A7%D8%B1%D9%90%20%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C%20%D9%87%D8%A7%D8%B3%D8%AA%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Ser Çavan, Milord!](../British%20English%20language%20Guides%20by%20Athena/Ser%20%C3%87avan%2C%20Milord%21%20%28ku%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: अंग्रेज़ चले गए, लहजा छोड़ गए](../British%20English%20language%20Guides%20by%20Athena/%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A4%BC%20%E0%A4%9A%E0%A4%B2%E0%A5%87%20%E0%A4%97%E0%A4%8F%2C%20%E0%A4%B2%E0%A4%B9%E0%A4%9C%E0%A4%BE%20%E0%A4%9B%E0%A5%8B%E0%A4%A1%E0%A4%BC%20%E0%A4%97%E0%A4%8F%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: খাঁটি সাহেবি ইংরেজি](../British%20English%20language%20Guides%20by%20Athena/%E0%A6%96%E0%A6%BE%E0%A6%81%E0%A6%9F%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A7%87%E0%A6%AC%E0%A6%BF%20%E0%A6%87%E0%A6%82%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A6%BF%20%28bn%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 恕我直言，这才叫英语](../British%20English%20language%20Guides%20by%20Athena/%E6%81%95%E6%88%91%E7%9B%B4%E8%A8%80%EF%BC%8C%E8%BF%99%E6%89%8D%E5%8F%AB%E8%8B%B1%E8%AF%AD%20%28zh-Hans%29.pdf)
