@@ -532,7 +532,7 @@ Kireno kutoka *oi* ya kwanza hadi C2, pamoja na toleo maalumu kwa wazungumzaji w
 Kihispania kutoka sifuri hadi C2, pamoja na toleo maalumu kwa wazungumzaji wa kila lugha.
 
 <details>
-<summary>📖 Matoleo kwa lugha (16)</summary>
+<summary>📖 Matoleo kwa lugha (17)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Exquisito É Elogio](../Spanish%20language%20Guides%20by%20Athena/Exquisito-E-Elogio.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I’m So Embarazada](../Spanish%20language%20Guides%20by%20Athena/Im-So-Embarazada.pdf)
@@ -546,6 +546,7 @@ Kihispania kutoka sifuri hadi C2, pamoja na toleo maalumu kwa wazungumzaji wa ki
 - [Русский <img src="bandeiras/ru.svg" width="20" alt="">: Шесть падежей до Мадрида](../Spanish%20language%20Guides%20by%20Athena/Shest-padezhey-do-Madrida.pdf)
 - [Azərbaycan dili <img src="bandeiras/az.svg" width="20" alt="">: Ana mənim bacımdır](../Spanish%20language%20Guides%20by%20Athena/Ana%20m%C9%99nim%20bac%C4%B1md%C4%B1r%20%28az%29.pdf)
 - [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Nói tiếng Tây Ban, nha!](../Spanish%20language%20Guides%20by%20Athena/N%C3%B3i%20ti%E1%BA%BFng%20T%C3%A2y%20Ban%2C%20nha%21%20%28vi%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Pezê Me Avjenî Dike](../Spanish%20language%20Guides%20by%20Athena/Pez%C3%AA%20Me%20Avjen%C3%AE%20Dike%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 大舌头不是病](../Spanish%20language%20Guides%20by%20Athena/%E5%A4%A7%E8%88%8C%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%97%85%20%28zh-Hans%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 黐脷唔係病](../Spanish%20language%20Guides%20by%20Athena/%E9%BB%90%E8%84%B7%E5%94%94%E4%BF%82%E7%97%85%20%28yue%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 空気を読むな、動詞を読め！](../Spanish%20language%20Guides%20by%20Athena/Kuuki-wo-yomu-na-doushi-wo-yome.pdf)
