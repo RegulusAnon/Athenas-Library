@@ -1076,7 +1076,7 @@ Koptisch fer dehääm, fer Familie in de Diaspora, vum erschte Gruß bis zu me g
 Ukrainisch vun Null bis C2, mit ere eigene Ausgab fer die Leit vun jeder Sproch.
 
 <details>
-<summary>📖 Ausgabe noch Sproch (23)</summary>
+<summary>📖 Ausgabe noch Sproch (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sete Casos e um Borche](../Ukrainian%20language%20Guides%20by%20Athena/Sete%20Casos%20e%20um%20Borche%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Seven Cases and a Borscht](../Ukrainian%20language%20Guides%20by%20Athena/Seven%20Cases%20and%20a%20Borscht%20%28en%29.pdf)
@@ -1096,6 +1096,7 @@ Ukrainisch vun Null bis C2, mit ere eigene Ausgab fer die Leit vun jeder Sproch.
 - [⁧ייִדיש <img src="bandeiras/il.svg" width="20" alt="">: זיבן פֿאַלן און איין באָרשטש⁩](../Ukrainian%20language%20Guides%20by%20Athena/%D7%96%D7%99%D7%91%D7%9F%20%D7%A4%D6%BF%D7%90%D6%B7%D7%9C%D7%9F%20%D7%90%D7%95%D7%9F%20%D7%90%D7%99%D7%99%D7%9F%20%D7%91%D7%90%D6%B8%D7%A8%D7%A9%D7%98%D7%A9%20%28yi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: سبع حالات وصحن بورش⁩](../Ukrainian%20language%20Guides%20by%20Athena/%D8%B3%D8%A8%D8%B9%20%D8%AD%D8%A7%D9%84%D8%A7%D8%AA%20%D9%88%D8%B5%D8%AD%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: هفت‌خانِ بورش⁩](../Ukrainian%20language%20Guides%20by%20Athena/%D9%87%D9%81%D8%AA%20%D8%AE%D8%A7%D9%86%20%D8%A8%D9%88%D8%B1%D8%B4%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Kundirek ji bo Zavê](../Ukrainian%20language%20Guides%20by%20Athena/Kundirek%20ji%20bo%20Zav%C3%AA%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 七格一汤](../Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B1%A4%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 七格一湯](../Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 七格一湯](../Ukrainian%20language%20Guides%20by%20Athena/%E4%B8%83%E6%A0%BC%E4%B8%80%E6%B9%AF%20%28yue%29.pdf)
