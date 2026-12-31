@@ -7,7 +7,7 @@ Classical Syriac from the first letter to whole pages, then the Aramaic of Danie
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 16
+Editions in this folder: 17
 
 | Language | Read on GitHub | Pages | File |
 | --- | --- | ---: | --- |
@@ -25,6 +25,7 @@ Editions in this folder: 16
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [يا ابن عمّي، لماذا تكتب السين شيناً؟](%D9%8A%D8%A7%20%D8%A7%D8%A8%D9%86%20%D8%B9%D9%85%D9%91%D9%8A%D8%8C%20%D9%84%D9%85%D8%A7%D8%B0%D8%A7%20%D8%AA%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D9%86%20%D8%B4%D9%8A%D9%86%D8%A7%D9%8B%D8%9F%20%28ar%29.pdf) | 196 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/%D9%8A%D8%A7%20%D8%A7%D8%A8%D9%86%20%D8%B9%D9%85%D9%91%D9%8A%D8%8C%20%D9%84%D9%85%D8%A7%D8%B0%D8%A7%20%D8%AA%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D9%86%20%D8%B4%D9%8A%D9%86%D8%A7%D9%8B%D8%9F%20%28ar%29.pdf) |
 | العربية الشامية <img src="../readmes/bandeiras/lb.svg" width="20" alt=""> | [نصّ حكيك سرياني](%D9%86%D8%B5%D9%91%20%D8%AD%D9%83%D9%8A%D9%83%20%D8%B3%D8%B1%D9%8A%D8%A7%D9%86%D9%8A%20%28apc%29.pdf) | 187 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/%D9%86%D8%B5%D9%91%20%D8%AD%D9%83%D9%8A%D9%83%20%D8%B3%D8%B1%D9%8A%D8%A7%D9%86%D9%8A%20%28apc%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [می‌نوشتند مَلکا، می‌خواندند شاه](%D9%85%DB%8C%20%D9%86%D9%88%D8%B4%D8%AA%D9%86%D8%AF%20%D9%85%D9%8E%D9%84%DA%A9%D8%A7%D8%8C%20%D9%85%DB%8C%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%D8%AF%20%D8%B4%D8%A7%D9%87%20%28fa%29.pdf) | 199 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/%D9%85%DB%8C%20%D9%86%D9%88%D8%B4%D8%AA%D9%86%D8%AF%20%D9%85%D9%8E%D9%84%DA%A9%D8%A7%D8%8C%20%D9%85%DB%8C%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%D8%AF%20%D8%B4%D8%A7%D9%87%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Cîranê Me Sê Hezar Sal e Diaxive](C%C3%AEran%C3%AA%20Me%20S%C3%AA%20Hezar%20Sal%20e%20Diaxive%20%28ku%29.pdf) | 191 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/C%C3%AEran%C3%AA%20Me%20S%C3%AA%20Hezar%20Sal%20e%20Diaxive%20%28ku%29.pdf) |
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [三個子音走天下](%E4%B8%89%E5%80%8B%E5%AD%90%E9%9F%B3%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hant%29.pdf) | 179 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/%E4%B8%89%E5%80%8B%E5%AD%90%E9%9F%B3%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hant%29.pdf) |
 | 日本語 <img src="../readmes/bandeiras/jp.svg" width="20" alt=""> | [子音だけで生きていく](%E5%AD%90%E9%9F%B3%E3%81%A0%E3%81%91%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%8F%20%28ja%29.pdf) | 192 | [Download](https://github.com/RegulusAnon/Athenas-Library/raw/main/Aramaic%20language%20Guides%20by%20Athena/%E5%AD%90%E9%9F%B3%E3%81%A0%E3%81%91%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%8F%20%28ja%29.pdf) |
 
