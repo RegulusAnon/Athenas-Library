@@ -1145,7 +1145,7 @@ Kipolandi kutoka sifuri hadi C2, pamoja na toleo maalumu kwa wazungumzaji wa kil
 Kikongo na Kituba kuanzia *mbote* ya kwanza hadi methali za Ufalme wa Kongo, pamoja na toleo maalumu kwa wazungumzaji wa kila lugha.
 
 <details>
-<summary>📖 Matoleo kwa lugha (20)</summary>
+<summary>📖 Matoleo kwa lugha (21)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem tem boca vai a Mbanza Kongo](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/Quem%20tem%20boca%20vai%20a%20Mbanza%20Kongo%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: All Roads Lead to Mbanza Kongo](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/All%20Roads%20Lead%20to%20Mbanza%20Kongo%20%28en%29.pdf)
@@ -1160,6 +1160,7 @@ Kikongo na Kituba kuanzia *mbote* ya kwanza hadi methali za Ufalme wa Kongo, pam
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Njia Zote Zaelekea Mbanza Kongo](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/Njia%20Zote%20Zaelekea%20Mbanza%20Kongo%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: كل الطرق تؤدي إلى Mbanza Kongo⁩](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/%D9%83%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%AA%D8%A4%D8%AF%D9%8A%20%D8%A5%D9%84%D9%89%20Mbanza%20Kongo%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: همهٔ راه‌ها به Mbanza Kongo ختم می‌شود⁩](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20Mbanza%20Kongo%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Hemû Rê Diçin Mbanza Kongo](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/Hem%C3%BB%20R%C3%AA%20Di%C3%A7in%20Mbanza%20Kongo%20%28ku%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: हर राह Mbanza Kongo को जाती है](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/%E0%A4%B9%E0%A4%B0%20%E0%A4%B0%E0%A4%BE%E0%A4%B9%20Mbanza%20Kongo%20%E0%A4%95%E0%A5%8B%20%E0%A4%9C%E0%A4%BE%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%88%20%28hi%29.pdf)
 - [ਪੰਜਾਬੀ <img src="bandeiras/in.svg" width="20" alt="">: ਸਾਰੇ ਰਾਹ Mbanza Kongo ਨੂੰ ਜਾਂਦੇ ਨੇ](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/%E0%A8%B8%E0%A8%BE%E0%A8%B0%E0%A9%87%20%E0%A8%B0%E0%A8%BE%E0%A8%B9%20Mbanza%20Kongo%20%E0%A8%A8%E0%A9%82%E0%A9%B0%20%E0%A8%9C%E0%A8%BE%E0%A8%82%E0%A8%A6%E0%A9%87%20%E0%A8%A8%E0%A9%87%20%28pa%29.pdf)
 - [⁧اردو <img src="bandeiras/pk.svg" width="20" alt="">: ہر راستہ Mbanza Kongo کو جاتا ہے⁩](../Kikongo%20and%20Kituba%20language%20Guides%20by%20Athena/%DB%81%D8%B1%20%D8%B1%D8%A7%D8%B3%D8%AA%DB%81%20Mbanza%20Kongo%20%DA%A9%D9%88%20%D8%AC%D8%A7%D8%AA%D8%A7%20%DB%81%DB%92%20%28ur%29.pdf)
