@@ -471,7 +471,7 @@ PHP-ի երկամյա ձեռնարկ՝ բացարձակ զրոյից մինչև 
 Ֆրանսերեն՝ առաջին *bonjour*-ից մինչև C2, առանձին հրատարակությամբ յուրաքանչյուր լեզվով խոսողների համար։
 
 <details>
-<summary>📖 Հրատարակություններն ըստ լեզվի (22)</summary>
+<summary>📖 Հրատարակություններն ըստ լեզվի (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Pardon, o gâteau não mia!](../French%20language%20Guides%20by%20Athena/Pardon-o-Gateau-Nao-Mia.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: French Without the Silent Panic](../French%20language%20Guides%20by%20Athena/French-Without-the-Silent-Panic.pdf)
@@ -490,6 +490,7 @@ PHP-ի երկամյա ձեռնարկ՝ բացարձակ զրոյից մինչև 
 - [⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: بونجورين وميرسي كتير⁩](../French%20language%20Guides%20by%20Athena/%D8%A8%D9%88%D9%86%D8%AC%D9%88%D8%B1%D9%8A%D9%86%20%D9%88%D9%85%D9%8A%D8%B1%D8%B3%D9%8A%20%D9%83%D8%AA%D9%8A%D8%B1%20%28apc%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: مو كل حرف مكتوب ينقال⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D9%88%20%D9%83%D9%84%20%D8%AD%D8%B1%D9%81%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%20%D9%8A%D9%86%D9%82%D8%A7%D9%84%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: مرسی را که بلد بودیم⁩](../French%20language%20Guides%20by%20Athena/%D9%85%D8%B1%D8%B3%DB%8C%20%D8%B1%D8%A7%20%DA%A9%D9%87%20%D8%A8%D9%84%D8%AF%20%D8%A8%D9%88%D8%AF%DB%8C%D9%85%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Mère Ne Mêr e, Père Ne Pere Ye!](../French%20language%20Guides%20by%20Athena/M%C3%A8re%20Ne%20M%C3%AAr%20e%2C%20P%C3%A8re%20Ne%20Pere%20Ye%21%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 字都写了，就是不念](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%86%99%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%BF%B5%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 字都寫了，就是不唸](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E4%BA%86%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%94%B8%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 字都寫咗，就係唔讀](../French%20language%20Guides%20by%20Athena/%E5%AD%97%E9%83%BD%E5%AF%AB%E5%92%97%EF%BC%8C%E5%B0%B1%E4%BF%82%E5%94%94%E8%AE%80%20%28yue%29.pdf)
