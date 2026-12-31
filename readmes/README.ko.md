@@ -586,7 +586,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 0에서 C2까지 배우는 그리스어. 언어마다 그 언어 사용자를 위한 전용 판이 있습니다.
 
 <details>
-<summary>📖 언어별 판 (24)</summary>
+<summary>📖 언어별 판 (25)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Isso pra Mim É Grego, Graças a Zeus](../Greek%20language%20Guides%20by%20Athena/Isso%20pra%20Mim%20%C3%89%20Grego%2C%20Gra%C3%A7as%20a%20Zeus%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: It Was All Greek to Me](../Greek%20language%20Guides%20by%20Athena/It%20Was%20All%20Greek%20to%20Me%20%28en%29.pdf)
@@ -607,6 +607,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 - [Tiếng Việt <img src="bandeiras/vn-sul.svg" width="20" alt="">: Vịt nghe hiểu sấm](../Greek%20language%20Guides%20by%20Athena/V%E1%BB%8Bt%20nghe%20hi%E1%BB%83u%20s%E1%BA%A5m%20%28vi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بين «ألف» و«ألفا» فنجان قهوة⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D9%8A%D9%86%20%D8%A3%D9%84%D9%81%20%D9%88%D8%A3%D9%84%D9%81%D8%A7%20%D9%81%D9%86%D8%AC%D8%A7%D9%86%20%D9%82%D9%87%D9%88%D8%A9%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: بعد از ماراتن، بفرمایید قهوه⁩](../Greek%20language%20Guides%20by%20Athena/%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Ne Erê Ye!](../Greek%20language%20Guides%20by%20Athena/Ne%20Er%C3%AA%20Ye%21%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 这不是天书，是希腊文](../Greek%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E4%B9%A6%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%85%8A%E6%96%87%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 這不是天書，是希臘文](../Greek%20language%20Guides%20by%20Athena/%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 呢本唔係天書，係希臘文](../Greek%20language%20Guides%20by%20Athena/%E5%91%A2%E6%9C%AC%E5%94%94%E4%BF%82%E5%A4%A9%E6%9B%B8%EF%BC%8C%E4%BF%82%E5%B8%8C%E8%87%98%E6%96%87%20%28yue%29.pdf)
