@@ -253,7 +253,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 첫 세미콜론에서 전문가 수준까지, 24개월 C++ 완전 가이드.
 
 <details>
-<summary>📖 언어별 판 (25)</summary>
+<summary>📖 언어별 판 (26)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Sem Vazar Memória Nem Lágrimas](../C%2B%2B/Sem%20Vazar%20Mem%C3%B3ria%20Nem%20L%C3%A1grimas%20-%20Guia%20completo%20de%20C%2B%2B%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Leak No Memory, Shed No Tears](../C%2B%2B/Leak%20No%20Memory%2C%20Shed%20No%20Tears%20%28en%29.pdf)
@@ -275,6 +275,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: بلا تسرّب للذاكرة ولا للدموع⁩](../C%2B%2B/%D8%A8%D9%84%D8%A7%20%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%84%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D9%88%D9%84%D8%A7%20%D9%84%D9%84%D8%AF%D9%85%D9%88%D8%B9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: لا ذاكرة تتسرّب ولا دموع تنزل⁩](../C%2B%2B/%D9%84%D8%A7%20%D8%B0%D8%A7%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AA%D8%B3%D8%B1%D9%91%D8%A8%20%D9%88%D9%84%D8%A7%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%AA%D9%86%D8%B2%D9%84%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: نه نشت حافظه، نه ریزش اشک⁩](../C%2B%2B/%D9%86%D9%87%20%D9%86%D8%B4%D8%AA%20%D8%AD%D8%A7%D9%81%D8%B8%D9%87%D8%8C%20%D9%86%D9%87%20%D8%B1%DB%8C%D8%B2%D8%B4%20%D8%A7%D8%B4%DA%A9%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Bila Bîr Neçike, Hêsir Nerijin](../C%2B%2B/Bila%20B%C3%AEr%20Ne%C3%A7ike%2C%20H%C3%AAsir%20Nerijin%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 内存不漏，眼泪不流](../C%2B%2B/%E5%86%85%E5%AD%98%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B3%AA%E4%B8%8D%E6%B5%81%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 記憶體不漏，眼淚不流](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E4%B8%8D%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E4%B8%8D%E6%B5%81%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: 記憶體唔漏，眼淚唔流 - 24 個月 C++ 完整指南](../C%2B%2B/%E8%A8%98%E6%86%B6%E9%AB%94%E5%94%94%E6%BC%8F%EF%BC%8C%E7%9C%BC%E6%B7%9A%E5%94%94%E6%B5%81%20-%2024%20%E5%80%8B%E6%9C%88%20C%2B%2B%20%E5%AE%8C%E6%95%B4%E6%8C%87%E5%8D%97%20%28yue%29.pdf)
