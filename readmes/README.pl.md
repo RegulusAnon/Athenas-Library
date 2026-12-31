@@ -620,7 +620,7 @@ Grecki od zera do C2, z osobnym wydaniem dla użytkowników każdego języka.
 Łacina klasyczna od zera do Wergiliusza, z osobnym wydaniem dla użytkowników każdego języka.
 
 <details>
-<summary>📖 Wydania według języka (26)</summary>
+<summary>📖 Wydania według języka (27)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quem Tem Boca Vai a Roma, Quem Tem Latim Fica](../Latin%20language%20Guides%20by%20Athena/Quem%20Tem%20Boca%20Vai%20a%20Roma%2C%20Quem%20Tem%20Latim%20Fica%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: When in Rome, Decline as the Romans Do](../Latin%20language%20Guides%20by%20Athena/When%20in%20Rome%2C%20Decline%20as%20the%20Romans%20Do%20%28en%29.pdf)
@@ -641,6 +641,7 @@ Grecki od zera do C2, z osobnym wydaniem dla użytkowników każdego języka.
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Njia Zote Huelekea Roma, Hii Ina Ngeli Tano](../Latin%20language%20Guides%20by%20Athena/Njia%20Zote%20Huelekea%20Roma%2C%20Hii%20Ina%20Ngeli%20Tano%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: كل الطرق تؤدي إلى روما، إلا الممنوع من الصرف⁩](../Latin%20language%20Guides%20by%20Athena/%D9%83%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%AA%D8%A4%D8%AF%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%B1%D9%88%D9%85%D8%A7%D8%8C%20%D8%A5%D9%84%D8%A7%20%D8%A7%D9%84%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D8%B1%D9%81%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: همهٔ راه‌ها به روم ختم می‌شود، بعد از صرف فعل⁩](../Latin%20language%20Guides%20by%20Athena/%D9%87%D9%85%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%D9%87%D8%A7%20%D8%A8%D9%87%20%D8%B1%D9%88%D9%85%20%D8%AE%D8%AA%D9%85%20%D9%85%DB%8C%20%D8%B4%D9%88%D8%AF%D8%8C%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D8%B5%D8%B1%D9%81%20%D9%81%D8%B9%D9%84%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Hemû Rê Diçin Romayê, Hemû Nav Diçin Genîtîfê](../Latin%20language%20Guides%20by%20Athena/Hem%C3%BB%20R%C3%AA%20Di%C3%A7in%20Romay%C3%AA%2C%20Hem%C3%BB%20Nav%20Di%C3%A7in%20Gen%C3%AEt%C3%AEf%C3%AA%20%28ku%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: रोम-रोम में रोम](../Latin%20language%20Guides%20by%20Athena/%E0%A4%B0%E0%A5%8B%E0%A4%AE-%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B0%E0%A5%8B%E0%A4%AE%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: রোমের নামে রোমাঞ্চ](../Latin%20language%20Guides%20by%20Athena/%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%B0%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%20%28bn%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 条条大路通罗马，这条要变格](../Latin%20language%20Guides%20by%20Athena/%E6%9D%A1%E6%9D%A1%E5%A4%A7%E8%B7%AF%E9%80%9A%E7%BD%97%E9%A9%AC%EF%BC%8C%E8%BF%99%E6%9D%A1%E8%A6%81%E5%8F%98%E6%A0%BC%20%28zh-Hans%29.pdf)
