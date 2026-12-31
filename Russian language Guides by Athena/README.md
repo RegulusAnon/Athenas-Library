@@ -7,7 +7,7 @@ Russian from zero to C2, with its own edition for speakers of each language.
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 20
+Editions in this folder: 21
 
 ## Учебники русского для иностранцев <img src="../readmes/bandeiras/ru.svg" width="20" alt="">
 
@@ -17,7 +17,7 @@ Editions in this folder: 20
 
 Нажмите на название, чтобы читать PDF прямо здесь, в просмотрщике GitHub. Если он долго загружается или не открывается, воспользуйтесь ссылкой для скачивания.
 
-Изданий в этой папке: 20
+Изданий в этой папке: 21
 
 | Language · Язык | Read on GitHub · Читать на GitHub | Pages · Страницы | File · Файл |
 | --- | --- | ---: | --- |
@@ -36,6 +36,7 @@ Editions in this folder: 20
 | Tiếng Việt <img src="../readmes/bandeiras/vn-sul.svg" width="20" alt=""> | [Sáu thanh đổi sáu cách](S%C3%A1u%20thanh%20%C4%91%E1%BB%95i%20s%C3%A1u%20c%C3%A1ch%20%28vi%29.pdf) | 204 | [Download · Скачать](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/S%C3%A1u%20thanh%20%C4%91%E1%BB%95i%20s%C3%A1u%20c%C3%A1ch%20%28vi%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [ثلاث حالات لا تكفي](Thalath-halat-la-takfi.pdf) | 232 | [Download · Скачать](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/Thalath-halat-la-takfi.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [چمدانت را ببند، شش حالت در راه است](Chamedanat-ra-beband.pdf) | 238 | [Download · Скачать](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/Chamedanat-ra-beband.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Erê Na Belkî](Er%C3%AA%20Na%20Belk%C3%AE%20%28ku%29.pdf) | 214 | [Download · Скачать](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/Er%C3%AA%20Na%20Belk%C3%AE%20%28ku%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [四声换六格](%E5%9B%9B%E5%A3%B0%E6%8D%A2%E5%85%AD%E6%A0%BC%20%28zh-Hans%29.pdf) | 217 | [Download · Скачать](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/%E5%9B%9B%E5%A3%B0%E6%8D%A2%E5%85%AD%E6%A0%BC%20%28zh-Hans%29.pdf) |
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [四聲換六格](Si-sheng-huan-liu-ge.pdf) | 217 | [Download · Скачать](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/Si-sheng-huan-liu-ge.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [九聲換六格](%E4%B9%9D%E8%81%B2%E6%8F%9B%E5%85%AD%E6%A0%BC%20%28yue%29.pdf) | 193 | [Download · Скачать](https://github.com/RegulusAnon/Athenas-Library/raw/main/Russian%20language%20Guides%20by%20Athena/%E4%B9%9D%E8%81%B2%E6%8F%9B%E5%85%AD%E6%A0%BC%20%28yue%29.pdf) |
