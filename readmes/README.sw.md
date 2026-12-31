@@ -962,7 +962,7 @@ Kichina (Kimandarini, kwa herufi za jadi) kutoka *nǐ hǎo* ya kwanza hadi *màn
 Kijerumani kutoka *guten Tag* ya kwanza hadi *doch* ya mwisho, pamoja na toleo maalumu kwa wazungumzaji wa kila lugha.
 
 <details>
-<summary>📖 Matoleo kwa lugha (22)</summary>
+<summary>📖 Matoleo kwa lugha (23)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Calma, que o Verbo Já Vem](../German%20language%20Guides%20by%20Athena/Calma%2C%20que%20o%20Verbo%20J%C3%A1%20Vem%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Please Remain Seated Until the Verb Arrives](../German%20language%20Guides%20by%20Athena/Please%20Remain%20Seated%20Until%20the%20Verb%20Arrives%20%28en%29.pdf)
@@ -981,6 +981,7 @@ Kijerumani kutoka *guten Tag* ya kwanza hadi *doch* ya mwisho, pamoja na toleo m
 - [Kiswahili <img src="bandeiras/tz.svg" width="20" alt="">: Usishuke Bado, Kitenzi Kinakuja](../German%20language%20Guides%20by%20Athena/Usishuke%20Bado%2C%20Kitenzi%20Kinakuja%20%28sw%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: مهلاً، الفعل قادم في القطار التالي⁩](../German%20language%20Guides%20by%20Athena/%D9%85%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%A7%D9%84%D9%81%D8%B9%D9%84%20%D9%82%D8%A7%D8%AF%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%A7%D9%84%D9%8A%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: صبر کن، فعل هنوز در راه است⁩](../German%20language%20Guides%20by%20Athena/%D8%B5%D8%A8%D8%B1%20%DA%A9%D9%86%D8%8C%20%D9%81%D8%B9%D9%84%20%D9%87%D9%86%D9%88%D8%B2%20%D8%AF%D8%B1%20%D8%B1%D8%A7%D9%87%20%D8%A7%D8%B3%D8%AA%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Çayekê Vexwin, Lêker Di Rê De Ye](../German%20language%20Guides%20by%20Athena/%C3%87ayek%C3%AA%20Vexwin%2C%20L%C3%AAker%20Di%20R%C3%AA%20De%20Ye%20%28ku%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: ज़रा रुकिए, क्रिया अभी आउटर पर खड़ी है](../German%20language%20Guides%20by%20Athena/%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A4%BE%20%E0%A4%B0%E0%A5%81%E0%A4%95%E0%A4%BF%E0%A4%8F%2C%20%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%85%E0%A4%AD%E0%A5%80%20%E0%A4%86%E0%A4%89%E0%A4%9F%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%20%E0%A4%96%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%B9%E0%A5%88%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: সবুর করুন, ক্রিয়াপদ শেষ কামরায়](../German%20language%20Guides%20by%20Athena/%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A7%81%E0%A6%A8%2C%20%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AA%E0%A6%A6%20%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%20%28bn%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 前方到站：动词](../German%20language%20Guides%20by%20Athena/%E5%89%8D%E6%96%B9%E5%88%B0%E7%AB%99%EF%BC%9A%E5%8A%A8%E8%AF%8D%20%28zh-Hans%29.pdf)
