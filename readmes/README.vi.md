@@ -339,7 +339,7 @@ Cẩm nang Arduino trong hai năm, từ con số không đến trình độ chuy
 Cẩm nang đầy đủ về robot và cơ điện tử: từ chiếc LED đầu tiên đến robot biết mình đang ở đâu.
 
 <details>
-<summary>📖 Ấn bản theo ngôn ngữ (23)</summary>
+<summary>📖 Ấn bản theo ngôn ngữ (24)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Ele Andou! Agora Ensine a Parar](../Robotics/Ele%20Andou%21%20Agora%20Ensine%20a%20Parar%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: It Moves! Now Teach It to Stop](../Robotics/It%20Moves%21%20Now%20Teach%20It%20to%20Stop%20%28en%29.pdf)
@@ -359,6 +359,7 @@ Cẩm nang đầy đủ về robot và cơ điện tử: từ chiếc LED đầu
 - [⁧עברית <img src="bandeiras/il.svg" width="20" alt="">: הוא נוסע! עכשיו תלמדו אותו לעצור⁩](../Robotics/%D7%94%D7%95%D7%90%20%D7%A0%D7%95%D7%A1%D7%A2%21%20%D7%A2%D7%9B%D7%A9%D7%99%D7%95%20%D7%AA%D7%9C%D7%9E%D7%93%D7%95%20%D7%90%D7%95%D7%AA%D7%95%20%D7%9C%D7%A2%D7%A6%D7%95%D7%A8%20%28he%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: إنه يسير! علّمه الآن كيف يتوقف⁩](../Robotics/%D8%A5%D9%86%D9%87%20%D9%8A%D8%B3%D9%8A%D8%B1%21%20%D8%B9%D9%84%D9%91%D9%85%D9%87%20%D8%A7%D9%84%D8%A2%D9%86%20%D9%83%D9%8A%D9%81%20%D9%8A%D8%AA%D9%88%D9%82%D9%81%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: راه افتاد! حالا یادش بدهید بایستد⁩](../Robotics/%D8%B1%D8%A7%D9%87%20%D8%A7%D9%81%D8%AA%D8%A7%D8%AF%21%20%D8%AD%D8%A7%D9%84%D8%A7%20%DB%8C%D8%A7%D8%AF%D8%B4%20%D8%A8%D8%AF%D9%87%DB%8C%D8%AF%20%D8%A8%D8%A7%DB%8C%D8%B3%D8%AA%D8%AF%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Meşiya! Niha Fêrî Rawestanê Bikin](../Robotics/Me%C5%9Fiya%21%20Niha%20F%C3%AAr%C3%AE%20Rawestan%C3%AA%20Bikin%20%28ku%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: चल पड़ा! अब इसे रुकना सिखाइए](../Robotics/%E0%A4%9A%E0%A4%B2%20%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A4%BE%21%20%E0%A4%85%E0%A4%AC%20%E0%A4%87%E0%A4%B8%E0%A5%87%20%E0%A4%B0%E0%A5%81%E0%A4%95%E0%A4%A8%E0%A4%BE%20%E0%A4%B8%E0%A4%BF%E0%A4%96%E0%A4%BE%E0%A4%87%E0%A4%8F%20%28hi%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 它动了！现在教它停下来](../Robotics/%E5%AE%83%E5%8A%A8%E4%BA%86%EF%BC%81%E7%8E%B0%E5%9C%A8%E6%95%99%E5%AE%83%E5%81%9C%E4%B8%8B%E6%9D%A5%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 它動了！現在教它停下來](../Robotics/%E5%AE%83%E5%8B%95%E4%BA%86%EF%BC%81%E7%8F%BE%E5%9C%A8%E6%95%99%E5%AE%83%E5%81%9C%E4%B8%8B%E4%BE%86%20%28zh-Hant%29.pdf)
