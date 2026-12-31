@@ -218,7 +218,7 @@ Ein JavaScript-Leitfaden für zwei Jahre, vom absoluten Nullpunkt bis zum profes
 Ein C-Leitfaden für 24 Monate.
 
 <details>
-<summary>📖 Ausgaben nach Sprache (25)</summary>
+<summary>📖 Ausgaben nach Sprache (26)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Falha de Segmentação Não É Falha de Caráter](../C/Falha%20de%20Segmenta%C3%A7%C3%A3o%20N%C3%A3o%20%C3%89%20Falha%20de%20Car%C3%A1ter%20-%20Guia%20de%20C%20em%2024%20meses%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: A Segmentation Fault Is Not a Character Flaw](../C/A%20Segmentation%20Fault%20Is%20Not%20a%20Character%20Flaw%20%28en%29.pdf)
@@ -240,6 +240,7 @@ Ein C-Leitfaden für 24 Monate.
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: خطأ التجزئة ليس عيبًا في الشخصية⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%84%D9%8A%D8%B3%20%D8%B9%D9%8A%D8%A8%D9%8B%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: خطأ التجزئة مو عيب في شخصيتك⁩](../C/%D8%AE%D8%B7%D8%A3%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%20%D9%85%D9%88%20%D8%B9%D9%8A%D8%A8%20%D9%81%D9%8A%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%83%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: خطای قطعه‌بندی نقص شخصیت نیست⁩](../C/%D8%AE%D8%B7%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%86%D9%82%D8%B5%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA%20%D9%86%DB%8C%D8%B3%D8%AA%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Segmentation Fault ne kêmasiya kesayetiyê ye](../C/Segmentation%20Fault%20ne%20k%C3%AAmasiya%20kesayetiy%C3%AA%20ye%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 段错误不是性格缺陷](../C/%E6%AE%B5%E9%94%99%E8%AF%AF%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 區段錯誤不是性格缺陷](../C/%E5%8D%80%E6%AE%B5%E9%8C%AF%E8%AA%A4%E4%B8%8D%E6%98%AF%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Segmentation Fault 唔係你性格有問題](../C/Segmentation%20Fault%20%E5%94%94%E4%BF%82%E4%BD%A0%E6%80%A7%E6%A0%BC%E6%9C%89%E5%95%8F%E9%A1%8C%20%28yue%29.pdf)
