@@ -29,6 +29,7 @@
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
 - [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">](README.ku.md)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">](README.zh-Hans.md)

@@ -31,6 +31,7 @@
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
 - [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">](README.ku.md)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">](README.zh-Hans.md)
@@ -107,6 +108,7 @@ Athena's Library съществува, за да направи знанието
 - [العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">](README.apc.md)
 - [العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">](README.afb.md)
 - [فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">](README.fa.md)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">](README.ku.md)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">](README.hi.md)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">](README.bn.md)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">](README.zh-Hans.md)
@@ -420,7 +422,7 @@ Athena's Library съществува, за да направи знанието
 От логиката на програмирането до LLM и агентите за 24 месеца.
 
 <details>
-<summary>📖 Издания по езици (25)</summary>
+<summary>📖 Издания по езици (26)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: O Guia do Claudão para jovens programadores](../O%20Guia%20do%20Claud%C3%A3o/O%20Guia%20do%20Claud%C3%A3o%20para%20jovens%20programadores%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Mr. Claude's Guide for Young Programmers](../O%20Guia%20do%20Claud%C3%A3o/Mr.%20Claude%27s%20Guide%20for%20Young%20Programmers%20%28en%29.pdf)
@@ -442,6 +444,7 @@ Athena's Library съществува, за да направи знанието
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28ar%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: دليل الشيخ كلود للمبرمجين الشباب⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%83%D9%84%D9%88%D8%AF%20%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: راهنمای شاه کلود برای برنامه‌نویسان جوان⁩](../O%20Guia%20do%20Claud%C3%A3o/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B4%D8%A7%D9%87%20%DA%A9%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86%20%D8%AC%D9%88%D8%A7%D9%86%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Rêbera Mamoste Claude ji bo Bernamesazên Ciwan](../O%20Guia%20do%20Claud%C3%A3o/R%C3%AAbera%20Mamoste%20Claude%20ji%20bo%20Bernamesaz%C3%AAn%20Ciwan%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 克劳德先生给年轻程序员的指南](../O%20Guia%20do%20Claud%C3%A3o/%E5%85%8B%E5%8A%B3%E5%BE%B7%E5%85%88%E7%94%9F%E7%BB%99%E5%B9%B4%E8%BD%BB%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E6%8C%87%E5%8D%97%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 克勞德先生給年輕程式設計師的指南](../O%20Guia%20do%20Claud%C3%A3o/%E5%85%8B%E5%8B%9E%E5%BE%B7%E5%85%88%E7%94%9F%E7%B5%A6%E5%B9%B4%E8%BC%95%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E5%B8%AB%E7%9A%84%E6%8C%87%E5%8D%97%20%28zh-Hant%29.pdf)
 - [粵語（香港） <img src="bandeiras/hk.svg" width="20" alt="">: Claude Sir 畀後生程式員嘅天書](../O%20Guia%20do%20Claud%C3%A3o/Claude%20Sir%20%E7%95%80%E5%BE%8C%E7%94%9F%E7%A8%8B%E5%BC%8F%E5%93%A1%E5%98%85%E5%A4%A9%E6%9B%B8%20%28yue%29.pdf)
