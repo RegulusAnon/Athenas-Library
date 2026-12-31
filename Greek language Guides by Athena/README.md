@@ -7,7 +7,7 @@ Greek from zero to C2, with its own edition for speakers of each language.
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 24
+Editions in this folder: 25
 
 ## Οδηγοί ελληνικών για ξένους <img src="../readmes/bandeiras/gr.svg" width="20" alt="">
 
@@ -17,7 +17,7 @@ Editions in this folder: 24
 
 Κάντε κλικ σε έναν τίτλο για να διαβάσετε το PDF εδώ, στο πρόγραμμα προβολής του GitHub. Αν αργεί ή δεν ανοίγει, χρησιμοποιήστε τον σύνδεσμο λήψης.
 
-Εκδόσεις σε αυτόν τον φάκελο: 24
+Εκδόσεις σε αυτόν τον φάκελο: 25
 
 | Language · Γλώσσα | Read on GitHub · Ανάγνωση στο GitHub | Pages · Σελίδες | File · Αρχείο |
 | --- | --- | ---: | --- |
@@ -40,6 +40,7 @@ Editions in this folder: 24
 | Tiếng Việt <img src="../readmes/bandeiras/vn-sul.svg" width="20" alt=""> | [Vịt nghe hiểu sấm](V%E1%BB%8Bt%20nghe%20hi%E1%BB%83u%20s%E1%BA%A5m%20%28vi%29.pdf) | 182 | [Download · Λήψη](https://github.com/RegulusAnon/Athenas-Library/raw/main/Greek%20language%20Guides%20by%20Athena/V%E1%BB%8Bt%20nghe%20hi%E1%BB%83u%20s%E1%BA%A5m%20%28vi%29.pdf) |
 | العربية الفصحى <img src="../readmes/bandeiras/arab.svg" width="20" alt=""> | [بين «ألف» و«ألفا» فنجان قهوة](%D8%A8%D9%8A%D9%86%20%D8%A3%D9%84%D9%81%20%D9%88%D8%A3%D9%84%D9%81%D8%A7%20%D9%81%D9%86%D8%AC%D8%A7%D9%86%20%D9%82%D9%87%D9%88%D8%A9%20%28ar%29.pdf) | 221 | [Download · Λήψη](https://github.com/RegulusAnon/Athenas-Library/raw/main/Greek%20language%20Guides%20by%20Athena/%D8%A8%D9%8A%D9%86%20%D8%A3%D9%84%D9%81%20%D9%88%D8%A3%D9%84%D9%81%D8%A7%20%D9%81%D9%86%D8%AC%D8%A7%D9%86%20%D9%82%D9%87%D9%88%D8%A9%20%28ar%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [بعد از ماراتن، بفرمایید قهوه](%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf) | 226 | [Download · Λήψη](https://github.com/RegulusAnon/Athenas-Library/raw/main/Greek%20language%20Guides%20by%20Athena/%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%8C%20%D8%A8%D9%81%D8%B1%D9%85%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%82%D9%87%D9%88%D9%87%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Ne Erê Ye!](Ne%20Er%C3%AA%20Ye%21%20%28ku%29.pdf) | 211 | [Download · Λήψη](https://github.com/RegulusAnon/Athenas-Library/raw/main/Greek%20language%20Guides%20by%20Athena/Ne%20Er%C3%AA%20Ye%21%20%28ku%29.pdf) |
 | 简体中文 <img src="../readmes/bandeiras/cn.svg" width="20" alt=""> | [这不是天书，是希腊文](%E8%BF%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E4%B9%A6%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%85%8A%E6%96%87%20%28zh-Hans%29.pdf) | 203 | [Download · Λήψη](https://github.com/RegulusAnon/Athenas-Library/raw/main/Greek%20language%20Guides%20by%20Athena/%E8%BF%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E4%B9%A6%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%85%8A%E6%96%87%20%28zh-Hans%29.pdf) |
 | 繁體中文 <img src="../readmes/bandeiras/tw.svg" width="20" alt=""> | [這不是天書，是希臘文](%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf) | 202 | [Download · Λήψη](https://github.com/RegulusAnon/Athenas-Library/raw/main/Greek%20language%20Guides%20by%20Athena/%E9%80%99%E4%B8%8D%E6%98%AF%E5%A4%A9%E6%9B%B8%EF%BC%8C%E6%98%AF%E5%B8%8C%E8%87%98%E6%96%87%20%28zh-Hant%29.pdf) |
 | 粵語（香港） <img src="../readmes/bandeiras/hk.svg" width="20" alt=""> | [呢本唔係天書，係希臘文](%E5%91%A2%E6%9C%AC%E5%94%94%E4%BF%82%E5%A4%A9%E6%9B%B8%EF%BC%8C%E4%BF%82%E5%B8%8C%E8%87%98%E6%96%87%20%28yue%29.pdf) | 177 | [Download · Λήψη](https://github.com/RegulusAnon/Athenas-Library/raw/main/Greek%20language%20Guides%20by%20Athena/%E5%91%A2%E6%9C%AC%E5%94%94%E4%BF%82%E5%A4%A9%E6%9B%B8%EF%BC%8C%E4%BF%82%E5%B8%8C%E8%87%98%E6%96%87%20%28yue%29.pdf) |
