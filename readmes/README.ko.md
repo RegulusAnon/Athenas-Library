@@ -1029,7 +1029,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 알레프 글자부터 신문 제목까지, 그리고 다시 원문 성경으로 돌아가는 현대 히브리어. 언어마다 그 언어 사용자를 위한 전용 판이 있습니다.
 
 <details>
-<summary>📖 언어별 판 (18)</summary>
+<summary>📖 언어별 판 (19)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Quarenta Anos no Deserto e Nenhum Dicionário](../Hebrew%20language%20Guides%20by%20Athena/Quarenta%20Anos%20no%20Deserto%20e%20Nenhum%20Dicion%C3%A1rio%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: Even Moses Stuttered](../Hebrew%20language%20Guides%20by%20Athena/Even%20Moses%20Stuttered%20%28en%29.pdf)
@@ -1046,6 +1046,7 @@ Athena's Library는 전통적이고 재미있고 자세한 시선으로 지식�
 - [⁧ייִדיש <img src="bandeiras/il.svg" width="20" alt="">: דו קענסט שוין העלפֿט⁩](../Hebrew%20language%20Guides%20by%20Athena/%D7%93%D7%95%20%D7%A7%D7%A2%D7%A0%D7%A1%D7%98%20%D7%A9%D7%95%D7%99%D7%9F%20%D7%94%D7%A2%D7%9C%D7%A4%D6%BF%D7%98%20%28yi%29.pdf)
 - [⁧العربية الفصحى <img src="bandeiras/arab.svg" width="20" alt="">: أخوان وأبجدية واحدة: من وصل أولًا؟⁩](../Hebrew%20language%20Guides%20by%20Athena/%D8%A3%D8%AE%D9%88%D8%A7%D9%86%20%D9%88%D8%A3%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9%20%D9%88%D8%A7%D8%AD%D8%AF%D8%A9%D8%8C%20%D9%85%D9%86%20%D9%88%D8%B5%D9%84%20%D8%A3%D9%88%D9%84%D8%A7%20%28ar%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: از کوروش تا قهوهٔ وارونه⁩](../Hebrew%20language%20Guides%20by%20Athena/%D8%A7%D8%B2%20%DA%A9%D9%88%D8%B1%D9%88%D8%B4%20%D8%AA%D8%A7%20%D9%82%D9%87%D9%88%D9%87%D9%94%20%D9%88%D8%A7%D8%B1%D9%88%D9%86%D9%87%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Zimanê Mûsa Jî Giran Bû](../Hebrew%20language%20Guides%20by%20Athena/Ziman%C3%AA%20M%C3%BBsa%20J%C3%AE%20Giran%20B%C3%BB%20%28ku%29.pdf)
 - [简体中文 <img src="bandeiras/cn.svg" width="20" alt="">: 三个字母走天下](../Hebrew%20language%20Guides%20by%20Athena/%E4%B8%89%E4%B8%AA%E5%AD%97%E6%AF%8D%E8%B5%B0%E5%A4%A9%E4%B8%8B%20%28zh-Hans%29.pdf)
 - [繁體中文 <img src="bandeiras/tw.svg" width="20" alt="">: 出埃及，入文法](../Hebrew%20language%20Guides%20by%20Athena/%E5%87%BA%E5%9F%83%E5%8F%8A%EF%BC%8C%E5%85%A5%E6%96%87%E6%B3%95%20%28zh-Hant%29.pdf)
 - [日本語 <img src="bandeiras/jp.svg" width="20" alt="">: 母音はお留守です](../Hebrew%20language%20Guides%20by%20Athena/%E6%AF%8D%E9%9F%B3%E3%81%AF%E3%81%8A%E7%95%99%E5%AE%88%E3%81%A7%E3%81%99%20%28ja%29.pdf)
