@@ -7,7 +7,7 @@ Chinese (Mandarin, in simplified characters) from the first *nǐ hǎo* to the la
 
 Click a title to read the PDF right here, in GitHub's viewer. If the viewer is slow or doesn't open, use the download link.
 
-Editions in this folder: 37
+Editions in this folder: 38
 
 ## 给外国人的简体中文指南 <img src="../readmes/bandeiras/cn.svg" width="20" alt="">
 
@@ -15,7 +15,7 @@ Editions in this folder: 37
 
 点击书名，即可在这里用 GitHub 的阅读器阅读 PDF。如果阅读器加载缓慢或打不开，请使用下载链接。
 
-本文件夹中的版本数：37
+本文件夹中的版本数：38
 
 | Language · 语言 | Read on GitHub · 在 GitHub 上阅读 | Pages · 页数 | File · 文件 |
 | --- | --- | ---: | --- |
@@ -49,6 +49,7 @@ Editions in this folder: 37
 | العربية الشامية <img src="../readmes/bandeiras/lb.svg" width="20" alt=""> | [شو عم إحكي صيني؟](%D8%B4%D9%88%20%D8%B9%D9%85%20%D8%A5%D8%AD%D9%83%D9%8A%20%D8%B5%D9%8A%D9%86%D9%8A%D8%9F%20%28apc%29.pdf) | 241 | [Download · 下载](https://github.com/RegulusAnon/Athenas-Library/raw/main/Simplified%20Chinese%20language%20Guides%20by%20Athena/%D8%B4%D9%88%20%D8%B9%D9%85%20%D8%A5%D8%AD%D9%83%D9%8A%20%D8%B5%D9%8A%D9%86%D9%8A%D8%9F%20%28apc%29.pdf) |
 | العربية الخليجية <img src="../readmes/bandeiras/ae.svg" width="20" alt=""> | [أتكلم صيني أنا؟](%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D8%B5%D9%8A%D9%86%D9%8A%20%D8%A3%D9%86%D8%A7%D8%9F%20%28afb%29.pdf) | 240 | [Download · 下载](https://github.com/RegulusAnon/Athenas-Library/raw/main/Simplified%20Chinese%20language%20Guides%20by%20Athena/%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D8%B5%D9%8A%D9%86%D9%8A%20%D8%A3%D9%86%D8%A7%D8%9F%20%28afb%29.pdf) |
 | فارسی <img src="../readmes/bandeiras/ir-leao-e-sol.png" width="20" alt=""> | [مگر چینی حرف می‌زنم؟ بله!](%D9%85%DA%AF%D8%B1%20%DA%86%DB%8C%D9%86%DB%8C%20%D8%AD%D8%B1%D9%81%20%D9%85%DB%8C%20%D8%B2%D9%86%D9%85%D8%9F%20%D8%A8%D9%84%D9%87%21%20%28fa%29.pdf) | 244 | [Download · 下载](https://github.com/RegulusAnon/Athenas-Library/raw/main/Simplified%20Chinese%20language%20Guides%20by%20Athena/%D9%85%DA%AF%D8%B1%20%DA%86%DB%8C%D9%86%DB%8C%20%D8%AD%D8%B1%D9%81%20%D9%85%DB%8C%20%D8%B2%D9%86%D9%85%D8%9F%20%D8%A8%D9%84%D9%87%21%20%28fa%29.pdf) |
+| Kurdî (Kurmancî) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [Ma Ez bi Çînî Diaxivim](Ma%20Ez%20bi%20%C3%87%C3%AEn%C3%AE%20Diaxivim%20%28ku%29.pdf) | 228 | [Download · 下载](https://github.com/RegulusAnon/Athenas-Library/raw/main/Simplified%20Chinese%20language%20Guides%20by%20Athena/Ma%20Ez%20bi%20%C3%87%C3%AEn%C3%AE%20Diaxivim%20%28ku%29.pdf) |
 | کوردیی ناوەندی (سۆرانی) <img src="../readmes/bandeiras/curdistao.svg" width="20" alt=""> | [جارێ چایەک، ئینجا چینی](%D8%AC%D8%A7%D8%B1%DB%8E%20%DA%86%D8%A7%DB%8C%DB%95%DA%A9%D8%8C%20%D8%A6%DB%8C%D9%86%D8%AC%D8%A7%20%DA%86%DB%8C%D9%86%DB%8C%20%28ckb%29.pdf) | 246 | [Download · 下载](https://github.com/RegulusAnon/Athenas-Library/raw/main/Simplified%20Chinese%20language%20Guides%20by%20Athena/%D8%AC%D8%A7%D8%B1%DB%8E%20%DA%86%D8%A7%DB%8C%DB%95%DA%A9%D8%8C%20%D8%A6%DB%8C%D9%86%D8%AC%D8%A7%20%DA%86%DB%8C%D9%86%DB%8C%20%28ckb%29.pdf) |
 | हिन्दी <img src="../readmes/bandeiras/in.svg" width="20" alt=""> | [चीनी कम नहीं](%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A5%80%20%E0%A4%95%E0%A4%AE%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%28hi%29.pdf) | 223 | [Download · 下载](https://github.com/RegulusAnon/Athenas-Library/raw/main/Simplified%20Chinese%20language%20Guides%20by%20Athena/%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A5%80%20%E0%A4%95%E0%A4%AE%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%28hi%29.pdf) |
 | বাংলা <img src="../readmes/bandeiras/bd.svg" width="20" alt=""> | [চিনি গো চিনি, এবার চীনাও চিনি](%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%20%E0%A6%97%E0%A7%8B%20%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%2C%20%E0%A6%8F%E0%A6%AC%E0%A6%BE%E0%A6%B0%20%E0%A6%9A%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%93%20%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%20%28bn%29.pdf) | 227 | [Download · 下载](https://github.com/RegulusAnon/Athenas-Library/raw/main/Simplified%20Chinese%20language%20Guides%20by%20Athena/%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%20%E0%A6%97%E0%A7%8B%20%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%2C%20%E0%A6%8F%E0%A6%AC%E0%A6%BE%E0%A6%B0%20%E0%A6%9A%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%93%20%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%20%28bn%29.pdf) |
