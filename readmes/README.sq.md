@@ -890,7 +890,7 @@ Italishtja nga *buongiorno* i parë deri te *magari* i fundit, me një botim më
 Kinezishtja (mandarine, me karaktere të thjeshtuara) nga *nǐ hǎo* i parë deri te *màn zǒu* i fundit, me një botim më vete për folësit e çdo gjuhe.
 
 <details>
-<summary>📖 Botimet sipas gjuhës (37)</summary>
+<summary>📖 Botimet sipas gjuhës (38)</summary>
 
 - [Português (Brasil) <img src="bandeiras/br.svg" width="20" alt="">: Perdi o Tom e Chamei Minha Mãe de Cavalo](../Simplified%20Chinese%20language%20Guides%20by%20Athena/Perdi%20o%20Tom%20e%20Chamei%20Minha%20M%C3%A3e%20de%20Cavalo%20%28pt-BR%29.pdf)
 - [English <img src="bandeiras/gb.svg" width="20" alt="">: I Called My Mom a Horse](../Simplified%20Chinese%20language%20Guides%20by%20Athena/I%20Called%20My%20Mom%20a%20Horse%20%28en%29.pdf)
@@ -922,6 +922,7 @@ Kinezishtja (mandarine, me karaktere të thjeshtuara) nga *nǐ hǎo* i parë der
 - [⁧العربية الشامية <img src="bandeiras/lb.svg" width="20" alt="">: شو عم إحكي صيني؟⁩](../Simplified%20Chinese%20language%20Guides%20by%20Athena/%D8%B4%D9%88%20%D8%B9%D9%85%20%D8%A5%D8%AD%D9%83%D9%8A%20%D8%B5%D9%8A%D9%86%D9%8A%D8%9F%20%28apc%29.pdf)
 - [⁧العربية الخليجية <img src="bandeiras/ae.svg" width="20" alt="">: أتكلم صيني أنا؟⁩](../Simplified%20Chinese%20language%20Guides%20by%20Athena/%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D8%B5%D9%8A%D9%86%D9%8A%20%D8%A3%D9%86%D8%A7%D8%9F%20%28afb%29.pdf)
 - [⁧فارسی <img src="bandeiras/ir-leao-e-sol.png" width="20" alt="">: مگر چینی حرف می‌زنم؟ بله!⁩](../Simplified%20Chinese%20language%20Guides%20by%20Athena/%D9%85%DA%AF%D8%B1%20%DA%86%DB%8C%D9%86%DB%8C%20%D8%AD%D8%B1%D9%81%20%D9%85%DB%8C%20%D8%B2%D9%86%D9%85%D8%9F%20%D8%A8%D9%84%D9%87%21%20%28fa%29.pdf)
+- [Kurdî (Kurmancî) <img src="bandeiras/curdistao.svg" width="20" alt="">: Ma Ez bi Çînî Diaxivim](../Simplified%20Chinese%20language%20Guides%20by%20Athena/Ma%20Ez%20bi%20%C3%87%C3%AEn%C3%AE%20Diaxivim%20%28ku%29.pdf)
 - [⁧کوردیی ناوەندی (سۆرانی) <img src="bandeiras/curdistao.svg" width="20" alt="">: جارێ چایەک، ئینجا چینی⁩](../Simplified%20Chinese%20language%20Guides%20by%20Athena/%D8%AC%D8%A7%D8%B1%DB%8E%20%DA%86%D8%A7%DB%8C%DB%95%DA%A9%D8%8C%20%D8%A6%DB%8C%D9%86%D8%AC%D8%A7%20%DA%86%DB%8C%D9%86%DB%8C%20%28ckb%29.pdf)
 - [हिन्दी <img src="bandeiras/in.svg" width="20" alt="">: चीनी कम नहीं](../Simplified%20Chinese%20language%20Guides%20by%20Athena/%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A5%80%20%E0%A4%95%E0%A4%AE%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%28hi%29.pdf)
 - [বাংলা <img src="bandeiras/bd.svg" width="20" alt="">: চিনি গো চিনি, এবার চীনাও চিনি](../Simplified%20Chinese%20language%20Guides%20by%20Athena/%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%20%E0%A6%97%E0%A7%8B%20%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%2C%20%E0%A6%8F%E0%A6%AC%E0%A6%BE%E0%A6%B0%20%E0%A6%9A%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%93%20%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%20%28bn%29.pdf)
